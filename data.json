@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:51:59+07:00",
+ "updated": "2026-12-16T10:38:37+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -655,6 +655,73 @@
      "source": {
       "name": "Tạp chí Luật sư Việt Nam",
       "url": "https://lsvn.vn/bo-noi-vu-cong-bo-6-thu-tuc-hanh-chinh-moi-ve-viec-lam-a182847.html"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "highlight": "(Bản tin bổ sung, tổng hợp ngày 16/12/2026.) Văn bản đáng chú ý ký trong ngày là Quyết định 2368/QĐ-TTg phê duyệt Đề án phòng, chống hàng giả, bảo vệ người tiêu dùng trên nền tảng số giai đoạn 2027–2030. Nội dung và tác động được trình bày ở bản tin ngày 04/12/2026. Chưa ghi nhận văn bản mới khác tác động trực tiếp đến doanh nghiệp bán lẻ.",
+   "items": []
+  },
+  {
+   "date": "2026-12-02",
+   "highlight": "(Bản tin bổ sung, tổng hợp ngày 16/12/2026.) Chưa ghi nhận văn bản mới tác động trực tiếp đến doanh nghiệp bán lẻ. Các văn bản được Chính phủ công bố trong ngày gồm Nghị định 430/2026/NĐ-CP về Cơ sở dữ liệu quốc gia về an sinh xã hội (hiệu lực 20/01/2027) và Nghị định 431/2026/NĐ-CP về hoạt động thông tin cơ sở (hiệu lực 15/01/2027), chủ yếu áp dụng cho cơ quan nhà nước.",
+   "items": []
+  },
+  {
+   "date": "2026-12-01",
+   "highlight": "(Bản tin bổ sung, tổng hợp ngày 16/12/2026.) Đáng chú ý nhất là Luật số 23/2026/QH16, có hiệu lực từ hôm nay: quy định hạn chế sử dụng ngoại hối được đưa vào Luật Ngân hàng Nhà nước (Điều 31a), áp dụng cho cả niêm yết, quảng cáo, báo giá và ghi giá trong hợp đồng trên lãnh thổ Việt Nam. Doanh nghiệp bán lẻ nên rà lại báo giá, hợp đồng và nội dung quảng cáo còn ghi giá bằng ngoại tệ. Cùng ngày, quy chuẩn kỹ thuật về sữa dạng lỏng và dầu thực vật tinh chế có hiệu lực; sản phẩm đã tự công bố trước đó có 12 tháng để công bố lại.",
+   "items": [
+    {
+     "id": "luat23-qh16-2026",
+     "kind": "effective",
+     "no": "23/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng",
+     "field": "Thuế & tài chính",
+     "issuer": "Quốc hội",
+     "issued": "2026-08-24",
+     "effective": "2026-12-01",
+     "relevance": "trung bình",
+     "summary_vi": "Luật bổ sung Điều 31a vào Luật Ngân hàng Nhà nước: trên lãnh thổ Việt Nam, việc giao dịch, thanh toán, niêm yết, quảng cáo, báo giá và ghi giá trong hợp đồng không được dùng ngoại hối, trừ trường hợp được phép. Quy định này thay cho Điều 22 Pháp lệnh Ngoại hối đã bị bãi bỏ. Theo Quyết định 2452/QĐ-NHNN, Thông tư 32/2013/TT-NHNN tiếp tục có hiệu lực để xác định các trường hợp ngoại lệ.",
+     "impact": "Doanh nghiệp bán lẻ cần rà soát báo giá, hợp đồng với đối tác trong nước, bảng giá và quảng cáo có ghi giá bằng ngoại tệ. Trường hợp muốn dùng ngoại tệ cần đối chiếu ngoại lệ tại Thông tư 32/2013/TT-NHNN.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/chinh-sach-moi-hieu-luc-01-12-2026-186-116410-article.html"
+     }
+    },
+    {
+     "id": "tt74-bct-2026",
+     "kind": "effective",
+     "no": "74/2026/TT-BCT",
+     "title": "Thông tư sửa đổi Thông tư 09/2026/TT-BCT (quy chuẩn sữa dạng lỏng) và Thông tư 10/2026/TT-BCT (quy chuẩn dầu thực vật tinh chế)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-11-26",
+     "effective": "2026-12-01",
+     "relevance": "trung bình",
+     "summary_vi": "Sản phẩm sữa dạng lỏng và dầu thực vật tinh chế phải được công bố phù hợp quy chuẩn (QCVN 28:2026/BCT, QCVN 29:2026/BCT) trước khi lưu thông. Sản phẩm đã tự công bố trước ngày quy định có hiệu lực được tiếp tục kinh doanh, nhập khẩu và phải hoàn thành công bố trong 12 tháng. Dầu thực vật hỗn hợp phải ghi “Dầu thực vật hỗn hợp” cùng tỷ lệ từng loại dầu, không dùng tên hoặc hình ảnh của riêng một loài thực vật để đại diện sản phẩm.",
+     "impact": "Chỉ tác động đến doanh nghiệp bán lẻ có kinh doanh hoặc nhập khẩu hai nhóm hàng này. Nên yêu cầu nhà cung cấp gửi hồ sơ công bố mới và kiểm tra lại nhãn dầu hỗn hợp trong thời hạn chuyển tiếp.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/chinh-sach-moi-hieu-luc-01-12-2026-186-116410-article.html"
+     }
+    },
+    {
+     "id": "nd386-2026",
+     "kind": "effective",
+     "no": "386/2026/NĐ-CP",
+     "title": "Nghị định quy định cơ chế đột phá phát triển cho hoạt động sáng tạo, khai thác dữ liệu quốc gia",
+     "field": "Dữ liệu & an ninh mạng",
+     "issuer": "Chính phủ",
+     "issued": "2026-10-12",
+     "effective": "2026-12-01",
+     "relevance": "thấp",
+     "summary_vi": "Nghị định gồm 5 chương, 54 điều, quy định cơ chế tiếp cận, khai thác dữ liệu và hoạt động của Trung tâm Sáng tạo, khai thác dữ liệu. Doanh nghiệp khởi nghiệp sáng tạo và doanh nghiệp khoa học, công nghệ được hỗ trợ một phần chi phí hoàn thiện sản phẩm dữ liệu, tối đa 1 tỷ đồng/dự án/năm trong 3 năm.",
+     "impact": "Doanh nghiệp bán lẻ ít chịu tác động trực tiếp. Có thể tham khảo khi hợp tác với nhà cung cấp giải pháp dữ liệu thuộc diện được ưu đãi.",
+     "source": {
+      "name": "Cổng thông tin điện tử Hà Tĩnh",
+      "url": "https://hatinh.gov.vn/vi/bai-viet/8-chinh-sach-moi-co-hieu-luc-tu-thang-122026-doanh-nghiep-can-luu-y"
      }
     }
    ]
