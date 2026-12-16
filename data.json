@@ -1,0 +1,936 @@
+{
+ "updated": "2026-12-16T09:51:59+07:00",
+ "fields": [
+  "Thương mại & khuyến mại",
+  "Thương mại điện tử",
+  "Quảng cáo & marketing",
+  "Dữ liệu & an ninh mạng",
+  "Người tiêu dùng & cạnh tranh",
+  "Lao động & nhân sự",
+  "Môi trường & ESG",
+  "Thuế & tài chính",
+  "Hàng hóa & sản phẩm",
+  "SHTT & nhãn hàng hóa",
+  "Hợp đồng & bất động sản"
+ ],
+ "bulletins": [
+  {
+   "date": "2026-12-16",
+   "highlight": "Ưu tiên hôm nay là hàng hóa rủi ro cao: Nghị định 372/2026/NĐ-CP bắt buộc truy xuất nguồn gốc từ 01/01/2027, trong khi Thông tư 36/2026/TT-BKHCN đã xếp đồ chơi trẻ em và một số đồ điện gia dụng vào nhóm này. Legal nên cùng bộ phận nhập khẩu lập danh sách mã hàng, kiểm tra hồ sơ hợp quy, dấu CR và nhãn phụ. Luật Kinh doanh bất động sản 2026 áp dụng cho phụ lục hợp đồng thuê ký từ 01/7/2027, còn Luật 51/2026/QH16 sửa quy định về quảng cáo ngoài trời. Chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT, nên vẫn chuẩn bị thuế suất 10% từ 01/01/2027. Từ hôm nay, bản tin theo dõi thêm lĩnh vực hàng hóa, sản phẩm; một số văn bản nền ban hành trước đây được bổ sung để tiện tra cứu.",
+   "items": [
+    {
+     "id": "nd372-2026",
+     "kind": "effective",
+     "no": "372/2026/NĐ-CP",
+     "title": "Nghị định quy định về hoạt động định danh, xác thực, truy xuất nguồn gốc sản phẩm, hàng hóa",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Chính phủ",
+     "issued": "2026-09-29",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Nghị định có hiệu lực từ 01/01/2027, được bổ sung vì chưa nêu trong các bản tin trước. Định danh, xác thực và truy xuất nguồn gốc là bắt buộc với hàng hóa rủi ro cao; hàng rủi ro trung bình và thấp được khuyến khích áp dụng. Danh mục và lộ trình do bộ quản lý ngành quyết định. Theo điểm a, b khoản 3 Điều 21, bên nhập khẩu tạo lập dữ liệu ban đầu, bên phân phối và bán lẻ cập nhật dữ liệu theo sự kiện truy xuất.",
+     "impact": "Doanh nghiệp vừa nhập khẩu vừa bán lẻ có thể chịu cả hai nhóm nghĩa vụ. Đồ chơi trẻ em và một số đồ điện gia dụng đã thuộc nhóm rủi ro cao theo Thông tư 36/2026/TT-BKHCN; dệt may thuộc nhóm rủi ro trung bình theo Thông tư 33/2026/TT-BCT nên là tự nguyện. Thực phẩm và mỹ phẩm cần kiểm tra riêng theo danh mục của bộ quản lý.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/thuong-mai/nghi-dinh-372-2026-nd-cp-quy-dinh-dinh-danh-xac-thuc-truy-xuat-nguon-goc-san-pham-449053-d1.html"
+     }
+    },
+    {
+     "id": "tt36-bkhcn-2026",
+     "kind": "effective",
+     "no": "36/2026/TT-BKHCN",
+     "title": "Thông tư ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Khoa học và Công nghệ",
+     "issued": "2026-06-30",
+     "effective": "2026-07-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Văn bản nền, đang có hiệu lực. Nhóm rủi ro cao gồm đồ chơi trẻ em và một số đồ điện gia dụng như máy sấy tóc, nồi cơm điện, ấm đun nước, quạt điện đến 125 W, lò nướng, bếp điện. Kết quả thử nghiệm dùng để chứng nhận hợp quy phải do tổ chức được công nhận, chỉ định hoặc thừa nhận thực hiện.",
+     "impact": "Doanh nghiệp bán đồ chơi hoặc đồ điện gia dụng cần đối chiếu từng mã hàng với Phụ lục I. Mặt hàng thuộc nhóm này phải có hồ sơ hợp quy và sẽ thuộc diện truy xuất nguồn gốc bắt buộc theo Nghị định 372/2026/NĐ-CP. Chưa tìm thấy lộ trình truy xuất chi tiết của Bộ Khoa học và Công nghệ.",
+     "source": {
+      "name": "Bộ Khoa học và Công nghệ",
+      "url": "https://mst.gov.vn/van-ban-phap-luat/25459.htm"
+     }
+    },
+    {
+     "id": "nd37-2026",
+     "kind": "effective",
+     "no": "37/2026/NĐ-CP",
+     "title": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Chất lượng sản phẩm, hàng hóa (có quy định về nhãn hàng hóa)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Chính phủ",
+     "issued": "2026-01-23",
+     "effective": "2026-01-23",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Văn bản nền, thay thế Nghị định 43/2017/NĐ-CP và Nghị định 111/2021/NĐ-CP về nhãn hàng hóa. Nhãn, bao bì in trước 23/01/2026 được dùng tiếp tối đa 2 năm; hàng đã nhập khẩu hoặc lưu thông trước ngày này được bán đến hết hạn sử dụng ghi trên nhãn. Nhãn điện tử không thay được nhãn vật lý đối với hàng nhập khẩu.",
+     "impact": "Bộ phận nhập khẩu cần rà mẫu nhãn phụ: tên, địa chỉ nhà sản xuất hoặc bên chịu trách nhiệm ở nước ngoài và cách ghi xuất xứ. Tồn kho nhãn, bao bì in theo mẫu cũ cần dùng hết hoặc thay trước 23/01/2028.",
+     "source": {
+      "name": "EY Việt Nam",
+      "url": "https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/yeu-cau-ghi-nhan-cap-nhat-theo-nghi-dinh-37-2026-nd-cp"
+     }
+    },
+    {
+     "id": "tt37-bct-2026",
+     "kind": "effective",
+     "no": "37/2026/TT-BCT",
+     "title": "Thông tư sửa đổi quy chuẩn kỹ thuật quốc gia về dệt may (QCVN 01:2017/BCT), đèn huỳnh quang và sơn",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-06-30",
+     "effective": "2026-07-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Văn bản nền, đang có hiệu lực. Sản phẩm dệt may thuộc phạm vi quy chuẩn phải công bố hợp quy, gắn dấu CR và ghi nhãn trước khi lưu thông. Danh mục mặt hàng áp dụng chuyển sang Thông tư 33/2026/TT-BCT; phương pháp thử formaldehyt và amin thơm được cập nhật.",
+     "impact": "Áp dụng với quần áo, khăn, chăn ga thuộc danh mục. Cần kiểm tra bản công bố hợp quy, dấu CR và phiếu thử của từng nhóm hàng; phiếu thử mới phải dùng đúng phương pháp đã cập nhật.",
+     "source": {
+      "name": "Tạp chí Công Thương",
+      "url": "https://tapchicongthuong.vn/bo-cong-thuong-ban-hanh-thong-tu-sua-doi-3-quy-chuan-ky-thuat-quoc-gia-doi-voi-det-may--den-huynh-quang-va-son-531617.htm"
+     }
+    },
+    {
+     "id": "dt-thay-nd119-2017",
+     "kind": "draft",
+     "no": "Dự thảo NĐ thay thế 119/2017/NĐ-CP",
+     "title": "Dự thảo Nghị định xử phạt vi phạm hành chính về tiêu chuẩn, quy chuẩn kỹ thuật, đo lường và chất lượng sản phẩm, hàng hóa",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Khoa học và Công nghệ (cơ quan chủ trì soạn thảo)",
+     "issued": "",
+     "effective": "",
+     "deadline": "Hạn góp ý trên Cổng của Bộ: 05/9/2026 (đã qua)",
+     "relevance": "cao",
+     "summary_vi": "Báo chí tiếp tục đưa tin về dự thảo trong tháng 12/2026. Mức phạt tối đa đề xuất là 1,5 tỷ đồng với cá nhân và 3 tỷ đồng với tổ chức; một số hành vi bị phạt từ 1 đến 5 lần giá trị hàng hóa vi phạm. Dự thảo bổ sung vi phạm về nhãn điện tử, truy xuất nguồn gốc và thông tin sản phẩm trên nền tảng số.",
+     "impact": "Rủi ro tăng với lỗi hợp quy, nhãn và thông tin sản phẩm trên website. Nên rà soát trước các mặt hàng giá trị lớn vì mức phạt có thể tính theo giá trị lô hàng. Theo dõi bản ban hành và ngày hiệu lực.",
+     "source": {
+      "name": "Báo Nhân Dân",
+      "url": "https://nhandan.vn/de-xuat-phat-toi-3-ti-dong-voi-to-chuc-vi-pham-ve-chat-luong-hang-hoa-post1009279.html"
+     }
+    },
+    {
+     "id": "nq15-2026-attp",
+     "kind": "effective",
+     "no": "15/2026/NQ-CP",
+     "title": "Nghị quyết tiếp tục tạm ngưng áp dụng Nghị định 46/2026/NĐ-CP và Nghị quyết 66.13/2026/NQ-CP về an toàn thực phẩm",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Chính phủ",
+     "issued": "2026-04-06",
+     "effective": "2026-04-06",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản nền. Trong thời gian tạm ngưng, Nghị định 15/2018/NĐ-CP tiếp tục áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và nghị định hướng dẫn có hiệu lực. Ngày 21/11/2026, Quốc hội lùi việc thông qua luật này sang Kỳ họp thứ 3.",
+     "impact": "Thủ tục tự công bố, đăng ký công bố và kiểm tra thực phẩm nhập khẩu vẫn theo Nghị định 15/2018/NĐ-CP. Chưa nên đổi hồ sơ theo Nghị định 46/2026/NĐ-CP.",
+     "source": {
+      "name": "Báo Nhân Dân",
+      "url": "https://nhandan.vn/tiep-tuc-tam-ngung-ap-dung-nghi-dinh-so-462026nd-cp-ve-an-toan-thuc-pham-post954080.html"
+     }
+    },
+    {
+     "id": "dt-nd-my-pham-2026",
+     "kind": "draft",
+     "no": "Dự thảo NĐ quản lý mỹ phẩm",
+     "title": "Dự thảo Nghị định quy định về quản lý mỹ phẩm",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Y tế (cơ quan chủ trì soạn thảo)",
+     "issued": "",
+     "effective": "",
+     "deadline": "Nguồn không nêu hạn góp ý",
+     "relevance": "trung bình",
+     "summary_vi": "Bản dự thảo cập nhật ngày 13/5/2026, chưa tìm thấy bản ban hành. Mỹ phẩm nhập khẩu phải có Số quản lý còn hiệu lực trên cơ sở dữ liệu quốc gia. Hồ sơ công bố gồm Giấy chứng nhận lưu hành tự do hoặc tài liệu thay thế, và tài liệu chứng minh nhà sản xuất đạt CGMP; cơ quan quản lý kiểm tra theo nhóm rủi ro A, B, C.",
+     "impact": "Doanh nghiệp nhập khẩu mỹ phẩm nên hỏi trước nhà sản xuất về CFS và chứng nhận ISO 22716 hoặc ASEAN CGMP. Phiếu công bố hiện hành vẫn theo Thông tư 06/2011/TT-BYT và các văn bản sửa đổi.",
+     "source": {
+      "name": "LuatVietnam – Dự thảo văn bản",
+      "url": "https://luatvietnam.vn/y-te/du-thao-nghi-dinh-quan-ly-my-pham-quy-dinh-chi-tiet-va-huong-dan-thuc-hien-436174-d10.html"
+     }
+    },
+    {
+     "id": "luat51-qh16-2026",
+     "kind": "effective",
+     "no": "51/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của 7 luật về văn hóa, thể thao và du lịch (có Luật Quảng cáo)",
+     "field": "Quảng cáo & marketing",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-21",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Luật đã có số hiệu, được thông qua ngày 21/11/2026 và có hiệu lực từ 01/3/2027; một số quy định áp dụng sớm từ 01/01/2027 hoặc từ 01/7/2027. Với Luật Quảng cáo, báo chí đưa tin luật bãi bỏ quy định về quy hoạch quảng cáo ngoài trời và bỏ giấy phép riêng cho kênh chương trình chuyên quảng cáo trên phát thanh, truyền hình. Chưa đọc được nguyên văn Điều 6, nên nội dung và mốc hiệu lực của phần quảng cáo cần đối chiếu Công báo.",
+     "impact": "Ảnh hưởng chủ yếu đến biển quảng cáo, banner ngoài trời tại cửa hàng và tòa nhà. Trước khi đặt banner mới năm 2027, cần kiểm tra quy chế quảng cáo ngoài trời của địa phương còn áp dụng hay không. Chưa thấy thông tin về thay đổi đối với quảng cáo trên mạng hoặc KOL.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-so-51-2026-qh16-sua-doi-luat-ve-van-hoa-the-thao-va-du-lich-186-116873-article.html"
+     }
+    },
+    {
+     "id": "luat48-kdbds-2026",
+     "kind": "effective",
+     "no": "Luật 48/2026/QH16",
+     "title": "Luật Kinh doanh bất động sản 2026",
+     "field": "Hợp đồng & bất động sản",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-21",
+     "effective": "2027-07-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Luật thay thế Luật Kinh doanh bất động sản số 29/2023/QH15 từ 01/7/2027. Hợp đồng đã xác lập theo luật cũ tiếp tục được thực hiện, nhưng nội dung sửa đổi, bổ sung từ ngày 01/7/2027 phải phù hợp với luật mới (khoản 6 Điều 63). Điều 14 và Điều 15 quy định quyền, nghĩa vụ của bên cho thuê, trong đó có thời hạn báo trước 30 ngày khi đơn phương chấm dứt, nếu các bên không có thỏa thuận khác.",
+     "impact": "Liên quan đến hợp đồng thuê mặt bằng cửa hàng. Phụ lục gia hạn hoặc điều chỉnh ký từ 01/7/2027 phải rà theo luật mới, nên cân nhắc hoàn tất trước mốc này các phụ lục đang đàm phán. Cần đối chiếu điều khoản chấm dứt, thời hạn báo trước và cho thuê lại với Điều 14, Điều 15.",
+     "source": {
+      "name": "Thư Viện Pháp Luật",
+      "url": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-2026-so-48-2026-QH16-725985.aspx"
+     }
+    },
+    {
+     "id": "dt-sua-nd145-2020-202612",
+     "kind": "draft",
+     "no": "Dự thảo NĐ sửa đổi 145/2020/NĐ-CP",
+     "title": "Dự thảo Nghị định sửa đổi, bổ sung một số điều của Nghị định 145/2020/NĐ-CP về điều kiện lao động và quan hệ lao động",
+     "field": "Lao động & nhân sự",
+     "issuer": "Bộ Nội vụ (cơ quan chủ trì soạn thảo)",
+     "issued": "",
+     "effective": "",
+     "deadline": "Đang thẩm định tại Bộ Tư pháp; nguồn không nêu hạn góp ý",
+     "relevance": "trung bình",
+     "summary_vi": "Theo tin ngày 10/12/2026, Bộ Tư pháp đang thẩm định dự thảo gồm 21 điều do Bộ Nội vụ soạn thảo. Dự thảo chuyển báo cáo sử dụng lao động sang Nền tảng hợp đồng lao động điện tử, cho phép người được ủy quyền của người sử dụng lao động tham gia đối thoại tại nơi làm việc, và bỏ thủ tục cấp phép cho thuê lại lao động để phù hợp với luật mới.",
+     "impact": "HR cần theo dõi cách nộp báo cáo sử dụng lao động 6 tháng và hằng năm, và chuẩn bị tài khoản trên Nền tảng hợp đồng lao động điện tử. Nếu doanh nghiệp dùng lao động thuê lại cho cửa hàng hoặc kho, cần rà lại điều kiện của nhà cung cấp. Chưa cần sửa Nội quy lao động theo dự thảo này.",
+     "source": {
+      "name": "Báo Tuyên Quang",
+      "url": "https://baotuyenquang.com.vn/xa-hoi/202612/de-xuat-sua-doi-bo-sung-mot-so-quy-dinh-ve-dieu-kien-lao-dong-va-quan-he-lao-dong-1c06570/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "highlight": "Văn bản đáng chú ý hôm nay là Luật 33/2026/QH16 sửa đổi Luật Thuế TNDN, Luật Thuế TNCN và Luật Thuế sử dụng đất phi nông nghiệp, có hiệu lực từ 01/01/2027. Điểm liên quan trực tiếp đến doanh nghiệp bán lẻ là chi đào tạo, đào tạo lại người lao động được bổ sung vào chi phí được trừ. Legal nên phối hợp Kế toán và HR rà soát cách hạch toán chi đào tạo cho kỳ tính thuế 2027. Đồng thời lưu ý mức giảm 2% thuế GTGT theo Nghị quyết 204/2025/QH15 vẫn chưa có thông tin gia hạn và sẽ hết hiệu lực sau 31/12/2026.",
+   "items": [
+    {
+     "id": "luat33-qh16-2026",
+     "kind": "effective",
+     "no": "33/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp và Luật Thuế thu nhập cá nhân",
+     "field": "Thuế & tài chính",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-20",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Luật được Quốc hội thông qua ngày 20/11/2026, có hiệu lực chủ yếu từ 01/01/2027 (một số nội dung thuế đất áp dụng từ 01/7/2027 hoặc 01/01/2028). Luật bổ sung chi phí được trừ khi tính thuế TNDN, trong đó có chi đào tạo, đào tạo lại người lao động; miễn thuế TNDN 3 năm cho doanh nghiệp nhỏ và vừa thành lập mới; cho doanh nghiệp, hộ kinh doanh doanh thu đến 10 tỷ đồng chọn phương pháp tính thuế. Ngày đăng Công báo cần đối chiếu.",
+     "impact": "Kế toán cần cập nhật danh mục chi phí được trừ từ kỳ tính thuế 2027, nhất là chi đào tạo nhân viên cửa hàng, và lưu hồ sơ chứng từ tương ứng. Theo dõi nghị định sửa Nghị định 320/2025/NĐ-CP và 253/2026/NĐ-CP (đang lấy ý kiến) để nắm điều kiện chi tiết.",
+     "source": {
+      "name": "Tạp chí Luật sư Việt Nam (lsvn.vn)",
+      "url": "https://lsvn.vn/quoc-hoi-thong-qua-3-luat-ve-thue-a182922.html"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "highlight": "Hôm nay không có văn bản mới thuộc phạm vi theo dõi.",
+   "items": []
+  },
+  {
+   "date": "2026-12-13",
+   "highlight": "Văn bản cần chú ý nhất hôm nay là Nghị định 436/2026/NĐ-CP sửa Nghị định 52/2024 về thanh toán không dùng tiền mặt, có hiệu lực từ 01/3/2027. Ngân hàng Nhà nước được thu hồi giấy phép ví điện tử, trung gian thanh toán vi phạm, và tổ chức bị thu hồi phải thanh lý hợp đồng trong 30 ngày. Legal nên rà soát hợp đồng với các đơn vị ví điện tử, cổng thanh toán: điều khoản chấm dứt, đối soát và hoàn trả tiền. Đồng thời, Quyết định 2427/QĐ-TTg là lộ trình soạn thảo 103 văn bản hướng dẫn, trong đó có các nghị định thuế TNDN, TNCN và BHXH; cần theo dõi để góp ý khi dự thảo được đăng.",
+   "items": [
+    {
+     "id": "qd2427-ttg-2026",
+     "kind": "effective",
+     "no": "2427/QĐ-TTg",
+     "title": "Quyết định ban hành Danh mục và phân công cơ quan chủ trì soạn thảo 103 văn bản quy định chi tiết thi hành các luật, nghị quyết thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+     "field": "Thuế & tài chính",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-11",
+     "effective": "2026-12-11",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Thủ tướng giao các bộ soạn thảo 103 văn bản hướng dẫn 36 luật và 1 nghị quyết vừa thông qua. Bộ Tài chính chủ trì sửa các nghị định về thuế TNDN (320/2025), thuế TNCN (253/2026) và thuế hộ kinh doanh (68/2026); Bộ Nội vụ chủ trì nghị định hướng dẫn Luật Bảo hiểm xã hội sửa đổi (hiệu lực 01/3/2027); Bộ Công an chủ trì 9 nghị định xử phạt (hiệu lực 01/01/2028). Mục tiêu là văn bản hướng dẫn có hiệu lực cùng thời điểm với luật.",
+     "impact": "Là lộ trình để Legal dự báo các dự thảo sắp đăng lấy ý kiến (thuế TNDN, TNCN, BHXH, nhà ở, kinh doanh bất động sản). Theo dõi để góp ý kịp thời, đặc biệt nghị định thuế TNCN ảnh hưởng tính lương nhân viên và nghị định BHXH ảnh hưởng chi phí nhân sự từ 01/3/2027.",
+     "source": {
+      "name": "VietnamPlus",
+      "url": "https://www.vietnamplus.vn/phan-cong-soan-thao-103-van-ban-quy-dinh-chi-tiet-thi-hanh-37-luat-nghi-quyet-post1154105.vnp"
+     }
+    },
+    {
+     "id": "nd436-2026",
+     "kind": "effective",
+     "no": "436/2026/NĐ-CP",
+     "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định 52/2024/NĐ-CP về thanh toán không dùng tiền mặt",
+     "field": "Thuế & tài chính",
+     "issuer": "Chính phủ",
+     "issued": "",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Nghị định bổ sung cơ chế Ngân hàng Nhà nước thu hồi giấy phép dịch vụ trung gian thanh toán, kể cả ví điện tử không xác minh định danh, không đối chiếu sinh trắc học hoặc không duy trì số dư đảm bảo. Khi bị thu hồi, tổ chức phải ngừng cung ứng ngay và thanh lý hợp đồng với các bên trong 30 ngày. Nghị định cũng sửa điều kiện đóng tài khoản thanh toán. Ngày ký chưa xác định (báo đưa tin 08/12/2026), cần đối chiếu Công báo.",
+     "impact": "Doanh nghiệp nhận thanh toán qua ví điện tử và cổng thanh toán tại cửa hàng và trên website. Rà soát hợp đồng với các đơn vị trung gian thanh toán: điều khoản chấm dứt khi bị thu hồi giấy phép, thời hạn đối soát và hoàn trả tiền treo, và phương án thay thế để không gián đoạn bán hàng.",
+     "source": {
+      "name": "CafeF",
+      "url": "https://cafef.vn/sua-doi-bo-sung-quy-dinh-thanh-toan-khong-dung-tien-mat-188261208074556423.chn"
+     }
+    },
+    {
+     "id": "nd439-2026",
+     "kind": "effective",
+     "no": "439/2026/NĐ-CP",
+     "title": "Nghị định quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Chính phủ",
+     "issued": "",
+     "effective": "2027-02-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Nghị định quy định điều kiện thành lập và hoạt động kho ngoại quan, địa điểm thu gom hàng lẻ (CFS), địa điểm tập kết, kiểm tra, giám sát hải quan, gồm vị trí, diện tích tối thiểu, hệ thống kết nối với hải quan và camera lưu dữ liệu tối thiểu 6 tháng. Văn bản được công bố ngày 11/12/2026; ngày ký cần đối chiếu Công báo.",
+     "impact": "Không phát sinh nghĩa vụ trực tiếp cho doanh nghiệp. Logistics có thể xác nhận với đơn vị kho, forwarder rằng địa điểm tập kết hàng nhập khẩu của doanh nghiệp đáp ứng điều kiện mới từ 01/02/2027 để tránh chậm thông quan.",
+     "source": {
+      "name": "Báo Chính phủ",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-11-12-2026-102261211194458221.htm"
+     }
+    },
+    {
+     "id": "luat62-qh16-2026",
+     "kind": "effective",
+     "no": "62/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập",
+     "field": "Thuế & tài chính",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-21",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Luật bãi bỏ điều kiện kinh doanh và thủ tục cấp phép trước đối với dịch vụ kế toán, chuyển sang hậu kiểm. Người cung cấp dịch vụ kế toán trưởng phải có chứng chỉ hành nghề, chứng chỉ bồi dưỡng kế toán trưởng và tối thiểu 2 năm kinh nghiệm; cấm cho thuê, cho mượn chứng chỉ. Số hiệu vừa được công bố; luật có hiệu lực từ 01/3/2027.",
+     "impact": "Tác động gián tiếp. Khi ký hoặc gia hạn hợp đồng dịch vụ kế toán, kiểm toán, Accounting và Legal kiểm tra chứng chỉ của người thực hiện theo tiêu chuẩn mới và bổ sung cam kết tương ứng trong hợp đồng.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/legal-updates/overview-of-law-no-62-2026-qh16-on-accounting-and-independent-audit-892-117024-article.html"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "highlight": "Trong 1–3 ngày qua không có nghị định, thông tư mới thuộc phạm vi theo dõi có tác động đáng kể đến doanh nghiệp bán lẻ; văn bản trung ương công bố ngày 09–10/12/2026 chủ yếu là quyết định tổ chức, văn bản hợp nhất và văn bản ngành y tế, giáo dục, xây dựng. Bản tin ghi nhận hai quyết định mức độ thấp: 3308/QĐ-BCT về Nền tảng quản lý thương mại và thị trường và 1547/QĐ-BNV về kết nối cơ sở dữ liệu tai nạn lao động. Điểm cần làm gấp vẫn là thuế GTGT: đến 12/12/2026 chưa có văn bản gia hạn giảm 2%, nên Legal cần phối hợp Kế toán và EC Team chốt kế hoạch cập nhật giá, POS và hóa đơn điện tử về 10% từ 01/01/2027. Song song, rà thể lệ khuyến mại Tết và hồ sơ định danh gian hàng trên sàn trước mốc 01/01/2027 của Nghị định 248/2026/NĐ-CP.",
+   "items": [
+    {
+     "id": "qd3308-bct-2026",
+     "kind": "effective",
+     "no": "3308/QĐ-BCT",
+     "title": "Quyết định về phạm vi và tính năng của Nền tảng quản lý thương mại và thị trường",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-12-10",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Bộ Công Thương xác định phạm vi và các tính năng của Nền tảng quản lý thương mại và thị trường, một nền tảng số do Cục Quản lý và Phát triển thị trường trong nước chủ trì. Đây là văn bản quản lý nội bộ ngành; bản tóm tắt công khai chưa nêu nghĩa vụ mới cho doanh nghiệp. Ngày hiệu lực cần đối chiếu văn bản gốc.",
+     "impact": "Chưa phát sinh nghĩa vụ trực tiếp cho doanh nghiệp. Nền tảng có thể được dùng để giám sát niêm yết giá, khuyến mại và hàng hóa lưu thông, nên Legal theo dõi khi Bộ Công Thương hướng dẫn kết nối dữ liệu với doanh nghiệp.",
+     "source": {
+      "name": "Thư viện Pháp luật – Văn bản mới",
+      "url": "https://thuvienphapluat.vn/van-ban-moi"
+     }
+    },
+    {
+     "id": "qd1547-bnv-2026",
+     "kind": "effective",
+     "no": "1547/QĐ-BNV",
+     "title": "Quyết định hướng dẫn kỹ thuật kết nối, khai thác và sử dụng dữ liệu trong Cơ sở dữ liệu về tai nạn lao động",
+     "field": "Lao động & nhân sự",
+     "issuer": "Bộ Nội vụ",
+     "issued": "2026-12-10",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Bộ Nội vụ ban hành hướng dẫn kỹ thuật về kết nối, khai thác và sử dụng dữ liệu trong cơ sở dữ liệu về tai nạn lao động. Văn bản chủ yếu hướng tới cơ quan quản lý và đơn vị kết nối hệ thống. Ngày hiệu lực cần đối chiếu văn bản gốc.",
+     "impact": "Tác động thấp. HR tiếp tục khai báo, thống kê tai nạn lao động theo quy định hiện hành; lưu ý dữ liệu tai nạn lao động có thể chứa dữ liệu sức khỏe của nhân viên, cần xử lý đúng yêu cầu của Luật BVDLCN 91/2025 khi gửi cơ quan nhà nước.",
+     "source": {
+      "name": "Thư viện Pháp luật – Văn bản mới",
+      "url": "https://thuvienphapluat.vn/van-ban-moi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "highlight": "Trong 1–3 ngày qua không có nghị định, thông tư mới ban hành thuộc phạm vi theo dõi; các văn bản trung ương công bố ngày 08–10/12/2026 chủ yếu thuộc giáo dục, y tế, xây dựng, hải quan (tổ chức bộ máy) và ngân hàng. Bản tin ghi nhận dự thảo Nghị định sửa các nghị định hướng dẫn Luật Sở hữu trí tuệ (65/2023, 79/2023, 17/2023/NĐ-CP) do Bộ Khoa học và Công nghệ chủ trì, trọng tâm là cải cách hoạt động giám định; hạn góp ý là hôm nay 11/12/2026 nên chỉ cần theo dõi bản ban hành. Hôm nay cũng là hạn góp ý dự thảo sửa các nghị định thuế TNDN, TNCN (cần đối chiếu hạn trên Cổng). Đến 10/12/2026 vẫn chưa có văn bản gia hạn giảm 2% thuế GTGT, nên Legal cần phối hợp Kế toán và EC Team chuẩn bị cập nhật giá, POS và hóa đơn điện tử về thuế suất 10% từ 01/01/2027.",
+   "items": [
+    {
+     "id": "dt-nd-sua-65-17-79-2023-shtt-20261211",
+     "kind": "draft",
+     "no": "Dự thảo NĐ sửa đổi 65/2023/NĐ-CP, 79/2023/NĐ-CP, 17/2023/NĐ-CP",
+     "title": "Dự thảo Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Bộ Khoa học và Công nghệ (cơ quan chủ trì soạn thảo)",
+     "issued": "2026-12-08",
+     "effective": "",
+     "deadline": "Hạn góp ý 11/12/2026",
+     "relevance": "thấp",
+     "summary_vi": "Bộ Khoa học và Công nghệ lấy ý kiến dự thảo sửa đồng thời Nghị định 65/2023/NĐ-CP (sở hữu công nghiệp), 79/2023/NĐ-CP (giống cây trồng) và 17/2023/NĐ-CP (quyền tác giả, quyền liên quan), dự kiến hiệu lực tháng 3/2027. Trọng tâm là hoạt động giám định sở hữu trí tuệ: thay \"giám định viên\" bằng \"cá nhân giám định\", bãi bỏ thủ tục cấp Giấy chứng nhận tổ chức giám định và Thẻ giám định viên, bổ sung nghĩa vụ không làm sai lệch kết quả giám định. Phần nội dung công khai chưa thấy sửa đổi trực tiếp về nhãn hiệu.",
+     "impact": "Tác động trực tiếp với doanh nghiệp bán lẻ thấp. Khi xử lý hàng giả, hàng xâm phạm nhãn hiệu của doanh nghiệp (đặc biệt mùa cao điểm Tết), cần lưu ý đơn vị giám định có thể là cá nhân giám định độc lập, nên kiểm tra năng lực và lĩnh vực đã thông báo trước khi thuê. Hạn góp ý là hôm nay, chỉ cần theo dõi bản ban hành.",
+     "source": {
+      "name": "LuatVietnam – Dự thảo văn bản",
+      "url": "https://luatvietnam.vn/khoa-hoc/du-thao-nghi-dinh-sua-doi-bo-sung-mot-so-dieu-cua-cac-nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-thi-hanh-luat-so-huu-tri-tue-459739-d10.html"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "highlight": "Không có nghị định, thông tư mới thuộc phạm vi theo dõi được ban hành trong 1–3 ngày qua; các nghị định Chính phủ công bố ngày 08/12/2026 (434, 437/2026/NĐ-CP) thuộc lĩnh vực quốc phòng và quá cảnh hải quan, không ảnh hưởng hoạt động bán lẻ. Bản tin bổ sung Chỉ thị 40/CT-TTg (21/11/2026) về kích cầu tiêu dùng cuối năm và Tết Nguyên đán 2027, trong đó yêu cầu quản lý thị trường tăng cường kiểm tra niêm yết giá, thương mại điện tử, nguồn gốc hàng hóa và hàng xâm phạm sở hữu trí tuệ. Legal nên phối hợp Marketing, EC Team và vận hành cửa hàng rà soát niêm yết giá, nhãn phụ và thể lệ khuyến mại Tết trước cao điểm. Lưu ý hạn góp ý dự thảo sửa các nghị định thuế TNDN, TNCN là 11/12/2026, và mức giảm 2% thuế GTGT hết hiệu lực sau 31/12/2026 (chưa có thông tin gia hạn).",
+   "items": [
+    {
+     "id": "ct-40-ttg-2026",
+     "kind": "effective",
+     "no": "40/CT-TTg",
+     "title": "Chỉ thị về thực hiện các giải pháp kích cầu tiêu dùng, phát triển thị trường trong nước những tháng cuối năm 2026 và dịp Tết Nguyên đán 2027",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-11-21",
+     "effective": "2026-11-21",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Thủ tướng yêu cầu Bộ Công Thương và các địa phương tổ chức chương trình khuyến mại tập trung, hội chợ, kết nối cung cầu dịp cuối năm và Tết Nguyên đán 2027, đồng thời xây dựng cơ chế phát triển hệ thống outlet, kinh tế ban đêm. Lực lượng quản lý thị trường được chỉ đạo tăng cường kiểm tra niêm yết giá, thương mại điện tử, hàng không rõ nguồn gốc, hàng giả, hàng xâm phạm sở hữu trí tuệ và hàng kém chất lượng. Hiệp hội, doanh nghiệp phải cung cấp thông tin hàng hóa chính xác và giải quyết kịp thời khiếu nại của người tiêu dùng.",
+     "impact": "Mùa bán hàng cuối năm, Tết 2027 là giai đoạn QLTT kiểm tra cao điểm: doanh nghiệp cần rà soát niêm yết giá tại cửa hàng và website, nhãn phụ tiếng Việt và hồ sơ nguồn gốc hàng nhập khẩu, thể lệ chương trình khuyến mại Tết và quy trình xử lý khiếu nại khách hàng. Có thể cân nhắc tham gia các chương trình khuyến mại tập trung do Bộ Công Thương, địa phương tổ chức. Ban hành 21/11/2026, chưa nêu trong các bản tin trước.",
+     "source": {
+      "name": "Lawgical (lawgical.vn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/chi-thi-40-ct-ttg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "highlight": "Không có nghị định mới thuộc phạm vi theo dõi được ban hành trong 1–3 ngày qua; bản tin bổ sung Nghị định 424/2026/NĐ-CP (ban hành 27/11/2026) chưa nêu trước đây. Từ 01/02/2027, mức đóng vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp là 0,3% đến hết 2027, rồi 0,5% từ 2028; HR và Kế toán cần cập nhật ngân sách lương 2027. Lưu ý mức giảm 2% thuế GTGT theo Nghị quyết 204/2025/QH15 hết hiệu lực sau 31/12/2026: từ 01/01/2027 hàng hóa đang chịu 8% quay về 10%, cần điều chỉnh giá niêm yết, hệ thống POS và hóa đơn điện tử. Bộ Tài chính cũng đang lấy ý kiến dự thảo sửa các nghị định thuế TNDN, TNCN, hạn góp ý dự kiến 11/12/2026.",
+   "items": [
+    {
+     "id": "nd-424-2026",
+     "kind": "effective",
+     "no": "424/2026/NĐ-CP",
+     "title": "Nghị định quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp",
+     "field": "Lao động & nhân sự",
+     "issuer": "Chính phủ",
+     "issued": "2026-11-27",
+     "effective": "2027-02-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Mức đóng vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp là 0,3% quỹ tiền lương đóng BHXH từ 01/02/2027 đến 31/12/2027 và 0,5% từ 01/01/2028. Doanh nghiệp mới chuyển đổi từ hộ kinh doanh, hợp tác xã có 1–10 lao động được đóng 0% trong 12 tháng. Nghị định thay thế Nghị định 58/2020/NĐ-CP; doanh nghiệp đã được duyệt mức 0,3% theo quy định cũ tiếp tục áp dụng đến hết thời hạn được duyệt.",
+     "impact": "Phí BHXH phần tai nạn lao động của doanh nghiệp giảm xuống 0,3% trong năm 2027 (nếu đang đóng 0,5%), rồi quay lại 0,5% từ 2028. HR và Kế toán cần cập nhật bảng tính lương, ngân sách nhân sự 2027–2028; hồ sơ xin mức 0,3% đang chờ duyệt sẽ không được xử lý tiếp. Ban hành 27/11/2026, chưa nêu trong các bản tin trước.",
+     "source": {
+      "name": "Luật sư Việt Nam (lsvn.vn)",
+      "url": "https://lsvn.vn/quy-dinh-moi-ve-muc-dong-bhxh-bat-buoc-vao-quy-bao-hiem-tai-nan-lao-dong-benh-nghe-nghiep-a183366.html"
+     }
+    },
+    {
+     "id": "dt-sua-nd320-2026-12",
+     "kind": "draft",
+     "no": "Dự thảo NĐ sửa đổi 320/2025/NĐ-CP, 253/2026/NĐ-CP, 68/2026/NĐ-CP, 53/2011/NĐ-CP",
+     "title": "Dự thảo Nghị định sửa đổi, bổ sung một số điều của các nghị định hướng dẫn Luật Thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, thuế đối với hộ kinh doanh và thuế sử dụng đất phi nông nghiệp",
+     "field": "Thuế & tài chính",
+     "issuer": "Bộ Tài chính (đăng trên Cổng TTĐT Chính phủ)",
+     "issued": "2026-12-01",
+     "effective": "",
+     "deadline": "Hạn góp ý 11/12/2026 (cổng ghi 11/12/2027, cần đối chiếu)",
+     "relevance": "thấp",
+     "summary_vi": "Bộ Tài chính đăng dự thảo nghị định sửa đồng thời Nghị định 320/2025 (thuế TNDN), 253/2026 (thuế TNCN), 68/2026 (hộ, cá nhân kinh doanh) và 53/2011 (thuế đất phi nông nghiệp). Hồ sơ gồm tờ trình, dự thảo, bảng so sánh và bản hợp nhất; nội dung sửa đổi cụ thể chưa được tóm tắt công khai.",
+     "impact": "Kế toán nên xem bảng so sánh để xác định thay đổi về chi phí được trừ thuế TNDN và khấu trừ thuế TNCN của nhân viên; Legal chỉ cần theo dõi nếu có thay đổi về chứng từ, hợp đồng. Liên quan gián tiếp đến người bán là hộ, cá nhân kinh doanh (KOC, affiliate) qua Nghị định 68/2026.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ",
+      "url": "https://chinhphu.vn/du-thao-vbqppl/du-thao-nghi-dinh-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-320-2025-nd-cp-quy-dinh-chi-tiet-7970"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "highlight": "Không có nghị định mới thuộc phạm vi theo dõi được ban hành trong 1–3 ngày qua; bản tin hôm nay bổ sung hai luật Quốc hội thông qua cuối tháng 11 chưa nêu trong các bản tin trước. Quan trọng nhất với vai trò DPO là Luật An ninh dữ liệu (thông qua 20/11/2026, hiệu lực 01/7/2027): phân dữ liệu thành 5 cấp độ rủi ro, từ cấp 3 phải đánh giá rủi ro và kiểm toán an ninh dữ liệu. Legal nên đưa việc phân cấp dữ liệu và rà soát hợp đồng với bên xử lý dữ liệu vào kế hoạch tuân thủ năm 2027, cùng chương trình PDP hiện có. Luật 52/2026/QH16 thêm 2 ngày nghỉ lễ (27/7, 24/11) từ 01/3/2027, HR cần cập nhật Nội quy lao động. Quyết định 1828/QĐ-CHQ về kiểm tra xuất xứ sau thông quan có hiệu lực 15/12/2026.",
+   "items": [
+    {
+     "id": "luat-andl-2026",
+     "kind": "effective",
+     "no": "Luật An ninh dữ liệu (số hiệu: cần đối chiếu Công báo)",
+     "title": "Luật An ninh dữ liệu",
+     "field": "Dữ liệu & an ninh mạng",
+     "issuer": "Quốc hội khóa XVI (Kỳ họp thứ Hai)",
+     "issued": "2026-11-20",
+     "effective": "2027-07-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Luật gồm 6 chương, 28 điều, phân dữ liệu thành 5 cấp độ rủi ro do chủ quản dữ liệu tự xác định. Từ cấp 3 trở lên phải đánh giá tác động rủi ro và kiểm toán an ninh dữ liệu; cấp 4–5 phải gửi báo cáo kiểm toán cho cơ quan chuyên trách. Bên xử lý dữ liệu thuê ngoài chỉ được dùng đúng phạm vi, mục đích và phải trả lại hoặc tiêu hủy dữ liệu khi kết thúc hợp đồng; cấm che giấu sự cố hoặc cố ý hạ cấp độ rủi ro.",
+     "impact": "Song song với Luật Bảo vệ dữ liệu cá nhân, doanh nghiệp cần lập danh mục và tự phân cấp dữ liệu (dữ liệu hội viên, giao dịch website/app), xác định dữ liệu nào có thể từ cấp 3 trở lên. Rà soát hợp đồng với bên xử lý dữ liệu (đơn vị phát triển phần mềm, sao lưu dữ liệu, nhà cung cấp cloud) để bổ sung điều khoản trả lại/tiêu hủy dữ liệu và phân định trách nhiệm bảo vệ dữ liệu. Thông qua ngày 20/11/2026 nhưng chưa nêu trong các bản tin trước; số hiệu luật cần đối chiếu Công báo.",
+     "source": {
+      "name": "Báo Công Thương",
+      "url": "https://congthuong.vn/quoc-hoi-thong-qua-luat-an-ninh-du-lieu-co-hieu-luc-tu-ngay-1-7-2027-482064.html"
+     }
+    },
+    {
+     "id": "luat-52-2026-qh16",
+     "kind": "effective",
+     "no": "52/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm",
+     "field": "Lao động & nhân sự",
+     "issuer": "Quốc hội khóa XVI",
+     "issued": "2026-11-21",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Bổ sung 2 ngày nghỉ lễ hưởng nguyên lương: 27/7 (Ngày Thương binh – Liệt sĩ) và 24/11 (Ngày Văn hóa Việt Nam), nâng tổng số ngày nghỉ lễ từ 11 lên 13 ngày (khoản 8 Điều 1, bổ sung điểm g, h khoản 1 Điều 112 Bộ luật Lao động). Hoạt động cho thuê lại lao động chuyển từ cấp giấy phép sang ký quỹ và thông báo; bên thuê lại phải yêu cầu doanh nghiệp cho thuê trả lương nếu doanh nghiệp này vi phạm. Có hiệu lực từ 01/3/2027.",
+     "impact": "HR cần cập nhật Nội quy lao động, lịch nghỉ lễ năm 2027 và cách tính lương làm thêm ngày lễ (300%) cho nhân viên cửa hàng làm việc ngày 27/7 và 24/11. Nếu doanh nghiệp dùng lao động thuê lại cho cửa hàng hoặc kho, cần rà soát hợp đồng với đơn vị cung cấp theo cơ chế ký quỹ mới và nghĩa vụ giám sát trả lương.",
+     "source": {
+      "name": "LuatVietnam (04/12/2026)",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/tu-01-3-2026-ngay-27-7-la-ngay-nghi-le-huong-nguyen-luong-186-116037-article.html"
+     }
+    },
+    {
+     "id": "qd1828-chq-2026",
+     "kind": "effective",
+     "no": "1828/QĐ-CHQ",
+     "title": "Quyết định ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi được thông quan",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Cục Hải quan",
+     "issued": "2026-11-12",
+     "effective": "2026-12-15",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Quy trình hướng dẫn công chức hải quan kiểm tra sau thông quan khai báo xuất xứ, chứng từ chứng nhận xuất xứ và tài liệu liên quan trong hồ sơ hải quan, theo nguyên tắc quản lý rủi ro, căn cứ Thông tư 33/2023/TT-BTC và Thông tư 124/2026/TT-BTC. Mỗi hồ sơ được kiểm tra trong 15 ngày; dấu hiệu vi phạm là nguồn thông tin cho kiểm tra sau thông quan.",
+     "impact": "Hàng nhập khẩu hưởng ưu đãi thuế theo C/O (Nhật Bản, ASEAN, Trung Quốc) có thể bị kiểm tra lại sau thông quan. Đề nghị bộ phận nhập khẩu lưu đầy đủ C/O, chứng từ vận tải và đối chiếu thông tin xuất xứ trên nhãn phụ với khai báo hải quan.",
+     "source": {
+      "name": "LuatVietnam – Chính sách mới tháng 12/2026 cho doanh nghiệp",
+      "url": "https://luatvietnam.vn/linh-vuc-khac/chinh-sach-moi-co-hieu-luc-thang-12-2026-danh-cho-doanh-nghiep-883-116391-article.html"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "highlight": "Không có nghị định mới ban hành trong 1–3 ngày qua thuộc phạm vi theo dõi; các nghị định có hiệu lực tuần này (394, 395/2026/NĐ-CP) không liên quan đến bán lẻ, còn Nghị định 396/2026/NĐ-CP (12/12) đã nêu trong bản tin trước. Điểm cần tận dụng ngay là Chương trình khuyến mại tập trung quốc gia lần 2 năm 2026 theo Quyết định 2210/QĐ-BCT, đang diễn ra từ 01/12/2026 đến 05/01/2027 với mức giảm giá tối đa 100% theo Thông tư 39/2025/TT-BCT. Legal nên báo Marketing và EC Team: chương trình giảm sâu hơn 50% chỉ an toàn khi nằm trọn trong khung thời gian này và thể lệ dẫn chiếu đúng căn cứ. Nghị định thay thế Nghị định 91/2020 về tin nhắn, cuộc gọi rác vẫn chưa được ký.",
+   "items": [
+    {
+     "id": "qd2210-bct-2026",
+     "kind": "effective",
+     "no": "2210/QĐ-BCT",
+     "title": "Quyết định tổ chức Chương trình khuyến mại tập trung quốc gia lần 2 năm 2026 (The Second Vietnam Grand Sale 2026)",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Bộ Công Thương (Thứ trưởng Nguyễn Sinh Nhật Tân ký)",
+     "issued": "2026-09-10",
+     "effective": "2026-12-01",
+     "deadline": "Kết thúc 05/01/2027",
+     "relevance": "cao",
+     "summary_vi": "Chương trình diễn ra trên toàn quốc từ 01/12/2026 đến 05/01/2027; mọi thương nhân được phép kinh doanh đều được tham gia, không qua xét chọn. Trong thời gian chương trình, hạn mức giá trị hàng hóa dùng để khuyến mại và mức giảm giá tối đa là 100%, theo khoản 4 Điều 3 và khoản 2 Điều 4 Thông tư 39/2025/TT-BCT (còn hiệu lực).",
+     "impact": "Doanh nghiệp có thể áp dụng mức giảm giá trên 50% cho các chương trình cuối năm và Tết (cửa hàng và website) nếu thời gian khuyến mại nằm trọn trong 01/12/2026–05/01/2027. Thể lệ cần dẫn chiếu Quyết định 2210/QĐ-BCT và vẫn thực hiện thủ tục thông báo khuyến mại như thường lệ; bài báo không nêu thủ tục riêng, cần đối chiếu văn bản gốc.",
+     "source": {
+      "name": "Tạp chí Công Thương",
+      "url": "https://tapchicongthuong.vn/bo-cong-thuong-tiep-tuc-to-chuc-chuong-trinh-khuyen-mai-tap-trung-quoc-gia-lan-2-nam-2026-549146.htm"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "highlight": "Hôm nay không có văn bản mới thuộc phạm vi theo dõi.",
+   "items": []
+  },
+  {
+   "date": "2026-12-05",
+   "highlight": "Hôm nay không có văn bản mới thuộc phạm vi theo dõi.",
+   "items": []
+  },
+  {
+   "date": "2026-12-04",
+   "highlight": "Văn bản quan trọng nhất tuần này là Nghị định 393/2026/NĐ-CP về người lao động nước ngoài, có hiệu lực từ 05/12/2026. Cùng ngày, Quyết định 1412/QĐ-BNV áp dụng bộ thủ tục mới cấp, gia hạn giấy phép lao động tại UBND cấp tỉnh, nên HR cần rà lại hồ sơ của nhân sự nước ngoài theo biểu mẫu mới. Ngày 03/12, Thủ tướng ban hành Quyết định 2368/QĐ-TTg về chống hàng giả trên nền tảng số giai đoạn 2027–2030: yêu cầu xác thực danh tính người livestream và người làm affiliate, tăng kiểm tra tối thiểu 20%/năm, tác động đến gian hàng của doanh nghiệp trên sàn và chương trình affiliate. Bộ Công an đang hoàn thiện Nghị định thay thế Nghị định 91/2020 về chống tin nhắn, thư điện tử, cuộc gọi rác (dự kiến tháng 12/2026), ảnh hưởng trực tiếp đến SMS/email marketing và luồng xin đồng ý trên app thành viên. Luật sửa đổi 4 luật (Thương mại, Cạnh tranh, Quản lý ngoại thương, Bảo vệ quyền lợi người tiêu dùng) có hiệu lực 01/07/2027.",
+   "items": [
+    {
+     "id": "nd393-2026",
+     "kind": "effective",
+     "no": "393/2026/NĐ-CP",
+     "title": "Nghị định quy định về người lao động nước ngoài làm việc tại Việt Nam",
+     "field": "Lao động & nhân sự",
+     "issuer": "Chính phủ (Phó Thủ tướng Phạm Thị Thanh Trà ký)",
+     "issued": "2026-10-20",
+     "effective": "2026-12-05",
+     "relevance": "cao",
+     "summary_vi": "Thay thế Nghị định 219/2025/NĐ-CP, gồm 5 chương 37 điều. Văn bản quy định cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và xác nhận trường hợp không thuộc diện cấp phép. Nhóm được miễn có: chủ sở hữu hoặc thành viên góp vốn từ 3 tỷ đồng trong công ty TNHH (hoặc thành viên HĐQT công ty cổ phần với mức góp tương ứng), lao động ngắn hạn, di chuyển nội bộ doanh nghiệp trong 11 ngành dịch vụ, chuyên gia công nghệ chiến lược.",
+     "impact": "HR cần rà soát giấy phép lao động của nhân sự nước ngoài đang làm việc và hồ sơ đang xin, đồng thời kiểm tra lại danh mục 11 ngành dịch vụ áp dụng miễn cho di chuyển nội bộ.",
+     "source": {
+      "name": "Tạp chí Luật sư Việt Nam",
+      "url": "https://lsvn.vn/chinh-sach-moi-co-hieu-luc-tu-thang-12-2026-a183336.html"
+     }
+    },
+    {
+     "id": "nd401-2026",
+     "kind": "effective",
+     "no": "401/2026/NĐ-CP",
+     "title": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực công nghiệp công nghệ số",
+     "field": "Dữ liệu & an ninh mạng",
+     "issuer": "Chính phủ (Phó Thủ tướng Hồ Quốc Dũng ký)",
+     "issued": "2026-11-04",
+     "effective": "2026-12-22",
+     "relevance": "thấp",
+     "summary_vi": "Mức phạt tối đa 100 triệu đồng với cá nhân và 200 triệu đồng với tổ chức. Văn bản bãi bỏ Điều 74 và Điều 76 Nghị định 15/2020/NĐ-CP. Lưu ý: các nguồn tin ghi ngày hiệu lực khác nhau (01/12 hoặc 22/12/2026), cần đối chiếu Công báo.",
+     "impact": "Chủ yếu điều chỉnh doanh nghiệp công nghệ số, doanh nghiệp bán lẻ ít chịu tác động trực tiếp. Có thể dùng làm căn cứ khi đàm phán hợp đồng với nhà cung cấp IT/app.",
+     "source": {
+      "name": "Tạp chí Luật sư Việt Nam",
+      "url": "https://lsvn.vn/chinh-sach-moi-co-hieu-luc-tu-thang-12-2026-a183336.html"
+     }
+    },
+    {
+     "id": "nd396-2026",
+     "kind": "effective",
+     "no": "396/2026/NĐ-CP",
+     "title": "Nghị định sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+     "field": "Môi trường & ESG",
+     "issuer": "Chính phủ (Phó Thủ tướng Hồ Quốc Dũng ký)",
+     "issued": "",
+     "effective": "2026-12-12",
+     "relevance": "thấp",
+     "summary_vi": "Văn bản xác định cơ quan cấp tài khoản trên hệ thống đăng ký quốc gia về hạn ngạch phát thải và tín chỉ carbon theo từng nhóm đối tượng. Dự án carbon rừng thực hiện theo Nghị định 180/2026/NĐ-CP.",
+     "impact": "Chỉ là tham chiếu nền cho các thông điệp ESG và chương trình tái chế, tái sử dụng. Doanh nghiệp cần tự kiểm tra có thuộc danh mục cơ sở phải kiểm kê hay không.",
+     "source": {
+      "name": "Tạp chí Luật sư Việt Nam",
+      "url": "https://lsvn.vn/chinh-sach-moi-co-hieu-luc-tu-thang-12-2026-a183336.html"
+     }
+    },
+    {
+     "id": "luat-sd-4-luat-2026",
+     "kind": "effective",
+     "no": "Luật …/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng",
+     "field": "Người tiêu dùng & cạnh tranh",
+     "issuer": "Quốc hội (thông qua ngày 13/11/2026)",
+     "issued": "2026-11-13",
+     "effective": "2027-07-01",
+     "relevance": "cao",
+     "summary_vi": "Luật gồm 6 điều, có hiệu lực từ 01/07/2027 (trừ khoản 2 Điều 5). Luật bổ sung 3 nhóm hành vi cạnh tranh không lành mạnh và phân tầng thời hiệu xử phạt (5 năm hoặc 1 năm). Về bảo vệ người tiêu dùng: việc chia sẻ, chuyển giao thông tin và rút lại sự đồng ý phải thống nhất với pháp luật bảo vệ dữ liệu cá nhân, không được buộc người tiêu dùng cung cấp thông tin không cần thiết.",
+     "impact": "Ảnh hưởng đến điều khoản thành viên, chính sách thu thập thông tin khách hàng, chương trình khuyến mại và các hoạt động so sánh, quảng cáo. Số hiệu luật chưa được công bố.",
+     "source": {
+      "name": "Bộ Tư pháp",
+      "url": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/thao-go-vuong-mac-kien-tao-khong-gian-phat-trien-mo-rong-cho-nguoi-dan-doanh-nghiep-tog6l73c46.html"
+     }
+    },
+    {
+     "id": "dt-nd-thay-91-2020",
+     "kind": "draft",
+     "no": "Dự thảo NĐ thay thế 91/2020/NĐ-CP",
+     "title": "Dự thảo Nghị định về chống tin nhắn rác, thư điện tử rác, cuộc gọi rác",
+     "field": "Quảng cáo & marketing",
+     "issuer": "Bộ Công an (cơ quan soạn thảo)",
+     "issued": "2026-09-09",
+     "effective": "",
+     "deadline": "Dự kiến ban hành 12/2026",
+     "relevance": "cao",
+     "summary_vi": "Dự thảo thay thế Nghị định 91/2020, điều chỉnh quảng cáo bằng tin nhắn, thư điện tử và gọi điện, bao gồm cả tin nhắn và cuộc gọi qua ứng dụng OTT trên Internet. Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 được dẫn làm căn cứ. Dự thảo cũng bổ sung tiêu chí nhận diện tin nhắn, thư, cuộc gọi rác.",
+     "impact": "Cần rà soát lại cơ chế xin đồng ý nhận quảng cáo trên app/website, mẫu tin Zalo OA/SMS brandname, khung giờ gửi và tần suất gửi trong hợp đồng với các agency.",
+     "source": {
+      "name": "Bộ Công an – hồ sơ dự thảo",
+      "url": "https://bocongan.gov.vn/media/bca-media/library-20260909084715-c3d4dec4-0f78-459d-96de-3293d10b69b5-4-ban-so-sanh-du-thao.docx"
+     }
+    },
+    {
+     "id": "qd2368-ttg-2026",
+     "kind": "effective",
+     "no": "2368/QĐ-TTg",
+     "title": "Quyết định phê duyệt Kế hoạch chống hàng giả và bảo vệ người tiêu dùng trên nền tảng số giai đoạn 2027–2030",
+     "field": "Thương mại điện tử",
+     "issuer": "Thủ tướng Chính phủ (Phó Thủ tướng Phạm Gia Túc ký)",
+     "issued": "2026-12-03",
+     "effective": "2026-12-03",
+     "relevance": "trung bình",
+     "summary_vi": "Kế hoạch yêu cầu xác thực điện tử danh tính người bán, người bán hàng qua livestream và người làm tiếp thị liên kết, đồng thời truy xuất nguồn gốc với nhóm sản phẩm rủi ro cao. Văn bản đặt mục tiêu số vụ kiểm tra, xử lý tăng tối thiểu 20%/năm đến 2028 so với 2026, xây dựng hệ thống cảnh báo gian lận thương mại trực tuyến và công khai vi phạm về hàng giả.",
+     "impact": "Tăng mức độ kiểm tra với gian hàng của doanh nghiệp trên sàn và chương trình affiliate. Nên kiểm tra lại điều khoản định danh KOL/publisher trong hợp đồng affiliate và chuẩn bị hồ sơ chứng minh nguồn gốc hàng nhập khẩu để xử lý khiếu nại hàng giả trên sàn.",
+     "source": {
+      "name": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-03-12-2026-102261204093129896.htm"
+     }
+    },
+    {
+     "id": "qd1412-bnv-2026",
+     "kind": "effective",
+     "no": "1412/QĐ-BNV",
+     "title": "Quyết định công bố thủ tục hành chính mới và bãi bỏ trong lĩnh vực việc làm (lao động nước ngoài)",
+     "field": "Lao động & nhân sự",
+     "issuer": "Bộ Nội vụ",
+     "issued": "2026-11-16",
+     "effective": "2026-12-05",
+     "relevance": "trung bình",
+     "summary_vi": "Quyết định công bố 6 thủ tục mới do UBND cấp tỉnh thực hiện: cấp, cấp lại, gia hạn giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động; đồng thời bãi bỏ 6 thủ tục cũ. Văn bản triển khai Nghị định 393/2026/NĐ-CP. Ngày hiệu lực 05/12/2026 theo báo Lào Cai; bài của Tạp chí Luật sư không nêu ngày hiệu lực, cần đối chiếu Công báo.",
+     "impact": "HR dùng thành phần hồ sơ, thời hạn xử lý và biểu mẫu mới từ ngày 05/12 cho mọi hồ sơ giấy phép lao động của nhân sự nước ngoài; hồ sơ đang nộp theo thủ tục cũ cần xác nhận lại với UBND tỉnh.",
+     "source": {
+      "name": "Tạp chí Luật sư Việt Nam",
+      "url": "https://lsvn.vn/bo-noi-vu-cong-bo-6-thu-tuc-hanh-chinh-moi-ve-viec-lam-a182847.html"
+     }
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "2026-12-11",
+   "no": "Dự thảo NĐ sửa đổi 320/2025/NĐ-CP",
+   "label": "Hạn góp ý dự thảo sửa các nghị định thuế TNDN, TNCN",
+   "field": "Thuế & tài chính",
+   "note": "Cổng ghi hạn 11/12/2027, cần đối chiếu."
+  },
+  {
+   "date": "2026-12-15",
+   "no": "1828/QĐ-CHQ",
+   "label": "Quy trình kiểm tra xuất xứ sau thông quan có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Rà soát hồ sơ C/O của hàng nhập khẩu hưởng ưu đãi thuế."
+  },
+  {
+   "date": "2026-12-22",
+   "no": "401/2026/NĐ-CP",
+   "label": "Xử phạt trong lĩnh vực công nghiệp công nghệ số",
+   "field": "Dữ liệu & an ninh mạng",
+   "note": "Ngày hiệu lực cần đối chiếu Công báo."
+  },
+  {
+   "date": "2026-12-31",
+   "no": "Dự thảo NĐ thay thế 91/2020",
+   "label": "Chờ ban hành nghị định chống tin nhắn, cuộc gọi rác",
+   "field": "Quảng cáo & marketing",
+   "note": "Dự thảo ghi tháng 12/2026; theo dõi ngày ký."
+  },
+  {
+   "date": "2026-12-31",
+   "no": "204/2025/QH15",
+   "label": "Hết mức giảm 2% thuế GTGT",
+   "field": "Thuế & tài chính",
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 16/12/2026 chưa có thông tin gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "248/2026/NĐ-CP, Điều 52.2",
+   "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
+   "field": "Thương mại điện tử",
+   "note": "Chuẩn bị hồ sơ định danh cho gian hàng của doanh nghiệp trên các sàn."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "399/2026/NĐ-CP",
+   "label": "Lương tối thiểu vùng mới có hiệu lực",
+   "field": "Lao động & nhân sự",
+   "note": "Vùng I 5.700.000 đồng, vùng II 5.080.000 đồng/tháng; rà soát thang lương nhân viên cửa hàng và mức đóng BHXH từ kỳ lương tháng 01/2027."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "33/2026/QH16",
+   "label": "Luật sửa đổi Luật Thuế TNDN, TNCN có hiệu lực",
+   "field": "Thuế & tài chính",
+   "note": "Cập nhật chi phí được trừ (chi đào tạo người lao động) cho kỳ tính thuế 2027."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "372/2026/NĐ-CP",
+   "label": "Định danh, xác thực, truy xuất nguồn gốc hàng hóa có hiệu lực",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Bắt buộc với hàng rủi ro cao, trong đó có đồ chơi và một số đồ điện gia dụng."
+  },
+  {
+   "date": "2027-01-05",
+   "no": "2210/QĐ-BCT",
+   "label": "Kết thúc Chương trình khuyến mại tập trung quốc gia lần 2 năm 2026",
+   "field": "Thương mại & khuyến mại",
+   "note": "Sau ngày này, mức giảm giá quay về trần 50%; rà lại thể lệ các chương trình Tết kéo dài qua 05/01."
+  },
+  {
+   "date": "2027-02-01",
+   "no": "424/2026/NĐ-CP",
+   "label": "Mức đóng Quỹ bảo hiểm TNLĐ-BNN 0,3% có hiệu lực",
+   "field": "Lao động & nhân sự",
+   "note": "Áp dụng 0,3% đến 31/12/2027, 0,5% từ 01/01/2028."
+  },
+  {
+   "date": "2027-02-01",
+   "no": "439/2026/NĐ-CP",
+   "label": "Điều kiện mới với kho, bãi, địa điểm tập kết hàng xuất nhập khẩu có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Xác nhận với forwarder, kho về việc đáp ứng điều kiện mới."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "52/2026/QH16",
+   "label": "Thêm ngày nghỉ lễ 27/7 và 24/11; cho thuê lại lao động chuyển sang ký quỹ",
+   "field": "Lao động & nhân sự",
+   "note": "Cập nhật Nội quy lao động và lịch nghỉ lễ 2027."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "Dự thảo NĐ sửa đổi 65/2023/NĐ-CP, 79/2023/NĐ-CP, 17/2023/NĐ-CP",
+   "label": "Dự kiến hiệu lực nghị định sửa các nghị định hướng dẫn Luật SHTT",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Dự thảo ghi hiệu lực tháng 3/2027 (ngày cụ thể chưa xác định); theo dõi quy định mới về giám định SHTT."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "436/2026/NĐ-CP",
+   "label": "Sửa đổi quy định thanh toán không dùng tiền mặt có hiệu lực",
+   "field": "Thuế & tài chính",
+   "note": "Rà soát hợp đồng ví điện tử, cổng thanh toán (thu hồi giấy phép, thanh lý trong 30 ngày)."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "62/2026/QH16",
+   "label": "Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập có hiệu lực",
+   "field": "Thuế & tài chính",
+   "note": "Kiểm tra chứng chỉ của đơn vị cung cấp dịch vụ kế toán, kế toán trưởng."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "51/2026/QH16",
+   "label": "Luật sửa đổi 7 luật (có Luật Quảng cáo) có hiệu lực",
+   "field": "Quảng cáo & marketing",
+   "note": "Một số quy định áp dụng từ 01/01/2027 hoặc 01/7/2027; cần đối chiếu Công báo phần quảng cáo."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "27/2026/QH16",
+   "label": "Luật Thương mại, Cạnh tranh, QLNT, BVQLNTD sửa đổi có hiệu lực",
+   "field": "Người tiêu dùng & cạnh tranh",
+   "note": "Gồm hành vi cạnh tranh không lành mạnh mới về giao diện điện tử gây nhầm lẫn (khan hiếm giả, khó từ chối hoặc hủy); theo dõi nghị định hướng dẫn."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "39/2026/QH16",
+   "label": "Luật An ninh dữ liệu có hiệu lực",
+   "field": "Dữ liệu & an ninh mạng",
+   "note": "Phân cấp dữ liệu, đánh giá rủi ro và kiểm toán từ cấp 3; hệ thống đang vận hành có dữ liệu từ cấp 3 được chuyển tiếp 24 tháng (36 tháng với doanh nghiệp nhỏ và vừa)."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "Luật 48/2026/QH16",
+   "label": "Luật Kinh doanh bất động sản 2026 có hiệu lực",
+   "field": "Hợp đồng & bất động sản",
+   "note": "Phụ lục hợp đồng thuê ký từ ngày này phải phù hợp với luật mới."
+  },
+  {
+   "date": "2028-01-23",
+   "no": "37/2026/NĐ-CP",
+   "label": "Hết thời hạn dùng nhãn, bao bì in trước 23/01/2026",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Dùng hết hoặc thay nhãn, bao bì in theo mẫu cũ."
+  },
+  {
+   "date": "",
+   "no": "239/2026/NĐ-CP",
+   "label": "Kiến nghị sửa điểm vênh về hạn mức khuyến mại",
+   "field": "Thương mại & khuyến mại",
+   "note": "Khoản 1 Điều 10 và khoản 2 Điều 11 vẫn dẫn chiếu Điều 6, 7 đã bị bãi bỏ (VCCI, 27/10/2026)."
+  },
+  {
+   "date": "",
+   "no": "40/CT-TTg",
+   "label": "Cao điểm kiểm tra quản lý thị trường dịp cuối năm và Tết Nguyên đán 2027",
+   "field": "Thương mại & khuyến mại",
+   "note": "Rà soát niêm yết giá, nhãn phụ, nguồn gốc hàng nhập khẩu và thể lệ khuyến mại Tết."
+  },
+  {
+   "date": "",
+   "no": "Dự thảo NĐ sửa đổi 145/2020/NĐ-CP",
+   "label": "Chờ ban hành nghị định sửa quy định về điều kiện lao động, quan hệ lao động",
+   "field": "Lao động & nhân sự",
+   "note": "Bộ Tư pháp đang thẩm định; theo dõi quy định báo cáo lao động trên nền tảng điện tử."
+  },
+  {
+   "date": "",
+   "no": "Dự thảo NĐ thay thế 119/2017/NĐ-CP",
+   "label": "Chờ ban hành nghị định xử phạt về chất lượng sản phẩm, hàng hóa",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Đề xuất phạt tối đa 3 tỷ đồng với tổ chức."
+  },
+  {
+   "date": "",
+   "no": "Dự án Luật An toàn thực phẩm (sửa đổi)",
+   "label": "Chờ Quốc hội thông qua tại Kỳ họp thứ 3",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Trước mắt vẫn áp dụng Nghị định 15/2018/NĐ-CP."
+  },
+  {
+   "date": "",
+   "no": "Dự thảo NĐ quản lý mỹ phẩm",
+   "label": "Chờ ban hành nghị định quản lý mỹ phẩm",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Theo dõi yêu cầu Số quản lý, CFS và CGMP."
+  }
+ ],
+ "analysis": [
+  {
+   "title": "Đồ chơi, đồ điện gia dụng: chuẩn bị gì trước mốc truy xuất nguồn gốc 01/01/2027?",
+   "no": "372/2026/NĐ-CP và 36/2026/TT-BKHCN",
+   "field": "Hàng hóa & sản phẩm",
+   "body_vi": "Nghị định 372/2026/NĐ-CP bắt buộc định danh, xác thực và truy xuất nguồn gốc với hàng hóa rủi ro cao từ 01/01/2027. Thông tư 36/2026/TT-BKHCN xếp đồ chơi trẻ em và một số đồ điện gia dụng vào nhóm này, còn dệt may thuộc nhóm rủi ro trung bình theo Thông tư 33/2026/TT-BCT nên là tự nguyện. Bên nhập khẩu tạo lập dữ liệu ban đầu; bên bán lẻ cập nhật dữ liệu theo sự kiện truy xuất (điểm a, b khoản 3 Điều 21). Lộ trình do bộ quản lý ngành quyết định và chưa tìm thấy bản chi tiết, nên cần xác nhận thời điểm áp dụng với từng mặt hàng.",
+   "actions": [
+    "Lập danh sách mã hàng đồ chơi, đồ điện và đối chiếu mã HS với Phụ lục I Thông tư 36/2026/TT-BKHCN",
+    "Kiểm tra hiệu lực giấy chứng nhận hợp quy, bản công bố và dấu CR của từng mã",
+    "Hỏi Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia về lộ trình và cách khai báo dữ liệu truy xuất"
+   ]
+  },
+  {
+   "title": "Luật An ninh dữ liệu: thêm một lớp nghĩa vụ ngoài PDP",
+   "no": "39/2026/QH16",
+   "field": "Dữ liệu & an ninh mạng",
+   "body_vi": "Luật An ninh dữ liệu điều chỉnh an ninh của mọi loại dữ liệu, không chỉ dữ liệu cá nhân, và đặt trách nhiệm chính lên chủ quản dữ liệu. Chủ quản tự xác định cấp độ rủi ro (1–5); cố ý xác định thấp hơn mức phải có là hành vi bị cấm. Với doanh nghiệp bán lẻ, dữ liệu hội viên và giao dịch trực tuyến cần được đánh giá xem có rơi vào cấp 3 hay không, vì từ cấp 3 phát sinh nghĩa vụ đánh giá tác động rủi ro và kiểm toán an ninh dữ liệu. Chủ quản vẫn chịu trách nhiệm khi thuê ngoài, nên hợp đồng với nhà cung cấp IT và cloud phải quy định rõ phạm vi xử lý, trả lại hoặc tiêu hủy dữ liệu, và phân định trách nhiệm bảo vệ.",
+   "actions": [
+    "Lập danh mục dữ liệu và tự phân cấp theo 5 cấp độ rủi ro",
+    "Tích hợp yêu cầu an ninh dữ liệu vào chương trình PDP và Chính sách ứng phó sự cố",
+    "Rà soát hợp đồng với đơn vị phát triển phần mềm, sao lưu dữ liệu và nhà cung cấp cloud",
+    "Theo dõi nghị định hướng dẫn về tiêu chí phân cấp dữ liệu"
+   ]
+  },
+  {
+   "title": "Luật 52/2026/QH16: 13 ngày nghỉ lễ từ năm 2027",
+   "no": "52/2026/QH16",
+   "field": "Lao động & nhân sự",
+   "body_vi": "Từ 01/3/2027, người lao động được nghỉ thêm ngày 27/7 và 24/11 hưởng nguyên lương. Với mô hình bán lẻ mở cửa ngày lễ, chi phí lương làm thêm ngày lễ sẽ tăng và cần lên kế hoạch ca từ sớm. Cơ chế cho thuê lại lao động chuyển sang ký quỹ và thông báo, đồng thời bên thuê lại có nghĩa vụ yêu cầu doanh nghiệp cho thuê trả lương khi doanh nghiệp này vi phạm.",
+   "actions": [
+    "Cập nhật Nội quy lao động và thông báo lịch nghỉ lễ 2027",
+    "Dự trù chi phí lương làm thêm ngày lễ cho cửa hàng",
+    "Rà soát hợp đồng cho thuê lại lao động (nếu có)"
+   ]
+  },
+  {
+   "id": "pt-2210",
+   "title": "Grand Sale cuối năm: khi nào doanh nghiệp bán lẻ được giảm giá trên 50%?",
+   "no": "2210/QĐ-BCT",
+   "field": "Thương mại & khuyến mại",
+   "body_vi": "Mức trần 100% chỉ áp dụng cho chương trình khuyến mại thực hiện trong khung 01/12/2026–05/01/2027 của Chương trình khuyến mại tập trung quốc gia, căn cứ Thông tư 39/2025/TT-BCT. Chương trình nào kéo dài qua 05/01/2027 thì phần thời gian còn lại phải quay về trần 50%, nên tách thành hai giai đoạn với mức giảm khác nhau. Khuyến nghị thận trọng về hạn mức sau Nghị định 239 vẫn giữ nguyên cho các chương trình ngoài khung này.",
+   "actions": [
+    "Báo Marketing và EC Team về khung thời gian và mức trần 100%",
+    "Dẫn chiếu Quyết định 2210/QĐ-BCT và Thông tư 39/2025/TT-BCT trong thể lệ khuyến mại",
+    "Tách giai đoạn cho chương trình Tết kéo dài qua 05/01/2027"
+   ]
+  },
+  {
+   "id": "pt-91",
+   "title": "Nghị định chống tin nhắn rác mới: doanh nghiệp cần chuẩn bị gì cho CRM và app thành viên?",
+   "no": "Dự thảo NĐ thay thế 91/2020/NĐ-CP",
+   "field": "Quảng cáo & marketing",
+   "body_vi": "Phạm vi mở rộng sang tin nhắn và cuộc gọi qua OTT, nên Zalo OA và thông báo đẩy có nội dung quảng cáo nhiều khả năng cũng bị điều chỉnh. Khi kết hợp với Luật BVDLCN, sự đồng ý nhận quảng cáo cần tách riêng khỏi sự đồng ý xử lý dữ liệu và có thể rút lại dễ dàng.",
+   "actions": [
+    "Đưa yêu cầu này vào phạm vi thiết kế app thành viên (luồng đồng ý nhận quảng cáo)",
+    "Cập nhật điều khoản tuân thủ trong hợp đồng với agency gửi SMS/email",
+    "Lập lại sổ ghi nhận đồng ý (consent log) trên CRM"
+   ]
+  },
+  {
+   "id": "pt-4luat",
+   "title": "Luật sửa đổi 4 luật: thông tin người tiêu dùng gắn với Luật BVDLCN",
+   "no": "27/2026/QH16",
+   "field": "Người tiêu dùng & cạnh tranh",
+   "body_vi": "Nghĩa vụ không buộc người tiêu dùng cung cấp thông tin không cần thiết sẽ tác động đến biểu mẫu đăng ký thành viên và form nhận voucher. Ba nhóm hành vi cạnh tranh không lành mạnh mới cần được đối chiếu với các nội dung quảng cáo so sánh và hoạt động KOL.",
+   "actions": [
+    "Rà soát các trường thông tin bắt buộc trên form thành viên",
+    "Theo dõi dự thảo nghị định hướng dẫn trong năm 2027"
+   ]
+  },
+  {
+   "id": "pt-239",
+   "title": "Hạn mức khuyến mại sau Nghị định 239: vẫn nên giữ mức thận trọng",
+   "no": "239/2026/NĐ-CP",
+   "field": "Thương mại & khuyến mại",
+   "body_vi": "Nghị định 239 đã bãi bỏ Điều 6 và Điều 7 Nghị định 81/2018, nhưng khoản 1 Điều 10 và khoản 2 Điều 11 vẫn dẫn chiếu các hạn mức này. Cho đến khi có văn bản sửa đổi, các chương trình giảm giá và phiếu mua hàng vẫn nên tuân theo mức trần cũ để tránh rủi ro khi thanh tra.",
+   "actions": [
+    "Giữ mức trần 50% trong các thể lệ khuyến mại",
+    "Cập nhật lại khi Bộ Công Thương ban hành văn bản sửa đổi"
+   ]
+  }
+ ]
+}
