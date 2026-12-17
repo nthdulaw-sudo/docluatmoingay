@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:38:37+07:00",
+ "updated": "2026-12-17T07:36:43+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,138 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-17",
+   "highlight": "Đáng chú ý nhất là dự thảo sửa Nghị định 37/2026/NĐ-CP, được Bộ Tư pháp đăng hồ sơ thẩm định ngày 15/12: nhãn gốc hàng nhập khẩu được ghi xuất xứ bằng tiếng nước ngoài, nhưng tên nước trong địa chỉ nhà sản xuất không thay được nội dung xuất xứ. Legal và bộ phận nhập khẩu nên lọc các mã hàng có nhãn gốc chưa ghi rõ xuất xứ. Nghị định 441/2026/NĐ-CP đã có hiệu lực từ 14/12, nên Kế toán cần rà khoản trả cá nhân, hộ kinh doanh từ 5 triệu đồng/ngày trước khi khóa sổ năm 2026. Từ 01/01/2027, quản lý an toàn thực phẩm dự kiến chuyển về Bộ Y tế, cần hỏi lại nơi nộp hồ sơ. Chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT.",
+   "items": [
+    {
+     "id": "dt-sua-nd22-37-127-2026",
+     "kind": "draft",
+     "no": "Dự thảo NĐ sửa đổi 22/2026/NĐ-CP, 37/2026/NĐ-CP, 127/2026/NĐ-CP",
+     "title": "Dự thảo Nghị định sửa đổi, bổ sung một số điều của các nghị định về tiêu chuẩn, quy chuẩn kỹ thuật và chất lượng sản phẩm, hàng hóa (có nội dung về nhãn và xuất xứ)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Khoa học và Công nghệ (cơ quan chủ trì soạn thảo)",
+     "issued": "",
+     "effective": "",
+     "deadline": "Đang thẩm định tại Bộ Tư pháp (đăng hồ sơ ngày 15/12/2026); nguồn không nêu hạn góp ý",
+     "relevance": "cao",
+     "summary_vi": "Dự thảo sửa Điều 47 Nghị định 37/2026/NĐ-CP về cách ghi xuất xứ, cùng một số quy định về nhãn và kiểm tra hàng nhập khẩu. Xuất xứ trên nhãn gốc được ghi bằng tiếng Việt, tiếng Anh hoặc ngôn ngữ khác, kèm tên nước hoặc vùng lãnh thổ; không phải thiết kế lại nhãn gốc chỉ để dịch cụm từ này. Nhãn phụ tiếng Việt vẫn phải có trước khi hàng lưu thông.",
+     "impact": "Nhãn gốc ghi \"Made in...\" bằng tiếng Anh sẽ có căn cứ rõ hơn khi thông quan. Doanh nghiệp nhập khẩu cần tách riêng các mã hàng chỉ thể hiện tên nước trong địa chỉ nhà sản xuất, vì cách ghi này không thay được nội dung xuất xứ. Trước khi nghị định được ban hành, vẫn áp dụng Nghị định 37/2026/NĐ-CP hiện hành.",
+     "source": {
+      "name": "VnEconomy",
+      "url": "https://vneconomy.vn/de-xuat-sua-doi-quy-dinh-ghi-xuat-xu-hang-hoa-tranh-cach-hieu-khac-nhau.htm"
+     }
+    },
+    {
+     "id": "dt-tt-bvqlntd-202612",
+     "kind": "draft",
+     "no": "Dự thảo Thông tư hướng dẫn Luật BVQLNTD",
+     "title": "Dự thảo Thông tư quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng",
+     "field": "Người tiêu dùng & cạnh tranh",
+     "issuer": "Bộ Công Thương (Ủy ban Cạnh tranh Quốc gia soạn thảo)",
+     "issued": "",
+     "effective": "",
+     "deadline": "Đang hoàn thiện; nguồn không nêu hạn góp ý. Dự kiến hiệu lực 01/7/2027",
+     "relevance": "trung bình",
+     "summary_vi": "Bản dự thảo được giới thiệu ngày 15/12/2026 gồm 6 chương, 32 điều, hướng dẫn cả phần sửa đổi tại Luật 27/2026/QH16. Nội dung chính là hợp đồng theo mẫu, hàng hóa có khuyết tật và giao dịch đặc thù. Theo báo chí, doanh nghiệp phải ngừng cung cấp hàng có khuyết tật trong 24 giờ và niêm yết cảnh báo tại điểm bán, website, ứng dụng; hàng nhóm A còn phải thông báo trên báo chí 5 số hoặc 5 ngày liên tiếp.",
+     "impact": "Doanh nghiệp bán lẻ cần quy trình thu hồi áp dụng đồng thời cho cửa hàng, website và app, gồm người ra quyết định trong 24 giờ và mẫu thông báo. Năm trong bảy nhóm phải đăng ký hợp đồng theo mẫu đã được nêu tên (điện, nước sạch, viễn thông, truyền hình trả tiền, vận tải hành khách) không liên quan đến bán lẻ; hai nhóm còn lại cần đối chiếu toàn văn dự thảo.",
+     "source": {
+      "name": "Báo Công Thương",
+      "url": "https://congthuong.vn/du-thao-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-luat-bao-ve-quyen-loi-nguoi-tieu-dung-485209.html"
+     }
+    },
+    {
+     "id": "nd441-2026",
+     "kind": "effective",
+     "no": "441/2026/NĐ-CP",
+     "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định 320/2025/NĐ-CP hướng dẫn Luật Thuế thu nhập doanh nghiệp",
+     "field": "Thuế & tài chính",
+     "issuer": "Chính phủ",
+     "issued": "2026-12-14",
+     "effective": "2026-12-14",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Khoản mua thuộc diện lập Bảng kê thu mua từ một hộ gia đình, cá nhân có tổng giá trị từ 5 triệu đồng trong ngày phải thanh toán không dùng tiền mặt mới được trừ khi tính thuế (Điều 1). Ngoại lệ dành cho người nhận cư trú tại địa bàn khó khăn, đặc biệt khó khăn trong các trường hợp được liệt kê. Quy định này áp dụng từ kỳ tính thuế năm 2026; phần còn lại chủ yếu về ưu đãi cho doanh nghiệp công nghệ cao.",
+     "impact": "Kế toán cần rà các khoản năm 2026 trả cho cá nhân, hộ kinh doanh có doanh thu dưới ngưỡng chịu thuế GTGT, ví dụ KOC, người làm nội dung, thợ lắp đặt: có Bảng kê, chứng từ chi và chuyển khoản khi tổng trong ngày từ 5 triệu đồng. Phần ưu đãi công nghệ cao ít liên quan đến doanh nghiệp bán lẻ.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/nghi-dinh-441-2026-nd-cp"
+     }
+    },
+    {
+     "id": "qd2386-ttg-2026",
+     "kind": "effective",
+     "no": "2386/QĐ-TTg",
+     "title": "Quyết định ban hành Kế hoạch hoàn thiện hệ thống văn bản quy phạm pháp luật để thực hiện Kết luận 107-KL/TW (có nội dung chuyển đầu mối an toàn thực phẩm)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-07",
+     "effective": "2026-12-07",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản ban hành ngày 07/12/2026, được bổ sung vì chưa nêu trong các bản tin trước. Bộ Y tế được giao xây dựng nghị quyết của Chính phủ để sửa Luật An toàn thực phẩm, trình trước 25/12/2026. Mục tiêu là chuyển quản lý an toàn thực phẩm từ Bộ Công Thương, Bộ Nông nghiệp và Môi trường về Bộ Y tế và Sở Y tế từ 01/01/2027.",
+     "impact": "Cơ quan nhận hồ sơ công bố và kiểm tra thực phẩm nhập khẩu có thể thay đổi đúng dịp nhập hàng Tết. Doanh nghiệp bán thực phẩm nhập khẩu nên nộp sớm hồ sơ đang chuẩn bị và hỏi lại đầu mối tiếp nhận cho các lô về từ 01/01/2027. Trong khi chờ nghị quyết, hồ sơ vẫn theo Nghị định 15/2018/NĐ-CP.",
+     "source": {
+      "name": "Báo Công Thương",
+      "url": "https://congthuong.vn/kien-tao-nen-tang-quan-ly-an-toan-thuc-pham-trong-giai-doan-moi-484363.html"
+     }
+    },
+    {
+     "id": "tt31-bct-2026",
+     "kind": "effective",
+     "no": "31/2026/TT-BCT",
+     "title": "Thông tư quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-06-11",
+     "effective": "2026-07-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản nền, được bổ sung vì giai đoạn 2 bắt đầu từ 01/01/2027: hàng rủi ro cao của Bộ Công Thương phải truy xuất đầy đủ trước khi lưu thông (khoản 2 Điều 18). Bên nhập khẩu khai thông tin đơn vị nhập khẩu và nhà phân phối chính thức, qua verigoods.vn hoặc hệ thống nội bộ có kết nối. Dữ liệu lưu tối thiểu 12 tháng sau hạn sử dụng, hoặc 60 tháng với hàng không có hạn sử dụng.",
+     "impact": "Hàng dệt may thuộc nhóm rủi ro trung bình nên không bắt buộc. Doanh nghiệp cần đối chiếu các mã hàng có chứa hóa chất với Phụ lục rủi ro cao của Thông tư 33/2026/TT-BCT. Đồ chơi, đồ điện gia dụng thuộc Bộ Khoa học và Công nghệ, không theo lộ trình của thông tư này.",
+     "source": {
+      "name": "Tạp chí Công Thương",
+      "url": "https://tapchicongthuong.vn/bo-cong-thuong-ban-hanh-thong-tu-quy-dinh-ve-truy-xuat-nguon-goc-san-pham--hang-hoa-525344.htm"
+     }
+    },
+    {
+     "id": "nd384-2026",
+     "kind": "effective",
+     "no": "384/2026/NĐ-CP",
+     "title": "Nghị định quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Chính phủ",
+     "issued": "2026-10-09",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì có hiệu lực từ 01/01/2027. Hàng có nguyên liệu nhập khẩu được coi là có xuất xứ Việt Nam khi đáp ứng tiêu chí như chuyển đổi mã HS hoặc hàm lượng giá trị Việt Nam từ 30%. Thương nhân tự xác định, tự chịu trách nhiệm và lưu hồ sơ chứng minh. Hàng đã ghi nhãn xuất xứ Việt Nam đúng quy định trước ngày này được dùng nhãn đó đến hết hạn sử dụng.",
+     "impact": "Chỉ liên quan đến mặt hàng sản xuất trong nước có ghi \"Sản xuất tại Việt Nam\", \"Made in Vietnam\". Doanh nghiệp bán lẻ nên yêu cầu nhà cung cấp gửi hồ sơ chứng minh xuất xứ và bổ sung cam kết vào hợp đồng. Hàng nhập khẩu không áp dụng nghị định này.",
+     "source": {
+      "name": "VietnamPlus",
+      "url": "https://www.vietnamplus.vn/quy-dinh-xac-dinh-xuat-xu-viet-nam-voi-hang-hoa-san-xuat-luu-thong-trong-nuoc-post1141275.vnp"
+     }
+    },
+    {
+     "id": "luat61-qh16-2026",
+     "kind": "effective",
+     "no": "Luật 61/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-21",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước. Với quyền xác lập theo đăng ký, bên nhận chuyển nhượng chỉ trở thành chủ sở hữu từ khi việc sửa đổi thông tin trên văn bằng được ghi nhận. Hợp đồng sử dụng nhãn hiệu không phải đăng ký để có giá trị với bên thứ ba, và tự chấm dứt nếu quyền của bên giao chấm dứt.",
+     "impact": "Doanh nghiệp dùng nhãn hiệu theo hợp đồng với công ty mẹ hoặc bên thứ ba cần kiểm tra hiệu lực và thời hạn gia hạn văn bằng của bên giao quyền. Thông tin văn bằng cập nhật cũng giúp hồ sơ xử lý hàng giả, yêu cầu gỡ gian hàng vi phạm trên sàn thuận lợi hơn.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-so-huu-tri-tue-sua-doi-2026-so-61-2026-qh16-186-116711-article.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "highlight": "Ưu tiên hôm nay là hàng hóa rủi ro cao: Nghị định 372/2026/NĐ-CP bắt buộc truy xuất nguồn gốc từ 01/01/2027, trong khi Thông tư 36/2026/TT-BKHCN đã xếp đồ chơi trẻ em và một số đồ điện gia dụng vào nhóm này. Legal nên cùng bộ phận nhập khẩu lập danh sách mã hàng, kiểm tra hồ sơ hợp quy, dấu CR và nhãn phụ. Luật Kinh doanh bất động sản 2026 áp dụng cho phụ lục hợp đồng thuê ký từ 01/7/2027, còn Luật 51/2026/QH16 sửa quy định về quảng cáo ngoài trời. Chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT, nên vẫn chuẩn bị thuế suất 10% từ 01/01/2027. Từ hôm nay, bản tin theo dõi thêm lĩnh vực hàng hóa, sản phẩm; một số văn bản nền ban hành trước đây được bổ sung để tiện tra cứu.",
@@ -733,7 +865,7 @@
    "no": "Dự thảo NĐ sửa đổi 320/2025/NĐ-CP",
    "label": "Hạn góp ý dự thảo sửa các nghị định thuế TNDN, TNCN",
    "field": "Thuế & tài chính",
-   "note": "Cổng ghi hạn 11/12/2027, cần đối chiếu."
+   "note": "Cổng ghi hạn 11/12/2027, cần đối chiếu. Đây là dự thảo khác với Nghị định 441/2026/NĐ-CP đã ban hành ngày 14/12/2026."
   },
   {
    "date": "2026-12-15",
@@ -750,6 +882,13 @@
    "note": "Ngày hiệu lực cần đối chiếu Công báo."
   },
   {
+   "date": "2026-12-25",
+   "no": "2386/QĐ-TTg",
+   "label": "Hạn Bộ Y tế trình nghị quyết về an toàn thực phẩm",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Theo dõi quy định chuyển tiếp với hồ sơ công bố, kiểm tra thực phẩm nhập khẩu."
+  },
+  {
    "date": "2026-12-31",
    "no": "Dự thảo NĐ thay thế 91/2020",
    "label": "Chờ ban hành nghị định chống tin nhắn, cuộc gọi rác",
@@ -761,7 +900,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 16/12/2026 chưa có thông tin gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 17/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2027-01-01",
@@ -790,6 +929,27 @@
    "label": "Định danh, xác thực, truy xuất nguồn gốc hàng hóa có hiệu lực",
    "field": "Hàng hóa & sản phẩm",
    "note": "Bắt buộc với hàng rủi ro cao, trong đó có đồ chơi và một số đồ điện gia dụng."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "2386/QĐ-TTg",
+   "label": "Dự kiến chuyển đầu mối quản lý an toàn thực phẩm về Bộ Y tế, Sở Y tế",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Xác nhận nơi nộp hồ sơ trước khi nhập lô hàng mới."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "31/2026/TT-BCT",
+   "label": "Truy xuất đầy đủ với hàng rủi ro cao của Bộ Công Thương",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Đối chiếu mã hàng với Thông tư 33/2026/TT-BCT; dệt may là tự nguyện."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "384/2026/NĐ-CP",
+   "label": "Quy định xác định xuất xứ Việt Nam có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Yêu cầu nhà cung cấp trong nước gửi hồ sơ chứng minh khi nhãn ghi \"Made in Vietnam\"."
   },
   {
    "date": "2027-01-05",
@@ -848,6 +1008,20 @@
    "note": "Một số quy định áp dụng từ 01/01/2027 hoặc 01/7/2027; cần đối chiếu Công báo phần quảng cáo."
   },
   {
+   "date": "2027-03-01",
+   "no": "Luật 61/2026/QH16",
+   "label": "Luật Sở hữu trí tuệ sửa đổi có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Rà hợp đồng sử dụng nhãn hiệu và tình trạng văn bằng."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "Dự thảo NĐ, TT hướng dẫn Luật Bảo vệ môi trường (sửa đổi)",
+   "label": "Dự kiến hiệu lực cùng Luật Bảo vệ môi trường (sửa đổi)",
+   "field": "Môi trường & ESG",
+   "note": "Hồ sơ gửi Bộ Tư pháp thẩm định trước 20/12/2026; theo dõi nội dung về EPR."
+  },
+  {
    "date": "2027-07-01",
    "no": "27/2026/QH16",
    "label": "Luật Thương mại, Cạnh tranh, QLNT, BVQLNTD sửa đổi có hiệu lực",
@@ -867,6 +1041,13 @@
    "label": "Luật Kinh doanh bất động sản 2026 có hiệu lực",
    "field": "Hợp đồng & bất động sản",
    "note": "Phụ lục hợp đồng thuê ký từ ngày này phải phù hợp với luật mới."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "Dự thảo Thông tư hướng dẫn Luật BVQLNTD",
+   "label": "Dự kiến hiệu lực quy định mới về thu hồi hàng có khuyết tật",
+   "field": "Người tiêu dùng & cạnh tranh",
+   "note": "Chuẩn bị quy trình ngừng bán trong 24 giờ và mẫu thông báo thu hồi."
   },
   {
    "date": "2028-01-23",
@@ -916,9 +1097,28 @@
    "label": "Chờ ban hành nghị định quản lý mỹ phẩm",
    "field": "Hàng hóa & sản phẩm",
    "note": "Theo dõi yêu cầu Số quản lý, CFS và CGMP."
+  },
+  {
+   "date": "",
+   "no": "Dự thảo NĐ sửa đổi 37/2026/NĐ-CP",
+   "label": "Chờ ban hành nghị định sửa quy định ghi xuất xứ trên nhãn",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Bộ Tư pháp đang thẩm định; trước mắt áp dụng quy định hiện hành."
   }
  ],
  "analysis": [
+  {
+   "id": "pt-nhan-xuat-xu",
+   "title": "Ghi xuất xứ trên nhãn gốc hàng nhập khẩu: dự thảo nới gì, chưa nới gì?",
+   "no": "Dự thảo NĐ sửa đổi 37/2026/NĐ-CP",
+   "field": "Hàng hóa & sản phẩm",
+   "body_vi": "Dự thảo cho phép ghi xuất xứ trên nhãn gốc bằng tiếng Việt, tiếng Anh hoặc ngôn ngữ khác, với các cụm như \"Made in\", \"Product of\", \"Origin\" hoặc cụm tương đương kèm tên nước, vùng lãnh thổ. Nhờ đó, doanh nghiệp không phải sửa nhãn gốc chỉ để dịch cụm xuất xứ. Hai yêu cầu vẫn giữ nguyên: tên nước nằm trong địa chỉ nhà sản xuất hoặc chứng từ không thay được nội dung xuất xứ, và nhãn phụ tiếng Việt phải có trước khi hàng lưu thông (Điều 40, Điều 42). Đây mới là dự thảo, nguồn chưa nêu ngày hiệu lực hay quy định chuyển tiếp, nên chưa thể dùng làm căn cứ khi thông quan.",
+   "actions": [
+    "Lọc các mã hàng có nhãn gốc chỉ ghi tên nước trong địa chỉ nhà sản xuất và yêu cầu bổ sung cụm xuất xứ",
+    "Đối chiếu xuất xứ giữa nhãn gốc, nhãn phụ, tờ khai hải quan và C/O của từng lô",
+    "Tải hồ sơ thẩm định trên Cổng của Bộ Tư pháp để kiểm tra phần sửa đổi về kiểm tra hàng nhập khẩu"
+   ]
+  },
   {
    "title": "Đồ chơi, đồ điện gia dụng: chuẩn bị gì trước mốc truy xuất nguồn gốc 01/01/2027?",
    "no": "372/2026/NĐ-CP và 36/2026/TT-BKHCN",
