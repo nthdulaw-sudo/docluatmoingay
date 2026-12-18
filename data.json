@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:36:43+07:00",
+ "updated": "2026-12-18T07:36:18+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,138 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-18",
+   "highlight": "Trong 3 ngày qua chưa thấy nghị định, thông tư mới tác động trực tiếp đến bán lẻ; hai văn bản mới trong bản tin là Quyết định 2461/QĐ-TTg về chữ ký số trên VNeID và dự thảo TCVN về chất tẩy rửa, các mục còn lại là văn bản bổ sung. Đáng chú ý nhất là Luật 46/2026/QH16 sửa Luật Bảo vệ môi trường, hiệu lực 01/3/2027: đóng góp tài chính không còn được liệt kê là lựa chọn thay cho tái chế bao bì. Việc cần làm ngay là chốt số liệu bao bì thực phẩm, mỹ phẩm, chất tẩy rửa và doanh thu năm 2026 để kê khai trước 01/4/2027. Đến 18/12 chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT, nên tiếp tục chuẩn bị mức 10% từ 01/01/2027.",
+   "items": [
+    {
+     "id": "luat46-qh16-2026",
+     "kind": "effective",
+     "no": "Luật 46/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường",
+     "field": "Môi trường & ESG",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-21",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Được bổ sung vì các bản tin trước chỉ nêu dự thảo hướng dẫn. Điều 54 mới về trách nhiệm tái chế (EPR) liệt kê ba hình thức: tự thu hồi và tái chế hoặc chuyển giao, thuê đơn vị có chức năng, ủy quyền cho tổ chức trung gian; hình thức khác do Chính phủ quy định. Đóng góp tài chính không còn được liệt kê là một lựa chọn để thay cho tái chế, còn phần tỷ lệ chưa đạt được chuyển sang các năm sau.",
+     "impact": "Doanh nghiệp đang chọn đóng tiền vào Quỹ Bảo vệ môi trường Việt Nam cần chuẩn bị phương án thuê đơn vị tái chế hoặc ủy quyền cho tổ chức trung gian. Lộ trình chấm dứt hình thức cũ do Chính phủ quy định, nên chưa ký cam kết dài hạn trước khi có nghị định. Doanh nghiệp có chương trình thu hồi đồ cũ cần theo dõi thêm quy định chi tiết về điểm thu hồi sản phẩm thải bỏ.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/luat-46-2026-qh16"
+     }
+    },
+    {
+     "id": "nd110-2026",
+     "kind": "effective",
+     "no": "110/2026/NĐ-CP",
+     "title": "Nghị định quy định chi tiết Luật Bảo vệ môi trường về trách nhiệm tái chế sản phẩm, bao bì và trách nhiệm xử lý chất thải của nhà sản xuất, nhập khẩu",
+     "field": "Môi trường & ESG",
+     "issuer": "Chính phủ",
+     "issued": "2026-04-01",
+     "effective": "2026-05-25",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản nền, được bổ sung vì nghĩa vụ của năm 2026 phải kê khai trong quý I/2027. Bao bì thuộc diện tái chế là bao bì thương phẩm của thực phẩm, mỹ phẩm, xà phòng, chất tẩy rửa và một số nhóm khác (khoản 2 Điều 4). Hạn kê khai là trước 01/4, hạn nộp đóng góp tài chính là trước 20/4 hằng năm (Điều 7, Điều 8). Doanh nghiệp có tổng doanh thu từ các nhóm này dưới 30 tỷ đồng/năm không phải thực hiện (điểm b khoản 3 Điều 4).",
+     "impact": "Bao bì của thực phẩm, mỹ phẩm và chất tẩy rửa do doanh nghiệp nhập khẩu thuộc phạm vi này; bao bì quần áo không có trong danh sách tại khoản 2 Điều 4. Doanh nghiệp cần chốt doanh thu năm 2026 của các nhóm trên để so với ngưỡng 30 tỷ đồng. Ngưỡng này dẫn chiếu nhóm hàng có bao bì, nên đồ điện, pin cần đối chiếu riêng với Phụ lục I.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/nghi-dinh-110-2026-nd-cp"
+     }
+    },
+    {
+     "id": "nq418-cp-2026",
+     "kind": "effective",
+     "no": "418/NQ-CP",
+     "title": "Nghị quyết Phiên họp Chính phủ thường kỳ tháng 11 năm 2026 (có nội dung về các chính sách thuế hết hiệu lực từ 01/01/2027)",
+     "field": "Thuế & tài chính",
+     "issuer": "Chính phủ",
+     "issued": "2026-12-04",
+     "effective": "",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì liên quan đến thuế GTGT năm 2027. Chính phủ giao Bộ Tài chính nghiên cứu, đề xuất phương án cho các chính sách thuế hết hiệu lực từ 01/01/2027, tránh khoảng trống chính sách. Đây là nhiệm vụ nghiên cứu, không phải quyết định gia hạn mức giảm 2% thuế GTGT.",
+     "impact": "Đến 18/12/2026 chưa tìm thấy văn bản gia hạn, nên doanh nghiệp vẫn cần sẵn sàng áp dụng thuế suất 10% từ 01/01/2027 cho giá niêm yết, POS và hóa đơn điện tử. Nên giữ thêm cấu hình 8% để chuyển nhanh nếu có nghị quyết vào phút chót.",
+     "source": {
+      "name": "Báo Tin tức",
+      "url": "https://baotintuc.vn/phan-dau-giai-ngan-100-ke-hoach-von-dau-tu-cong-post1409182.html"
+     }
+    },
+    {
+     "id": "nd417-2026",
+     "kind": "effective",
+     "no": "417/2026/NĐ-CP",
+     "title": "Nghị định quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử",
+     "field": "Thương mại điện tử",
+     "issuer": "Chính phủ",
+     "issued": "2026-11-20",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước. Hàng nhập khẩu qua nền tảng thương mại điện tử có trị giá hải quan từng đơn từ 1 triệu đồng trở xuống được miễn thuế nhập khẩu, tối đa 48 triệu đồng/năm cho mỗi người mua (Điều 12). Chủ quản nền tảng cung cấp thông tin đơn hàng cho hệ thống hải quan (Điều 18).",
+     "impact": "Website giao hàng đã nhập khẩu thương mại và có sẵn trong nước thì không theo thủ tục này. Tác động chính là cạnh tranh: khách có thể mua hàng giá trị nhỏ từ nước ngoài không chịu thuế nhập khẩu. Doanh nghiệp có kế hoạch bán hàng giao thẳng từ nước ngoài cần rà lại vai trò người khai hải quan và nghĩa vụ cung cấp dữ liệu.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/nghi-dinh-417-2026-nd-cp"
+     }
+    },
+    {
+     "id": "luat11-qh16-2026",
+     "kind": "effective",
+     "no": "Luật 11/2026/QH16",
+     "title": "Luật sửa đổi, bổ sung một số điều của Luật Hải quan",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Quốc hội",
+     "issued": "2026-08-23",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì có cùng ngày hiệu lực với Nghị định 417/2026/NĐ-CP. Doanh nghiệp được khai bổ sung trong 60 ngày kể từ ngày thông quan, trước khi có quyết định kiểm tra, trừ nội dung về giấy phép và kiểm tra chuyên ngành. Thời hạn kiểm tra sau thông quan tối đa 20 ngày, gia hạn một lần không quá 20 ngày (Điều 79).",
+     "impact": "Bộ phận nhập khẩu nên tự soát tờ khai trong 60 ngày sau thông quan, nhất là mã HS, trị giá và xuất xứ. Chứng từ kiểm tra chuyên ngành đã cấp qua cơ chế một cửa quốc gia không phải nộp lại. Nên cập nhật hướng dẫn cho đại lý hải quan và kho ngoại quan trước 01/3/2027.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/luat-11-2026-qh16"
+     }
+    },
+    {
+     "id": "qd2461-ttg-2026",
+     "kind": "effective",
+     "no": "2461/QĐ-TTg",
+     "title": "Quyết định phê duyệt Đề án triển khai, cấp chữ ký số tập trung trên nền tảng định danh quốc gia VNeID giai đoạn 2026–2030, tầm nhìn đến năm 2035",
+     "field": "Dữ liệu & an ninh mạng",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-16",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Đề án cấp miễn phí chữ ký số cá nhân trên VNeID, mục tiêu đến năm 2030 là 100% công dân đủ điều kiện. Chữ ký được dùng cho thủ tục hành chính, dịch vụ công và giao dịch điện tử hợp pháp khác. Doanh nghiệp có nhu cầu được chọn dịch vụ ký số trên nền tảng này; Nghị định 23/2025/NĐ-CP sẽ được rà soát, sửa đổi.",
+     "impact": "Chưa phát sinh nghĩa vụ mới. Về sau doanh nghiệp có thể dùng chữ ký số cá nhân của nhân viên, KOC để ký hợp đồng điện tử thay cho bản giấy. Bộ phận nhân sự và pháp chế nên theo dõi điều kiện tích hợp và chi phí cho giao dịch ngoài dịch vụ công.",
+     "source": {
+      "name": "Báo Chính phủ",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-17-12-2026-102261217172602962.htm"
+     }
+    },
+    {
+     "id": "dt-tcvn-6971-5720-2026",
+     "kind": "draft",
+     "no": "Dự thảo TCVN 6971:2026 và TCVN 5720:2026",
+     "title": "Dự thảo tiêu chuẩn quốc gia về chất tẩy rửa tổng hợp dùng cho nhà bếp và bột giặt tổng hợp gia dụng",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Ban kỹ thuật tiêu chuẩn quốc gia TCVN/TC 91",
+     "issued": "",
+     "effective": "",
+     "deadline": "Hạn góp ý 10/02/2027",
+     "relevance": "thấp",
+     "summary_vi": "Hai dự thảo cập nhật ngày 14/12/2026, thay thế các bản năm 2001. Với nước rửa bát, dự thảo đặt giới hạn về pH, methanol, asen, kim loại nặng, không có chất làm trắng huỳnh quang và độ phân hủy sinh học từ 90%. Bột giặt cũng có yêu cầu phân hủy sinh học từ 90% và phân loại theo hàm lượng phosphat.",
+     "impact": "Đây là tiêu chuẩn (TCVN), về nguyên tắc tự nguyện áp dụng, trừ khi được viện dẫn trong quy chuẩn hoặc tiêu chuẩn công bố. Doanh nghiệp bán nước rửa bát hoặc bột giặt và công bố theo hai TCVN này nên gửi dự thảo cho nhà sản xuất để so chỉ tiêu trước 10/02/2027.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/khoa-hoc/du-thao-tieu-chuan-viet-nam-tcvn-69712026-chat-tay-rua-tong-hop-dung-cho-nha-bep-460637-d10.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "highlight": "Đáng chú ý nhất là dự thảo sửa Nghị định 37/2026/NĐ-CP, được Bộ Tư pháp đăng hồ sơ thẩm định ngày 15/12: nhãn gốc hàng nhập khẩu được ghi xuất xứ bằng tiếng nước ngoài, nhưng tên nước trong địa chỉ nhà sản xuất không thay được nội dung xuất xứ. Legal và bộ phận nhập khẩu nên lọc các mã hàng có nhãn gốc chưa ghi rõ xuất xứ. Nghị định 441/2026/NĐ-CP đã có hiệu lực từ 14/12, nên Kế toán cần rà khoản trả cá nhân, hộ kinh doanh từ 5 triệu đồng/ngày trước khi khóa sổ năm 2026. Từ 01/01/2027, quản lý an toàn thực phẩm dự kiến chuyển về Bộ Y tế, cần hỏi lại nơi nộp hồ sơ. Chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT.",
@@ -900,7 +1032,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 17/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 18/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2027-01-01",
@@ -973,6 +1105,13 @@
    "note": "Xác nhận với forwarder, kho về việc đáp ứng điều kiện mới."
   },
   {
+   "date": "2027-02-10",
+   "no": "Dự thảo TCVN 6971:2026, TCVN 5720:2026",
+   "label": "Hạn góp ý dự thảo tiêu chuẩn về chất tẩy rửa nhà bếp, bột giặt",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "So chỉ tiêu với kết quả kiểm nghiệm hiện có của sản phẩm."
+  },
+  {
    "date": "2027-03-01",
    "no": "52/2026/QH16",
    "label": "Thêm ngày nghỉ lễ 27/7 và 24/11; cho thuê lại lao động chuyển sang ký quỹ",
@@ -1020,6 +1159,34 @@
    "label": "Dự kiến hiệu lực cùng Luật Bảo vệ môi trường (sửa đổi)",
    "field": "Môi trường & ESG",
    "note": "Hồ sơ gửi Bộ Tư pháp thẩm định trước 20/12/2026; theo dõi nội dung về EPR."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "Luật 46/2026/QH16",
+   "label": "Luật Bảo vệ môi trường sửa đổi có hiệu lực",
+   "field": "Môi trường & ESG",
+   "note": "Điều 54 không còn liệt kê đóng góp tài chính là lựa chọn thay cho tái chế; chờ nghị định về lộ trình."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "417/2026/NĐ-CP",
+   "label": "Quản lý hải quan với hàng xuất nhập khẩu qua nền tảng thương mại điện tử có hiệu lực",
+   "field": "Thương mại điện tử",
+   "note": "Miễn thuế nhập khẩu cho đơn từ 1 triệu đồng trở xuống, tối đa 48 triệu đồng/năm mỗi người mua."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "Luật 11/2026/QH16",
+   "label": "Luật Hải quan sửa đổi có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Được khai bổ sung trong 60 ngày sau thông quan; kiểm tra sau thông quan tối đa 20 ngày, gia hạn một lần."
+  },
+  {
+   "date": "2027-04-01",
+   "no": "110/2026/NĐ-CP",
+   "label": "Kê khai trách nhiệm tái chế cho sản phẩm, bao bì của năm 2026",
+   "field": "Môi trường & ESG",
+   "note": "Phải hoàn thành trước 01/4/2027; nếu đóng góp tài chính thì nộp trước 20/4/2027."
   },
   {
    "date": "2027-07-01",
@@ -1107,6 +1274,19 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-epr-luat46",
+   "title": "Trách nhiệm tái chế bao bì từ năm 2027: không còn mặc định \"đóng tiền là xong\"",
+   "no": "Luật 46/2026/QH16 và 110/2026/NĐ-CP",
+   "field": "Môi trường & ESG",
+   "body_vi": "Hiện nay Nghị định 110/2026/NĐ-CP cho phép chọn tổ chức tái chế hoặc đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam. Từ 01/3/2027, Điều 54 sửa đổi chỉ còn liệt kê tự thu hồi và tái chế hoặc chuyển giao, thuê đơn vị tái chế, ủy quyền cho tổ chức trung gian và hình thức khác do Chính phủ quy định; khoản 5 giao Chính phủ quy định việc chấm dứt một số hình thức. Điểm cần làm rõ là nghĩa vụ của năm 2026: hạn kê khai trước 01/4/2027 và hạn nộp tiền trước 20/4/2027 đều rơi sau ngày luật mới có hiệu lực. Khoản 12 Điều 4 chỉ nói việc quản lý, sử dụng khoản đóng góp của năm 2026 trở về trước theo quy định cũ, chưa nói thẳng về quyền chọn hình thức đóng tiền. Riêng Điều 55 về đóng góp hỗ trợ xử lý chất thải là nghĩa vụ khác và vẫn được giữ.",
+   "actions": [
+    "Lập bảng khối lượng bao bì năm 2026 theo vật liệu cho thực phẩm, mỹ phẩm và chất tẩy rửa nhập khẩu",
+    "Đối chiếu doanh thu các nhóm này với ngưỡng 30 tỷ đồng/năm; kiểm tra riêng đồ điện, pin theo Phụ lục I Nghị định 110/2026/NĐ-CP",
+    "Hỏi Văn phòng EPR Việt Nam về hình thức thực hiện cho nghĩa vụ năm 2026",
+    "Lấy báo giá của đơn vị tái chế và tổ chức trung gian cho nghĩa vụ từ năm 2027"
+   ]
+  },
   {
    "id": "pt-nhan-xuat-xu",
    "title": "Ghi xuất xứ trên nhãn gốc hàng nhập khẩu: dự thảo nới gì, chưa nới gì?",
