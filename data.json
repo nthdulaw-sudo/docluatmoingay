@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:36:18+07:00",
+ "updated": "2026-12-19T07:36:15+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,102 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-19",
+   "highlight": "Văn bản mới nhất và đáng chú ý nhất là Quyết định 2488/QĐ-TTg ngày 18/12/2026 triển khai Luật 27/2026/QH16 sửa Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng. Từ 01/01/2028, chế tài hợp đồng của Luật Thương mại, trong đó có trần phạt vi phạm 8%, bị bãi bỏ và hợp đồng mua bán, dịch vụ ký từ ngày này theo Bộ luật Dân sự. Bộ phận pháp chế nên lập danh sách mẫu hợp đồng dẫn chiếu Luật Thương mại và bổ sung điều khoản vừa phạt vi phạm vừa bồi thường thiệt hại. Bốn mục còn lại gồm hai văn bản ban hành ngày 10–12/12 và hai văn bản bổ sung từ tháng 11, trong đó Nghị định 412/2026/NĐ-CP phạt đến 220 triệu đồng với tổ chức không thực hiện trách nhiệm tái chế. Đến 19/12 chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT.",
+   "items": [
+    {
+     "id": "qd2488-ttg-2026",
+     "kind": "effective",
+     "no": "2488/QĐ-TTg",
+     "title": "Quyết định ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng (Luật 27/2026/QH16)",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-18",
+     "effective": "",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Kế hoạch giao Bộ Công Thương xây dựng nghị định thay thế Nghị định 75/2019/NĐ-CP về xử phạt trong lĩnh vực cạnh tranh, nghị định sửa các nghị định về bảo vệ quyền lợi người tiêu dùng và nghị định bãi bỏ một số quy định về hàng hóa, dịch vụ kinh doanh có điều kiện, giám định thương mại. Luật 27/2026/QH16 có hiệu lực từ 01/7/2027; riêng phần bãi bỏ chế định hợp đồng của Luật Thương mại có hiệu lực từ 01/01/2028. Nguồn báo chí không nêu thời hạn trình từng nghị định và ngày hiệu lực của Quyết định.",
+     "impact": "Chưa phát sinh nghĩa vụ mới ngay. Doanh nghiệp bán lẻ nên theo dõi ba dự thảo nghị định để góp ý, nhất là phần người tiêu dùng vì liên quan đến điều khoản thành viên và website bán hàng. Việc nên làm sớm là rà các mẫu hợp đồng đang dẫn chiếu chế tài của Luật Thương mại (xem phần phân tích).",
+     "source": {
+      "name": "Báo Chính phủ",
+      "url": "https://baochinhphu.vn/trien-khai-thi-hanh-luat-sua-doi-4-luat-ve-thuong-mai-va-bao-ve-nguoi-tieu-dung-102261218161011111.htm"
+     }
+    },
+    {
+     "id": "vbhn142-bct-2026",
+     "kind": "effective",
+     "no": "142/2026/VBHN-TT-BCT và 3324/QĐ-BCT",
+     "title": "Văn bản hợp nhất Thông tư 34/2026/TT-BCT về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm của Bộ Công Thương, kèm Quyết định đính chính Thông tư này",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-12-12",
+     "effective": "2026-12-11",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Quyết định 3324/QĐ-BCT ngày 11/12/2026 đính chính lỗi trình bày của Thông tư 34/2026/TT-BCT, chủ yếu là số thứ tự và nội dung biểu mẫu; nghĩa vụ không thay đổi. Văn bản hợp nhất ngày 12/12/2026 thể hiện Thông tư sau đính chính. Thông tư có hiệu lực từ 01/7/2026 và thay thế Thông tư 36/2019/TT-BCT: hàng rủi ro cao bắt buộc truy xuất nguồn gốc (Điều 5), hàng nhập khẩu rủi ro cao được kiểm tra theo Nghị định 37/2026/NĐ-CP (Điều 11).",
+     "impact": "Bộ phận nhập khẩu và quản lý chất lượng nên dùng bản hợp nhất này khi tra cứu hoặc đối chiếu biểu mẫu. Cần bỏ viện dẫn Thông tư 36/2019/TT-BCT trong checklist nội bộ và hợp đồng với đơn vị thử nghiệm, chứng nhận. Với hàng thuộc danh mục của Bộ Công Thương, đối chiếu mức rủi ro theo Thông tư 33/2026/TT-BCT.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/van-ban-hop-nhat-142-2026-vbhn-tt-bct"
+     }
+    },
+    {
+     "id": "tt176-btc-2026",
+     "kind": "effective",
+     "no": "176/2026/TT-BTC",
+     "title": "Thông tư ban hành các chỉ tiêu thông tin để thực hiện thủ tục hải quan theo Nghị định 417/2026/NĐ-CP đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử",
+     "field": "Thương mại điện tử",
+     "issuer": "Bộ Tài chính",
+     "issued": "2026-12-10",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Văn bản hướng dẫn Nghị định 417/2026/NĐ-CP đã nêu trong bản tin ngày 18/12. Thông tư quy định dữ liệu phải khai khi đăng ký tài khoản, khai thông tin đơn hàng, thông tin vận chuyển, xuất kho ngoại quan và tờ khai hải quan. Thông tư cũng liệt kê các chỉ tiêu không được khai bổ sung.",
+     "impact": "Chưa tác động nếu doanh nghiệp chỉ bán online hàng đã nhập khẩu thương mại và có sẵn trong nước. Nếu có kế hoạch giao hàng thẳng từ nước ngoài hoặc từ kho ngoại quan cho khách đặt online, bộ phận thương mại điện tử và đơn vị logistics cần đối chiếu dữ liệu đơn hàng với Thông tư trước 01/3/2027.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/thong-tu-176-2026-tt-btc"
+     }
+    },
+    {
+     "id": "nd412-2026",
+     "kind": "effective",
+     "no": "412/2026/NĐ-CP",
+     "title": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường",
+     "field": "Môi trường & ESG",
+     "issuer": "Chính phủ",
+     "issued": "2026-11-14",
+     "effective": "2026-11-14",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước; thay thế Nghị định 45/2022/NĐ-CP. Điều 33 xử phạt vi phạm trách nhiệm tái chế, mức phạt với tổ chức gấp đôi cá nhân (khoản 2 Điều 6). Quy đổi cho tổ chức: không gửi bản kê khai bị phạt 100–200 triệu đồng; chậm nộp tiền đóng góp dưới 31 ngày bị phạt 100–140 triệu đồng; không thực hiện tái chế hoặc không nộp tiền bị phạt 180–220 triệu đồng.",
+     "impact": "Áp dụng cho kỳ kê khai của năm 2026, hạn trước 01/4/2027. Với doanh nghiệp thuộc diện phải thực hiện, kê khai trễ đến 30 ngày chỉ bị cảnh cáo, nhưng nộp tiền trễ dù một ngày đã bị phạt từ 100 triệu đồng. Doanh nghiệp có doanh thu dưới ngưỡng 30 tỷ đồng nên lưu hồ sơ chứng minh để giải trình khi bị kiểm tra.",
+     "source": {
+      "name": "Lawgical (toàn văn)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/nghi-dinh-412-2026-nd-cp"
+     }
+    },
+    {
+     "id": "luat40-qh16-2026",
+     "kind": "effective",
+     "no": "Luật 40/2026/QH16",
+     "title": "Luật Xử lý vi phạm hành chính 2026",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-20",
+     "effective": "2028-01-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung sau khi luật được công bố ngày 11/12/2026. Mức phạt tối đa với tổ chức tăng từ 2 tỷ lên 3 tỷ đồng trong 6 lĩnh vực, trong đó có chất lượng sản phẩm, hàng hóa, an toàn thực phẩm, bảo vệ môi trường, định danh và xác thực điện tử. Luật bổ sung biện pháp yêu cầu ngừng cung cấp điện, nước, Internet và niêm phong cơ sở kinh doanh để cưỡng chế. Nội dung tại khoản 1 Điều 131 có hiệu lực sớm hơn.",
+     "impact": "Mức trần mới chưa áp dụng ngay và phải chờ nghị định xử phạt của từng lĩnh vực. Với doanh nghiệp bán lẻ, rủi ro đáng chú ý nằm ở chất lượng hàng hóa và thực phẩm. Nên tính đến mức trần này khi đàm phán điều khoản bồi hoàn tiền phạt với nhà cung cấp trong các hợp đồng có thời hạn qua năm 2028.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/linh-vuc-khac/luat-xu-ly-vi-pham-hanh-chinh-2026-so-402026qh16-460232-d1.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "highlight": "Trong 3 ngày qua chưa thấy nghị định, thông tư mới tác động trực tiếp đến bán lẻ; hai văn bản mới trong bản tin là Quyết định 2461/QĐ-TTg về chữ ký số trên VNeID và dự thảo TCVN về chất tẩy rửa, các mục còn lại là văn bản bổ sung. Đáng chú ý nhất là Luật 46/2026/QH16 sửa Luật Bảo vệ môi trường, hiệu lực 01/3/2027: đóng góp tài chính không còn được liệt kê là lựa chọn thay cho tái chế bao bì. Việc cần làm ngay là chốt số liệu bao bì thực phẩm, mỹ phẩm, chất tẩy rửa và doanh thu năm 2026 để kê khai trước 01/4/2027. Đến 18/12 chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT, nên tiếp tục chuẩn bị mức 10% từ 01/01/2027.",
@@ -993,13 +1089,6 @@
  ],
  "watch": [
   {
-   "date": "2026-12-11",
-   "no": "Dự thảo NĐ sửa đổi 320/2025/NĐ-CP",
-   "label": "Hạn góp ý dự thảo sửa các nghị định thuế TNDN, TNCN",
-   "field": "Thuế & tài chính",
-   "note": "Cổng ghi hạn 11/12/2027, cần đối chiếu. Đây là dự thảo khác với Nghị định 441/2026/NĐ-CP đã ban hành ngày 14/12/2026."
-  },
-  {
    "date": "2026-12-15",
    "no": "1828/QĐ-CHQ",
    "label": "Quy trình kiểm tra xuất xứ sau thông quan có hiệu lực",
@@ -1032,7 +1121,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 18/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 19/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2027-01-01",
@@ -1186,14 +1275,14 @@
    "no": "110/2026/NĐ-CP",
    "label": "Kê khai trách nhiệm tái chế cho sản phẩm, bao bì của năm 2026",
    "field": "Môi trường & ESG",
-   "note": "Phải hoàn thành trước 01/4/2027; nếu đóng góp tài chính thì nộp trước 20/4/2027."
+   "note": "Phải hoàn thành trước 01/4/2027; nếu đóng góp tài chính thì nộp trước 20/4/2027. Mức phạt theo Điều 33 Nghị định 412/2026/NĐ-CP."
   },
   {
    "date": "2027-07-01",
    "no": "27/2026/QH16",
    "label": "Luật Thương mại, Cạnh tranh, QLNT, BVQLNTD sửa đổi có hiệu lực",
    "field": "Người tiêu dùng & cạnh tranh",
-   "note": "Gồm hành vi cạnh tranh không lành mạnh mới về giao diện điện tử gây nhầm lẫn (khan hiếm giả, khó từ chối hoặc hủy); theo dõi nghị định hướng dẫn."
+   "note": "Gồm hành vi cạnh tranh không lành mạnh mới về giao diện điện tử gây nhầm lẫn (khan hiếm giả, khó từ chối hoặc hủy); theo dõi nghị định hướng dẫn theo Kế hoạch tại 2488/QĐ-TTg."
   },
   {
    "date": "2027-07-01",
@@ -1215,6 +1304,20 @@
    "label": "Dự kiến hiệu lực quy định mới về thu hồi hàng có khuyết tật",
    "field": "Người tiêu dùng & cạnh tranh",
    "note": "Chuẩn bị quy trình ngừng bán trong 24 giờ và mẫu thông báo thu hồi."
+  },
+  {
+   "date": "2028-01-01",
+   "no": "Luật 27/2026/QH16, khoản 2 Điều 5",
+   "label": "Bãi bỏ chế định hợp đồng của Luật Thương mại, trong đó có trần phạt vi phạm 8%",
+   "field": "Hợp đồng & bất động sản",
+   "note": "Hợp đồng mua bán, dịch vụ ký từ ngày này theo Bộ luật Dân sự; cập nhật mẫu hợp đồng trong năm 2027."
+  },
+  {
+   "date": "2028-01-01",
+   "no": "Luật 40/2026/QH16",
+   "label": "Luật Xử lý vi phạm hành chính 2026 có hiệu lực",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Mức phạt tối đa với tổ chức lên 3 tỷ đồng trong 6 lĩnh vực, trong đó có chất lượng hàng hóa, an toàn thực phẩm; chờ nghị định xử phạt từng lĩnh vực."
   },
   {
    "date": "2028-01-23",
@@ -1274,6 +1377,20 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-bo-tran-phat-8",
+   "title": "Bỏ trần phạt 8% từ năm 2028: mẫu hợp đồng cần sửa gì?",
+   "no": "2488/QĐ-TTg và Luật 27/2026/QH16",
+   "field": "Hợp đồng & bất động sản",
+   "body_vi": "Khoản 11 Điều 1 Luật 27/2026/QH16 bãi bỏ một số quy định về hợp đồng và toàn bộ Chương VII (chế tài, giải quyết tranh chấp) của Luật Thương mại, hiệu lực từ 01/01/2028. Hợp đồng mua bán hàng hóa, cung ứng dịch vụ giao kết từ ngày này theo Bộ luật Dân sự: mức phạt do các bên thỏa thuận, không còn trần 8%, trừ khi luật liên quan quy định khác (khoản 2 Điều 418). Điểm dễ bỏ sót là theo khoản 3 Điều 418, nếu hợp đồng có phạt vi phạm nhưng không ghi rõ vừa phạt vừa bồi thường thì bên vi phạm chỉ phải chịu phạt. Thời hiệu khởi kiện về hợp đồng là 3 năm (Điều 429) thay cho 2 năm, còn lãi chậm trả theo Điều 357 và Điều 468. Hợp đồng ký trước 01/01/2028 tiếp tục theo pháp luật tại thời điểm giao kết, trừ khi các bên thỏa thuận khác (Điều 6); hợp đồng gia hạn hoặc phụ lục ký sau mốc này chưa thấy quy định riêng, nên cần ghi rõ luật áp dụng. Hợp đồng thuê mặt bằng và hợp đồng xây dựng cần kiểm tra thêm luật chuyên ngành.",
+   "actions": [
+    "Lập danh sách mẫu hợp đồng đang dẫn chiếu Luật Thương mại hoặc trần phạt 8%",
+    "Bổ sung ngay câu ghi rõ bên bị vi phạm được áp dụng đồng thời phạt vi phạm và bồi thường thiệt hại",
+    "Chuẩn bị quan điểm đàm phán về mức phạt tối đa và giới hạn trách nhiệm khi không còn trần luật định",
+    "Ghi rõ lãi chậm trả và luật áp dụng trong hợp đồng có thời hạn hoặc gia hạn qua 01/01/2028",
+    "Theo dõi dự thảo nghị định về cạnh tranh và bảo vệ quyền lợi người tiêu dùng"
+   ]
+  },
   {
    "id": "pt-epr-luat46",
    "title": "Trách nhiệm tái chế bao bì từ năm 2027: không còn mặc định \"đóng tiền là xong\"",
