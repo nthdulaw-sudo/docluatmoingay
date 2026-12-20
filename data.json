@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:36:15+07:00",
+ "updated": "2026-12-20T07:39:25+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,120 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-20",
+   "highlight": "Văn bản đáng chú ý nhất là Bộ luật Hình sự 2026 (36/2026/QH16), áp dụng từ 01/3/2027, lần đầu có tội xâm phạm dữ liệu cá nhân (Điều 280) với mức phạt đến 10 tỷ đồng đối với pháp nhân thương mại. Việc có hạn gần nhất là báo cáo định kỳ theo Nghị định 342/2026/NĐ-CP về hoạt động bán lẻ của doanh nghiệp có vốn đầu tư nước ngoài, phải nộp trước 15/01/2027. Trong ba ngày qua chỉ có Thông báo 636/TB-VPCP ngày 18/12 là văn bản mới liên quan; các mục còn lại ban hành trước đó và được bổ sung vì bản tin chưa nêu. Doanh nghiệp nên chốt người phụ trách báo cáo này trong tuần và đưa Điều 280, 281 vào kế hoạch tuân thủ dữ liệu cá nhân quý I/2027. Đến 20/12 chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT.",
+   "items": [
+    {
+     "id": "blhs36-qh16-2026",
+     "kind": "effective",
+     "no": "36/2026/QH16 và 54/2026/QH16",
+     "title": "Bộ luật Hình sự 2026 và Nghị quyết về việc thi hành Bộ luật Hình sự",
+     "field": "Dữ liệu & an ninh mạng",
+     "issuer": "Quốc hội",
+     "issued": "2026-11-20",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước. Điều 280 quy định tội xâm phạm dữ liệu cá nhân: cá nhân có thể bị phạt tù đến 7 năm, pháp nhân thương mại bị phạt tiền từ 1 đến 10 tỷ đồng. Điều 281 quy định tội cản trở hoạt động bảo vệ dữ liệu cá nhân, trong đó có che giấu thông tin về sự cố. Bộ luật áp dụng với hành vi thực hiện từ 01/3/2027; tội mới không áp dụng cho hành vi trước mốc này.",
+     "impact": "Với doanh nghiệp có chương trình thành viên, ngưỡng 10.000 chủ thể dữ liệu cơ bản (hoặc 2.000 chủ thể dữ liệu nhạy cảm) có thể đạt được chỉ trong một vụ việc. Nên rà quyền xuất dữ liệu, việc chia sẻ dữ liệu với đối tác marketing và app, và quy trình báo cáo sự cố trước 01/3/2027 (xem phần phân tích).",
+     "source": {
+      "name": "LuatVietnam (toàn văn)",
+      "url": "https://luatvietnam.vn/hinh-su/bo-luat-hinh-su-2026-so-36-2026-qh16-459101-d1.html"
+     }
+    },
+    {
+     "id": "nd342-2026",
+     "kind": "effective",
+     "no": "342/2026/NĐ-CP",
+     "title": "Nghị định quy định về hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp của nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài tại Việt Nam",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Chính phủ",
+     "issued": "2026-09-03",
+     "effective": "2026-10-18",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước; thay thế Nghị định 09/2018/NĐ-CP. UBND cấp tỉnh cấp Giấy phép kinh doanh và Giấy phép lập cơ sở bán lẻ, không còn bước bắt buộc lấy ý kiến Bộ Công Thương. Báo cáo định kỳ tăng lên hai lần mỗi năm: trước 15/01 và trước 15/7 (Điều 38). Kiểm tra nhu cầu kinh tế (ENT) chỉ áp dụng với nhà đầu tư từ nước không tham gia điều ước quốc tế có cam kết bãi bỏ ENT (khoản 1 Điều 22).",
+     "impact": "Áp dụng cho doanh nghiệp bán lẻ có vốn đầu tư nước ngoài. Việc gần nhất là báo cáo năm 2026, hạn trước 15/01/2027, theo mẫu tại Phụ lục Nghị định. Giấy phép đã cấp được tiếp tục sử dụng (Điều 44). Khi mở cửa hàng mới, cần xác định quốc gia của nhà đầu tư để xem có được miễn ENT theo điều ước quốc tế hay không. Không nộp báo cáo trong 24 tháng liên tục có thể bị thu hồi giấy phép (Điều 42). Số điều dẫn theo bài phân tích, cần đối chiếu bản gốc.",
+     "source": {
+      "name": "VCCI",
+      "url": "https://vcci.com.vn/tin-tuc/quy-dinh-moi-kinh-doanh-ban-le-doi-voi-dn-nuoc-ngoai-nhung-diem-can-luu-y"
+     }
+    },
+    {
+     "id": "vbhn180-vpqh-2026",
+     "kind": "effective",
+     "no": "180/2026/VBHN-LQ-VPQH",
+     "title": "Văn bản hợp nhất Luật Bảo vệ quyền lợi người tiêu dùng",
+     "field": "Người tiêu dùng & cạnh tranh",
+     "issuer": "Văn phòng Quốc hội",
+     "issued": "2026-12-11",
+     "effective": "2027-07-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản hợp nhất Luật 19/2023/QH15 với Luật 116/2025/QH15 (hiệu lực 01/7/2026) và Luật 27/2026/QH16 (hiệu lực 01/7/2027). Các nội dung sửa theo Luật 27/2026/QH16 gồm khoản 2 Điều 17 về cách thức để người tiêu dùng lựa chọn từng mục đích thu thập, sử dụng thông tin và Điều 28 về đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung.",
+     "impact": "Dùng bản này khi rà điều khoản thành viên, chính sách bảo mật và biểu mẫu thu thập thông tin khách hàng. Lưu ý các khoản có chú thích sửa theo Luật 27/2026/QH16 chưa áp dụng trước 01/7/2027.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ (PDF)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/180-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "id": "tb636-vpcp-2026",
+     "kind": "effective",
+     "no": "636/TB-VPCP và 63/2026/QH16",
+     "title": "Thông báo kết luận về tháo gỡ vướng mắc tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng, trong thời gian thực hiện Nghị quyết về xử lý nợ lệ phí môn bài và tiền chậm nộp",
+     "field": "Thuế & tài chính",
+     "issuer": "Văn phòng Chính phủ",
+     "issued": "2026-12-18",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Phó Thủ tướng giao Bộ Tài chính nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế và báo cáo Chính phủ xin ý kiến trong tháng 12/2026; đây chưa phải quy định có hiệu lực. Nghị quyết 63/2026/QH16 áp dụng đến hết 30/6/2028, xóa nợ lệ phí môn bài và tiền chậm nộp cho người nộp thuế đã ngừng hoạt động hoặc không hoạt động tại địa chỉ đăng ký tính đến 23/10/2026. Ngày ban hành Nghị quyết ghi khác nhau (21/11 và 24/11/2026), cần đối chiếu Công báo.",
+     "impact": "Doanh nghiệp đang hoạt động không thuộc diện xóa nợ; chi nhánh, văn phòng đại diện đã ngừng hoạt động của doanh nghiệp đang hoạt động cũng không được xóa tiền chậm nộp (điểm b khoản 2 Điều 4 Nghị quyết). Trước mắt quy định về tạm hoãn xuất cảnh vẫn áp dụng: nên kiểm tra nghĩa vụ thuế trước khi người đại diện theo pháp luật xuất cảnh dịp Tết.",
+     "source": {
+      "name": "Báo Tin tức (TTXVN)",
+      "url": "https://baotintuc.vn/nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-den-het-thang-62028-post1412241.html"
+     }
+    },
+    {
+     "id": "tt62-bct-2026",
+     "kind": "effective",
+     "no": "62/2026/TT-BCT và 136/2026/VBHN-TT-BCT",
+     "title": "Thông tư ban hành Sửa đổi 01:2026 QCVN 09:2015/BCT về sản phẩm khăn giấy và giấy vệ sinh, kèm văn bản hợp nhất",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Công Thương",
+     "issued": "2026-09-30",
+     "effective": "2026-11-15",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Được bổ sung vì chưa nêu trong các bản tin trước. Quy chuẩn áp dụng cho khăn giấy, giấy vệ sinh, giấy tissue tiêu thụ tại Việt Nam, không áp dụng cho sản phẩm tiếp xúc thực phẩm. Hồ sơ công bố hợp quy, giấy chứng nhận đã cấp trước 15/11/2026 được dùng đến hết thời hạn; hàng đã ghi nhãn và lưu thông trước ngày này được bán đến hết hạn sử dụng. Văn bản hợp nhất ban hành ngày 26/10/2026.",
+     "impact": "Nếu nhập khẩu hoặc bán khăn giấy, giấy bỏ túi, giấy vệ sinh, doanh nghiệp cần kiểm tra giấy chứng nhận hợp quy còn hạn và nhãn phụ có dấu CR, thông tin nhà nhập khẩu, loại bột giấy, số lớp, ngày sản xuất và hạn sử dụng. Đây là hàng rủi ro trung bình theo Thông tư 33/2026/TT-BCT; cần đối chiếu mã HS từng sản phẩm.",
+     "source": {
+      "name": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/tin-tuc/phat-trien-cong-nghiep/san-xuat-cong-nghiep/ban-hanh-quy-chuan-ky-thuat-quoc-gia-voi-san-pham-khan-giay-va-giay-ve-sinh.html"
+     }
+    },
+    {
+     "id": "tt177-btc-2026",
+     "kind": "effective",
+     "no": "177/2026/TT-BTC",
+     "title": "Thông tư sửa đổi, bổ sung, bãi bỏ một số thông tư về phí, lệ phí",
+     "field": "Thuế & tài chính",
+     "issuer": "Bộ Tài chính",
+     "issued": "2026-12-10",
+     "effective": "2027-02-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Thông tư sửa 5 thông tư về phí, lệ phí, trong đó có Thông tư 47/2019/TT-BTC về phí cung cấp thông tin doanh nghiệp và lệ phí đăng ký doanh nghiệp. Sáu thông tư bị bãi bỏ, trong đó có Thông tư 58/2020/TT-BTC về phí xử lý vụ việc cạnh tranh. Hồ sơ nộp trước 01/02/2027 vẫn áp dụng mức phí cũ.",
+     "impact": "Tác động nhỏ. Khi thay đổi đăng ký doanh nghiệp, chi nhánh, địa điểm kinh doanh hoặc mua thông tin doanh nghiệp từ 01/02/2027, cần kiểm tra lại mức và nơi nộp phí.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/thue/thong-tu-177-2026-tt-btc-sua-doi-bo-sung-mot-so-thong-tu-460459-d1.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "highlight": "Văn bản mới nhất và đáng chú ý nhất là Quyết định 2488/QĐ-TTg ngày 18/12/2026 triển khai Luật 27/2026/QH16 sửa Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng. Từ 01/01/2028, chế tài hợp đồng của Luật Thương mại, trong đó có trần phạt vi phạm 8%, bị bãi bỏ và hợp đồng mua bán, dịch vụ ký từ ngày này theo Bộ luật Dân sự. Bộ phận pháp chế nên lập danh sách mẫu hợp đồng dẫn chiếu Luật Thương mại và bổ sung điều khoản vừa phạt vi phạm vừa bồi thường thiệt hại. Bốn mục còn lại gồm hai văn bản ban hành ngày 10–12/12 và hai văn bản bổ sung từ tháng 11, trong đó Nghị định 412/2026/NĐ-CP phạt đến 220 triệu đồng với tổ chức không thực hiện trách nhiệm tái chế. Đến 19/12 chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT.",
@@ -1121,7 +1235,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 19/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 20/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2027-01-01",
@@ -1178,6 +1292,13 @@
    "label": "Kết thúc Chương trình khuyến mại tập trung quốc gia lần 2 năm 2026",
    "field": "Thương mại & khuyến mại",
    "note": "Sau ngày này, mức giảm giá quay về trần 50%; rà lại thể lệ các chương trình Tết kéo dài qua 05/01."
+  },
+  {
+   "date": "2027-01-15",
+   "no": "342/2026/NĐ-CP, Điều 38",
+   "label": "Hạn nộp báo cáo năm 2026 về hoạt động mua bán hàng hóa của doanh nghiệp có vốn đầu tư nước ngoài",
+   "field": "Thương mại & khuyến mại",
+   "note": "Nộp trước 15/01; kỳ 6 tháng đầu năm nộp trước 15/7."
   },
   {
    "date": "2027-02-01",
@@ -1269,6 +1390,13 @@
    "label": "Luật Hải quan sửa đổi có hiệu lực",
    "field": "SHTT & nhãn hàng hóa",
    "note": "Được khai bổ sung trong 60 ngày sau thông quan; kiểm tra sau thông quan tối đa 20 ngày, gia hạn một lần."
+  },
+  {
+   "date": "2027-03-01",
+   "no": "36/2026/QH16",
+   "label": "Bộ luật Hình sự 2026 có hiệu lực, có tội xâm phạm dữ liệu cá nhân",
+   "field": "Dữ liệu & an ninh mạng",
+   "note": "Pháp nhân thương mại bị phạt 1–10 tỷ đồng (Điều 280); hoàn tất rà quyền truy cập và quy trình sự cố trước ngày này."
   },
   {
    "date": "2027-04-01",
@@ -1366,7 +1494,7 @@
    "no": "Dự thảo NĐ quản lý mỹ phẩm",
    "label": "Chờ ban hành nghị định quản lý mỹ phẩm",
    "field": "Hàng hóa & sản phẩm",
-   "note": "Theo dõi yêu cầu Số quản lý, CFS và CGMP."
+   "note": "Dự thảo đề xuất hiệu lực từ 31/12/2026, đến 20/12/2026 chưa tìm thấy văn bản ban hành; theo dõi yêu cầu Số quản lý, CFS và CGMP."
   },
   {
    "date": "",
@@ -1377,6 +1505,20 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-blhs-du-lieu-ca-nhan",
+   "title": "Từ 01/3/2027, xâm phạm dữ liệu cá nhân có thể bị xử lý hình sự: doanh nghiệp chịu trách nhiệm khi nào?",
+   "no": "36/2026/QH16, Điều 78, 280, 281",
+   "field": "Dữ liệu & an ninh mạng",
+   "body_vi": "Điều 280 xử lý hành vi thu thập, xử lý, mua bán, trao đổi, công khai, sử dụng trái pháp luật hoặc cố ý làm lộ, làm mất dữ liệu cá nhân của người khác. Chỉ cần đạt một trong ba ngưỡng: từ 10.000 chủ thể dữ liệu cơ bản hoặc 2.000 chủ thể dữ liệu nhạy cảm; thu lợi bất chính từ 100 triệu đồng; gây thiệt hại từ 200 triệu đồng. Pháp nhân thương mại bị phạt 1–3 tỷ đồng ở khoản 1 và 3–10 tỷ đồng ở khoản 2 (từ 15.000 chủ thể dữ liệu cơ bản hoặc 3.000 chủ thể dữ liệu nhạy cảm), có thể bị cấm hoạt động trong một số lĩnh vực 1–3 năm. Pháp nhân chỉ chịu trách nhiệm khi có đủ ba điều kiện tại Điều 78: hành vi nhân danh pháp nhân, vì lợi ích của pháp nhân và có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân. Vì vậy, văn bản phê duyệt chiến dịch, phân quyền truy cập và chính sách nội bộ sẽ là chứng cứ quan trọng. Điều 281 áp dụng với người có trách nhiệm bảo vệ dữ liệu, thông báo, báo cáo sự cố mà che giấu hoặc cung cấp thông tin sai, khi đã bị xử phạt hoặc kết án về hành vi này mà còn vi phạm. Lỗi vô ý làm lộ dữ liệu không được nêu trong Điều 280 nhưng vẫn có thể bị xử phạt hành chính. Nội dung dựa trên bản đăng của LuatVietnam, cần đối chiếu Công báo trước khi viện dẫn.",
+   "actions": [
+    "Lập danh sách hệ thống, file đang chứa từ 10.000 chủ thể dữ liệu cơ bản hoặc 2.000 chủ thể dữ liệu nhạy cảm",
+    "Giới hạn quyền xuất dữ liệu hàng loạt, bật nhật ký truy cập và yêu cầu phê duyệt trước khi chia sẻ ra ngoài",
+    "Rà căn cứ xử lý và sự đồng ý trước khi chuyển dữ liệu khách hàng cho đối tác marketing, vận chuyển, app",
+    "Bổ sung vào quy trình ứng phó sự cố: cấm che giấu thông tin, ghi rõ người quyết định thông báo cho cơ quan chức năng",
+    "Cập nhật tài liệu đào tạo và cam kết bảo mật của nhân viên trước 01/3/2027"
+   ]
+  },
   {
    "id": "pt-bo-tran-phat-8",
    "title": "Bỏ trần phạt 8% từ năm 2028: mẫu hợp đồng cần sửa gì?",
