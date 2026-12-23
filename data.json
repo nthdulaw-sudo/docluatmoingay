@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:50:00+07:00",
+ "updated": "2026-12-23T08:10:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,48 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-23",
+   "highlight": "Văn bản quan trọng nhất hôm nay là Nghị định 444/2026/NĐ-CP ngày 17/12/2026, thay thế Nghị định 98/2020/NĐ-CP về xử phạt trong thương mại, hàng giả và bảo vệ người tiêu dùng, có hiệu lực từ 01/02/2027. Mức phạt tối đa với tổ chức là 400 triệu đồng, và Điều 65–69 xử phạt riêng livestream bán hàng, tiếp thị liên kết. Doanh nghiệp bán lẻ nên lấy toàn văn để cập nhật bảng mức phạt cho bộ phận marketing, bán hàng trực tuyến và cửa hàng, và rà các chương trình Tết kéo dài qua 01/02/2027. Về lao động, Quyết định 2559/QĐ-TTg yêu cầu ban hành ngay trong tháng 12 thông tư sửa quy định về nội dung hợp đồng lao động; bộ phận nhân sự nên chờ văn bản này trước khi sửa mẫu hợp đồng. Truy vấn riêng về hàng hóa & sản phẩm hôm nay không phát hiện văn bản mới.",
+   "items": [
+    {
+     "id": "nd444-2026",
+     "kind": "effective",
+     "no": "444/2026/NĐ-CP",
+     "title": "Nghị định quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Chính phủ",
+     "issued": "2026-12-17",
+     "effective": "2027-02-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Nghị định gồm 4 chương, 92 điều, thay thế Nghị định 98/2020/NĐ-CP và Nghị định 24/2025/NĐ-CP, có hiệu lực từ 01/02/2027 (Điều 24, khoản 1 Điều 25 và khoản 2 Điều 27 về kinh doanh rượu áp dụng từ 01/3/2027). Mức phạt tối đa với tổ chức là 200 triệu đồng trong lĩnh vực thương mại và 400 triệu đồng với hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng; mức phạt tại Chương II áp dụng cho cá nhân, tổ chức bị phạt gấp đôi. Điều 65–69 xử phạt riêng vi phạm thương mại điện tử, gồm livestream bán hàng và tiếp thị liên kết.",
+     "impact": "Đây là văn bản xử phạt trực tiếp cho khuyến mại, niêm yết giá, nhập khẩu, bảo vệ người tiêu dùng và bán hàng trực tuyến của doanh nghiệp bán lẻ, thay cho Nghị định 98/2020/NĐ-CP đang áp dụng. Doanh nghiệp nên đối chiếu toàn văn để cập nhật bảng mức phạt trong tài liệu đào tạo cho bộ phận marketing, bán hàng trực tuyến và cửa hàng, tự rà nghĩa vụ của KOL/affiliate và người livestream trong hợp đồng, và lưu ý các chương trình Tết kéo dài qua 01/02/2027 sẽ chịu khung phạt mới.",
+     "source": {
+      "name": "LuatVietnam",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-dinh-444-2026-nd-cp-ve-xu-phat-vi-pham-trong-hoat-dong-thuong-mai-hang-gia-hang-cam-186-117590-article.html"
+     }
+    },
+    {
+     "id": "qd2559-ttg-2026",
+     "kind": "effective",
+     "no": "2559/QĐ-TTg",
+     "title": "Quyết định ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm (Luật 52/2026/QH16)",
+     "field": "Lao động & nhân sự",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-21",
+     "effective": "",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Kế hoạch giao Bộ Nội vụ ban hành trong tháng 12/2026 thông tư sửa Thông tư 10/2020/TT-BLĐTBXH về nội dung hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc ảnh hưởng xấu tới chức năng sinh sản, nuôi con. Nghị định sửa Nghị định 145/2020/NĐ-CP (điều kiện lao động, quan hệ lao động) và Nghị định sửa Nghị định 352/2025/NĐ-CP (dịch vụ việc làm) phải trình Chính phủ trước 15/02/2027, kịp ngày Luật 52/2026/QH16 có hiệu lực 01/3/2027.",
+     "impact": "Bộ phận nhân sự nên chờ thông tư sửa Thông tư 10/2020/TT-BLĐTBXH để cập nhật mẫu hợp đồng lao động, đồng thời theo dõi nghị định sửa Nghị định 145/2020/NĐ-CP trước khi sửa Nội quy lao động và lịch nghỉ lễ 2027 (thêm ngày 27/7 và 24/11).",
+     "source": {
+      "name": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-22-12-2026-102261222173130521.htm"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "highlight": "Văn bản quan trọng nhất hôm nay là Công văn 25501/CHQ-GSQL ngày 15/12 của Cục Hải quan: nhãn gốc của hàng nhập khẩu phải ghi xuất xứ khi thông quan, và không được bổ sung xuất xứ trên nhãn phụ. Doanh nghiệp nhập khẩu nên rà nhãn gốc của các mã hàng sắp về dịp Tết và yêu cầu nhà cung cấp in xuất xứ trên nhãn gốc. Cục Quản lý Dược tiếp tục thu hồi 165 sản phẩm mỹ phẩm do vi phạm CGMP-ASEAN và số tiếp nhận; nên giữ sẵn hồ sơ công bố cho từng mã. Luật 34/2026/QH16 mở rộng ngành nghề cấm liên quan đến thuốc lá từ 01/7/2027, kể cả sản phẩm mô phỏng bao, điếu thuốc lá. Đến 22/12 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT, cần chuẩn bị mức 10% từ 01/01/2027.",
@@ -1395,13 +1437,6 @@
  ],
  "watch": [
   {
-   "date": "2026-12-15",
-   "no": "1828/QĐ-CHQ",
-   "label": "Quy trình kiểm tra xuất xứ sau thông quan có hiệu lực",
-   "field": "SHTT & nhãn hàng hóa",
-   "note": "Rà soát hồ sơ C/O của hàng nhập khẩu hưởng ưu đãi thuế."
-  },
-  {
    "date": "2026-12-22",
    "no": "401/2026/NĐ-CP",
    "label": "Xử phạt trong lĩnh vực công nghiệp công nghệ số",
@@ -1427,7 +1462,14 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 22/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 23/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+  },
+  {
+   "date": "2026-12-31",
+   "no": "2559/QĐ-TTg",
+   "label": "Hạn ban hành thông tư sửa Thông tư 10/2020/TT-BLĐTBXH về nội dung hợp đồng lao động",
+   "field": "Lao động & nhân sự",
+   "note": "Cập nhật mẫu hợp đồng lao động khi thông tư được ban hành."
   },
   {
    "date": "2027-01-01",
@@ -1505,6 +1547,13 @@
    "label": "Điều kiện mới với kho, bãi, địa điểm tập kết hàng xuất nhập khẩu có hiệu lực",
    "field": "SHTT & nhãn hàng hóa",
    "note": "Xác nhận với forwarder, kho về việc đáp ứng điều kiện mới."
+  },
+  {
+   "date": "2027-02-01",
+   "no": "444/2026/NĐ-CP",
+   "label": "Nghị định xử phạt mới về thương mại, hàng giả và bảo vệ người tiêu dùng có hiệu lực",
+   "field": "Thương mại & khuyến mại",
+   "note": "Thay Nghị định 98/2020/NĐ-CP và 24/2025/NĐ-CP; cập nhật bảng mức phạt khuyến mại, TMĐT, affiliate trong tài liệu nội bộ."
   },
   {
    "date": "2027-02-10",
@@ -1686,7 +1735,7 @@
    "no": "Dự thảo NĐ sửa đổi 145/2020/NĐ-CP",
    "label": "Chờ ban hành nghị định sửa quy định về điều kiện lao động, quan hệ lao động",
    "field": "Lao động & nhân sự",
-   "note": "Bộ Tư pháp đang thẩm định; theo dõi quy định báo cáo lao động trên nền tảng điện tử."
+   "note": "Theo Quyết định 2559/QĐ-TTg, phải trình Chính phủ trước 15/02/2027; theo dõi quy định báo cáo lao động trên nền tảng điện tử."
   },
   {
    "date": "",
@@ -1725,6 +1774,19 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-nd444-xu-phat-thuong-mai",
+   "title": "Nghị định 444/2026/NĐ-CP: khung xử phạt mới cho khuyến mại, bán hàng trực tuyến và bảo vệ người tiêu dùng",
+   "no": "444/2026/NĐ-CP",
+   "field": "Thương mại & khuyến mại",
+   "body_vi": "Từ 01/02/2027, Nghị định 444/2026/NĐ-CP thay thế Nghị định 98/2020/NĐ-CP và Nghị định 24/2025/NĐ-CP, trở thành căn cứ xử phạt chính cho hoạt động thương mại, hàng giả, hàng cấm, xuất nhập khẩu, khuyến mại, bảo vệ quyền lợi người tiêu dùng và thương mại điện tử. Theo khoản 4 Điều 4, mức phạt tối đa với tổ chức là 200 triệu đồng trong lĩnh vực thương mại và 400 triệu đồng với hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng; mức phạt tại Chương II là mức cho cá nhân, tổ chức chịu gấp đôi. Điểm mới về cấu trúc là nhóm Điều 65–69 dành riêng cho thương mại điện tử, gồm công khai thông tin, vận hành nền tảng, livestream bán hàng và tiếp thị liên kết, phù hợp với Luật Thương mại điện tử và Nghị định 248/2026/NĐ-CP; ví dụ điểm d khoản 2 Điều 67 phạt 10–20 triệu đồng (mức cá nhân) với người livestream cung cấp thông tin sai lệch về hàng hóa. Với nhà bán lẻ có website bán hàng, chương trình affiliate và hợp tác KOL, rủi ro không chỉ nằm ở chủ nền tảng mà cả ở người bán và bên thuê dịch vụ tiếp thị. Điều 90 có quy định chuyển tiếp riêng cho các điều về kinh doanh rượu áp dụng từ 01/3/2027.",
+   "actions": [
+    "Lấy toàn văn Nghị định 444/2026/NĐ-CP và lập bảng đối chiếu điều khoản, mức phạt với Nghị định 98/2020/NĐ-CP cho khuyến mại, niêm yết giá, xuất xứ, TMĐT, affiliate.",
+    "Cập nhật tài liệu đào tạo cho bộ phận marketing, bán hàng trực tuyến và cửa hàng trước 01/02/2027.",
+    "Rà điều khoản cam kết tuân thủ và bồi hoàn trong hợp đồng KOL, affiliate và người livestream theo Điều 65–69.",
+    "Kiểm tra thể lệ các chương trình khuyến mại Tết có thời gian kéo dài qua 01/02/2027."
+   ]
+  },
   {
    "id": "pt-nhan-goc-xuat-xu-25501",
    "title": "Thiếu xuất xứ trên nhãn gốc: không thể sửa bằng nhãn phụ",
