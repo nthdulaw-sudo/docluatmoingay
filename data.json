@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:10:00+07:00",
+ "updated": "2026-12-24T07:45:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,48 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-24",
+   "highlight": "Văn bản đáng chú ý nhất hôm nay là Nghị định 451/2026/NĐ-CP ngày 22/12/2026 về giải quyết khiếu nại trong lĩnh vực lao động, có hiệu lực ngay từ ngày ký và thay thế Nghị định 24/2018/NĐ-CP. Thời hiệu khiếu nại lần đầu là 90 ngày; người sử dụng lao động giải quyết khiếu nại lần đầu đối với quyết định của mình. Doanh nghiệp nên cập nhật quy trình tiếp nhận, giải quyết khiếu nại trong Nội quy lao động. Cùng ngày, Chính phủ ban hành Nghị định 449/2026/NĐ-CP về cấp Giấy chứng nhận xuất xứ (C/O), hiệu lực 01/7/2027, tác động thấp với hàng nhập khẩu. Đến 24/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT; doanh nghiệp chuẩn bị chuyển thuế suất 10% trên POS và hóa đơn từ 01/01/2027.",
+   "items": [
+    {
+     "id": "nd451-2026",
+     "kind": "effective",
+     "no": "451/2026/NĐ-CP",
+     "title": "Nghị định quy định giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động và người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+     "field": "Lao động & nhân sự",
+     "issuer": "Chính phủ",
+     "issued": "2026-12-22",
+     "effective": "2026-12-22",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Nghị định gồm 3 chương, 38 điều, quy định trình tự khiếu nại lần đầu, khiếu nại lần hai và khởi kiện đối với quyết định, hành vi về lao động của người sử dụng lao động. Thời hiệu khiếu nại lần đầu là 90 ngày. Nghị định có hiệu lực từ ngày ký và thay thế Nghị định 24/2018/NĐ-CP.",
+     "impact": "Người sử dụng lao động là người giải quyết khiếu nại lần đầu đối với quyết định của chính mình (kỷ luật, chấm dứt hợp đồng, tiền lương). Doanh nghiệp cần tự rà soát quy trình tiếp nhận khiếu nại trong Nội quy lao động theo trình tự và thời hạn mới, và tính thời hiệu 90 ngày khi lưu hồ sơ kỷ luật. Dự thảo trước đây đề xuất rút thời hiệu từ 180 ngày xuống 90 ngày; nên đối chiếu Công báo về điều khoản chuyển tiếp với khiếu nại đang giải quyết.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ (baochinhphu.vn)",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-23-12-2026-1-102261223103743534.htm"
+     }
+    },
+    {
+     "id": "nd449-2026",
+     "kind": "effective",
+     "no": "449/2026/NĐ-CP",
+     "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Chính phủ",
+     "issued": "2026-12-22",
+     "effective": "2027-07-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Nghị định quy định cấp, cấp lại, từ chối và thu hồi Giấy chứng nhận xuất xứ hàng hóa (C/O), gồm 5 trường hợp cấp lại, 7 trường hợp từ chối và 4 trường hợp thu hồi. Bộ Công Thương quy định hồ sơ, thủ tục cấp C/O cho hàng xuất khẩu. Nghị định có hiệu lực từ 01/7/2027, riêng khoản 3 và 4 Điều 26 có hiệu lực từ 22/12/2026.",
+     "impact": "Tác động trực tiếp thấp với doanh nghiệp bán lẻ chủ yếu nhập khẩu. Doanh nghiệp có mua hàng trong nước để xuất khẩu cần tự kiểm tra và yêu cầu nhà cung cấp chuẩn bị hồ sơ C/O theo thủ tục mới từ 01/7/2027. Không thay đổi quy định ghi xuất xứ trên nhãn theo Nghị định 37/2026/NĐ-CP.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ (baochinhphu.vn)",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-23-12-2026-1-102261223103743534.htm"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "highlight": "Văn bản quan trọng nhất hôm nay là Nghị định 444/2026/NĐ-CP ngày 17/12/2026, thay thế Nghị định 98/2020/NĐ-CP về xử phạt trong thương mại, hàng giả và bảo vệ người tiêu dùng, có hiệu lực từ 01/02/2027. Mức phạt tối đa với tổ chức là 400 triệu đồng, và Điều 65–69 xử phạt riêng livestream bán hàng, tiếp thị liên kết. Doanh nghiệp bán lẻ nên lấy toàn văn để cập nhật bảng mức phạt cho bộ phận marketing, bán hàng trực tuyến và cửa hàng, và rà các chương trình Tết kéo dài qua 01/02/2027. Về lao động, Quyết định 2559/QĐ-TTg yêu cầu ban hành ngay trong tháng 12 thông tư sửa quy định về nội dung hợp đồng lao động; bộ phận nhân sự nên chờ văn bản này trước khi sửa mẫu hợp đồng. Truy vấn riêng về hàng hóa & sản phẩm hôm nay không phát hiện văn bản mới.",
@@ -1462,7 +1504,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 23/12/2026 chưa tìm thấy văn bản gia hạn); cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 24/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2026-12-31",
@@ -1694,6 +1736,13 @@
    "label": "Mở rộng ngành nghề cấm kinh doanh liên quan đến thuốc lá",
    "field": "Thương mại & khuyến mại",
    "note": "Loại khỏi danh mục sản phẩm có thiết kế mô phỏng bao, điếu thuốc lá."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "449/2026/NĐ-CP",
+   "label": "Quy định mới về cấp, cấp lại, thu hồi Giấy chứng nhận xuất xứ (C/O) có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Áp dụng khi xuất khẩu hàng mua trong nước; chờ thông tư của Bộ Công Thương về hồ sơ, thủ tục."
   },
   {
    "date": "2028-01-01",
