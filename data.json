@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:45:00+07:00",
+ "updated": "2026-12-25T07:50:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,30 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-25",
+   "highlight": "Hôm nay chỉ có một văn bản mới thuộc phạm vi theo dõi: Quyết định 2562/QĐ-TTg ngày 22/12/2026 ban hành kế hoạch chuyển toàn bộ quản lý an toàn thực phẩm về một đầu mối là Bộ Y tế. Văn bản chưa thay đổi thủ tục với doanh nghiệp, nhưng doanh nghiệp có kinh doanh thực phẩm nên theo dõi văn bản phân công nơi tiếp nhận hồ sơ công bố và kiểm tra thực phẩm nhập khẩu trước khi nhập lô mới đầu năm 2027. Đến 25/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT; doanh nghiệp cần hoàn tất chuyển thuế suất 10% trên POS và hóa đơn điện tử cho hàng giao từ 01/01/2027. Các mốc 01/01/2027 cần chốt trong tuần này: lương tối thiểu vùng mới theo Nghị định 399/2026/NĐ-CP và truy xuất nguồn gốc hàng rủi ro cao theo Nghị định 372/2026/NĐ-CP.",
+   "items": [
+    {
+     "id": "qd2562-2026",
+     "kind": "effective",
+     "no": "2562/QĐ-TTg",
+     "title": "Quyết định ban hành Kế hoạch thực hiện Kết luận số 114-KL/TW của Bộ Chính trị về thống nhất một đầu mối quản lý an toàn thực phẩm từ Trung ương đến địa phương",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-22",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Kế hoạch giao Bộ Y tế làm đầu mối duy nhất quản lý an toàn thực phẩm trên toàn chuỗi; Bộ Nông nghiệp và Môi trường, Bộ Công Thương bàn giao chức năng, nhân sự, hồ sơ, dữ liệu cho Bộ Y tế. Bộ Y tế chủ trì khẩn trương hoàn thiện Luật An toàn thực phẩm (sửa đổi) và nghị định hướng dẫn; các bộ rà soát văn bản chuyên ngành cho phù hợp mô hình mới. Việc bàn giao phải liên tục, không gián đoạn hoạt động sản xuất, kinh doanh thực phẩm.",
+     "impact": "Chưa thay đổi ngay thủ tục công bố, kiểm tra nhà nước hay ghi nhãn với thực phẩm nhập khẩu. Doanh nghiệp bán lẻ có kinh doanh thực phẩm nên theo dõi văn bản phân công cơ quan tiếp nhận hồ sơ (công bố sản phẩm, kiểm tra an toàn thực phẩm nhập khẩu, vật liệu tiếp xúc thực phẩm) sau khi chuyển đầu mối, và tự xác nhận nơi nộp hồ sơ trước khi nhập lô thực phẩm mới đầu năm 2027. Tiến độ cụ thể nằm trong phụ lục kế hoạch, cần đối chiếu bản gốc.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ (baochinhphu.vn)",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-23-12-2026-2-102261224092145774.htm"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "highlight": "Văn bản đáng chú ý nhất hôm nay là Nghị định 451/2026/NĐ-CP ngày 22/12/2026 về giải quyết khiếu nại trong lĩnh vực lao động, có hiệu lực ngay từ ngày ký và thay thế Nghị định 24/2018/NĐ-CP. Thời hiệu khiếu nại lần đầu là 90 ngày; người sử dụng lao động giải quyết khiếu nại lần đầu đối với quyết định của mình. Doanh nghiệp nên cập nhật quy trình tiếp nhận, giải quyết khiếu nại trong Nội quy lao động. Cùng ngày, Chính phủ ban hành Nghị định 449/2026/NĐ-CP về cấp Giấy chứng nhận xuất xứ (C/O), hiệu lực 01/7/2027, tác động thấp với hàng nhập khẩu. Đến 24/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT; doanh nghiệp chuẩn bị chuyển thuế suất 10% trên POS và hóa đơn từ 01/01/2027.",
@@ -1490,7 +1514,7 @@
    "no": "2386/QĐ-TTg",
    "label": "Hạn Bộ Y tế trình nghị quyết về an toàn thực phẩm",
    "field": "Hàng hóa & sản phẩm",
-   "note": "Theo dõi quy định chuyển tiếp với hồ sơ công bố, kiểm tra thực phẩm nhập khẩu."
+   "note": "Quyết định 2562/QĐ-TTg (22/12/2026) đã ban hành kế hoạch chuyển đầu mối về Bộ Y tế; theo dõi quy định chuyển tiếp với hồ sơ công bố, kiểm tra thực phẩm nhập khẩu."
   },
   {
    "date": "2026-12-31",
@@ -1504,7 +1528,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 24/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 25/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2026-12-31",
