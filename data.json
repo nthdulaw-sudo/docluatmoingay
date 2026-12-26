@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:50:00+07:00",
+ "updated": "2026-12-26T07:45:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,66 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-26",
+   "highlight": "Hôm nay không có nghị định, thông tư mới thuộc phạm vi theo dõi; có 3 văn bản hợp nhất nên cập nhật vào bộ tra cứu nội bộ. Đáng chú ý nhất là Văn bản hợp nhất Luật Thương mại điện tử 187/2026/VBHN-LQ-VPQH: sàn phải lưu video livestream bán hàng tối thiểu 1 năm, người bán phải giao cho người livestream hồ sơ chất lượng và văn bản xác nhận quảng cáo; doanh nghiệp bán lẻ có bán hàng qua livestream nên bổ sung nội dung này vào quy trình và mẫu hợp đồng với KOL, người livestream. Mốc xác thực danh tính người livestream đang có hai thông tin (01/01/2027 theo Nghị định 248/2026/NĐ-CP, 01/7/2027 theo báo chí về văn bản hợp nhất), cần đối chiếu Công báo. Đến 26/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT; doanh nghiệp cần hoàn tất chuyển thuế suất 10% trên POS và hóa đơn điện tử cho hàng giao từ 01/01/2027.",
+   "items": [
+    {
+     "id": "vbhn187-2026-tmdt",
+     "kind": "effective",
+     "no": "187/2026/VBHN-LQ-VPQH",
+     "title": "Văn bản hợp nhất Luật Thương mại điện tử",
+     "field": "Thương mại điện tử",
+     "issuer": "Văn phòng Quốc hội",
+     "issued": "2026-12-21",
+     "effective": "",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản hợp nhất Luật Thương mại điện tử số 122/2025/QH15 với phần sửa đổi do Luật Định danh và xác thực điện tử đưa vào. Sàn phải lưu và cho truy cập dữ liệu hình ảnh, âm thanh của phiên livestream bán hàng tối thiểu 1 năm (khoản 7 Điều 22); người bán phải cung cấp cho người livestream hồ sơ điều kiện kinh doanh, giấy tờ chất lượng và văn bản xác nhận nội dung quảng cáo (nếu có). Theo báo chí, nghĩa vụ xác thực điện tử danh tính người livestream áp dụng từ 01/7/2027, khác mốc 01/01/2027 tại khoản 2 Điều 52 Nghị định 248/2026/NĐ-CP; cần đối chiếu Công báo.",
+     "impact": "Doanh nghiệp có livestream bán hàng trên sàn hoặc thuê KOL livestream nên chuẩn bị sẵn bộ hồ sơ giao cho người livestream (giấy tờ chất lượng, công bố hợp quy nếu có, văn bản xác nhận quảng cáo với nhóm hàng phải xác nhận) và yêu cầu kịch bản giới thiệu khớp nội dung đã xác nhận; bổ sung điều khoản này vào mẫu hợp đồng KOL, livestream. Giữ hồ sơ định danh gian hàng theo mốc 01/01/2027 cho đến khi xác định được mốc áp dụng chính thức.",
+     "source": {
+      "name": "Znews (23/12/2026)",
+      "url": "https://znews.vn/san-thuong-mai-dien-tu-phai-luu-video-livestream-it-nhat-1-nam-post1705415.html"
+     }
+    },
+    {
+     "id": "vbhn221-2026-bllđ",
+     "kind": "effective",
+     "no": "221/2026/VBHN-LQ-VPQH",
+     "title": "Văn bản hợp nhất Bộ luật Lao động",
+     "field": "Lao động & nhân sự",
+     "issuer": "Văn phòng Quốc hội",
+     "issued": "2026-12-23",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Văn phòng Quốc hội hợp nhất Bộ luật Lao động, cập nhật các sửa đổi mới nhất, trong đó có Luật số 52/2026/QH16 (thêm ngày nghỉ lễ 27/7 và 24/11, chuyển cho thuê lại lao động sang ký quỹ, có hiệu lực từ 01/3/2027). Văn bản hợp nhất không tạo quy định mới nhưng là bản tra cứu chính thức thay bản hợp nhất 18/VBHN-VPQH.",
+     "impact": "Bộ phận nhân sự dùng bản hợp nhất này khi cập nhật Nội quy lao động, lịch nghỉ lễ 2027 và mẫu hợp đồng lao động; lưu ý các điều có chú thích hiệu lực 01/3/2027 để không áp dụng sớm.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ – Hệ thống văn bản",
+      "url": "https://vanban.chinhphu.vn/?docid=207110"
+     }
+    },
+    {
+     "id": "vbhn209-2026-luatgia",
+     "kind": "effective",
+     "no": "209/2026/VBHN-LQ-VPQH",
+     "title": "Văn bản hợp nhất Luật Giá",
+     "field": "Thương mại & khuyến mại",
+     "issuer": "Văn phòng Quốc hội",
+     "issued": "2026-12-23",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Văn bản hợp nhất Luật Giá số 16/2023/QH15, cập nhật thêm Luật số 140/2025/QH15 và Luật số 44/2026/QH16 sửa đổi Luật Giá. Đây là bản tra cứu mới nhất cho các nghĩa vụ niêm yết giá, kê khai giá áp dụng với tổ chức kinh doanh hàng hóa, dịch vụ.",
+     "impact": "Khi đối chiếu quy định niêm yết giá tại cửa hàng và trên website (nhất là khi chuyển thuế suất GTGT từ 01/01/2027), doanh nghiệp nên dùng bản hợp nhất này; phần sửa đổi của Luật 44/2026/QH16 cần đọc trực tiếp để xác định có thay đổi nghĩa vụ niêm yết hay không.",
+     "source": {
+      "name": "Cổng TTĐT Chính phủ (datafiles.chinhphu.vn)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/209-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "highlight": "Hôm nay chỉ có một văn bản mới thuộc phạm vi theo dõi: Quyết định 2562/QĐ-TTg ngày 22/12/2026 ban hành kế hoạch chuyển toàn bộ quản lý an toàn thực phẩm về một đầu mối là Bộ Y tế. Văn bản chưa thay đổi thủ tục với doanh nghiệp, nhưng doanh nghiệp có kinh doanh thực phẩm nên theo dõi văn bản phân công nơi tiếp nhận hồ sơ công bố và kiểm tra thực phẩm nhập khẩu trước khi nhập lô mới đầu năm 2027. Đến 25/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT; doanh nghiệp cần hoàn tất chuyển thuế suất 10% trên POS và hóa đơn điện tử cho hàng giao từ 01/01/2027. Các mốc 01/01/2027 cần chốt trong tuần này: lương tối thiểu vùng mới theo Nghị định 399/2026/NĐ-CP và truy xuất nguồn gốc hàng rủi ro cao theo Nghị định 372/2026/NĐ-CP.",
@@ -1528,7 +1588,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 25/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 26/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2026-12-31",
@@ -1767,6 +1827,13 @@
    "label": "Quy định mới về cấp, cấp lại, thu hồi Giấy chứng nhận xuất xứ (C/O) có hiệu lực",
    "field": "SHTT & nhãn hàng hóa",
    "note": "Áp dụng khi xuất khẩu hàng mua trong nước; chờ thông tư của Bộ Công Thương về hồ sơ, thủ tục."
+  },
+  {
+   "date": "2027-07-01",
+   "no": "187/2026/VBHN-LQ-VPQH",
+   "label": "Xác thực điện tử danh tính người livestream theo Luật Thương mại điện tử (sửa đổi bởi Luật Định danh và xác thực điện tử)",
+   "field": "Thương mại điện tử",
+   "note": "Khác mốc 01/01/2027 tại khoản 2 Điều 52 Nghị định 248/2026/NĐ-CP; cần đối chiếu Công báo."
   },
   {
    "date": "2028-01-01",
