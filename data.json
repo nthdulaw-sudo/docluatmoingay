@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:45:00+07:00",
+ "updated": "2026-12-28T07:34:14+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,30 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-28",
+   "highlight": "Hôm nay chỉ có 1 văn bản thuộc phạm vi theo dõi: Thông tư 63/2026/TT-BKHCN về danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu, có hiệu lực từ 01/01/2027; tác động với doanh nghiệp bán lẻ nhập hàng mới là thấp, nhưng bộ phận nhập hàng cần tự kiểm tra để không nhập thiết bị điện tử cũ hoặc tân trang, kể cả thiết bị văn phòng, trưng bày chuyển từ công ty liên kết. Bộ Tài chính đã xác nhận (trả lời EuroCham, 25/12/2026) hàng hóa, dịch vụ đang giảm thuế GTGT sẽ áp dụng lại mức 10% từ 01/01/2027; doanh nghiệp hoàn tất cập nhật giá, POS và hóa đơn điện tử trước ngày 31/12. Cũng từ 01/01/2027, lương tối thiểu vùng mới (Nghị định 399/2026/NĐ-CP), truy xuất nguồn gốc hàng rủi ro cao (Nghị định 372/2026/NĐ-CP) và quy định xác định xuất xứ Việt Nam (Nghị định 384/2026/NĐ-CP) có hiệu lực; doanh nghiệp rà soát lần cuối các việc đã chuẩn bị.",
+   "items": [
+    {
+     "id": "tt63-2026-bkhcn-cam-nhap-khau",
+     "kind": "effective",
+     "no": "63/2026/TT-BKHCN",
+     "title": "Thông tư công bố chi tiết Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Bộ Khoa học và Công nghệ",
+     "issued": "2026-10-27",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Thông tư công bố danh mục sản phẩm công nghệ số đã qua sử dụng bị cấm nhập khẩu kèm mã HS, thay thế Thông tư 11/2018/TT-BTTTT. Linh kiện, phụ kiện đã qua sử dụng và sản phẩm tân trang có mã HS thuộc danh mục cũng bị cấm nhập khẩu; hàng đã được cấp phép trước 01/01/2027 tiếp tục nhập theo văn bản cho phép.",
+     "impact": "Tác động trực tiếp thấp với doanh nghiệp bán lẻ chỉ nhập hàng mới. Doanh nghiệp cần tự kiểm tra để không nhập thiết bị điện tử, máy in, máy tính đã qua sử dụng hoặc tân trang (kể cả thiết bị trưng bày, thiết bị văn phòng chuyển từ công ty liên kết) nếu mã HS thuộc danh mục.",
+     "source": {
+      "name": "LSVN (04/11/2026)",
+      "url": "https://lsvn.vn/nhung-thiet-bi-cong-nghe-da-qua-su-dung-bi-cam-nhap-khau-tu-nam-2027-a181994.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "highlight": "Hôm nay chỉ có 1 văn bản mới thuộc phạm vi theo dõi: Nghị quyết 51/2026/NQ-CP (25/12/2026) về chính sách đặc thù trong quản lý thuế, chủ yếu dành cho người nộp thuế ngừng hoạt động nên tác động trực tiếp với doanh nghiệp bán lẻ đang hoạt động là thấp; nên kiểm tra trạng thái mã số thuế của nhà cung cấp trước khi nhận hóa đơn. Đến 27/12/2026 vẫn chưa tìm thấy văn bản gia hạn giảm 2% thuế GTGT: hàng giao từ 01/01/2027 lập hóa đơn 10%, doanh nghiệp cần hoàn tất cập nhật giá, POS và hóa đơn điện tử trong tuần này. Cũng từ 01/01/2027, lương tối thiểu vùng mới (Nghị định 399/2026/NĐ-CP), truy xuất nguồn gốc hàng rủi ro cao (Nghị định 372/2026/NĐ-CP) và quy định xác định xuất xứ Việt Nam (Nghị định 384/2026/NĐ-CP) có hiệu lực; doanh nghiệp rà soát lần cuối các việc đã chuẩn bị.",
@@ -1612,7 +1636,7 @@
    "no": "204/2025/QH15",
    "label": "Hết mức giảm 2% thuế GTGT",
    "field": "Thuế & tài chính",
-   "note": "Từ 01/01/2027 thuế suất quay về 10% nếu không có nghị quyết gia hạn (đến 27/12/2026 chưa tìm thấy văn bản gia hạn); hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
+   "note": "Bộ Tài chính xác nhận (trả lời EuroCham, 25/12/2026) từ 01/01/2027 áp dụng lại thuế suất 10%; hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
   },
   {
    "date": "2026-12-31",
@@ -1626,7 +1650,7 @@
    "no": "248/2026/NĐ-CP, Điều 52.2",
    "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
    "field": "Thương mại điện tử",
-   "note": "Chuẩn bị hồ sơ định danh cho gian hàng của doanh nghiệp trên các sàn."
+   "note": "Doanh nghiệp có gian hàng trên sàn chuẩn bị hồ sơ định danh."
   },
   {
    "date": "2027-01-01",
@@ -1669,6 +1693,13 @@
    "label": "Quy định xác định xuất xứ Việt Nam có hiệu lực",
    "field": "SHTT & nhãn hàng hóa",
    "note": "Yêu cầu nhà cung cấp trong nước gửi hồ sơ chứng minh khi nhãn ghi \"Made in Vietnam\"."
+  },
+  {
+   "date": "2027-01-01",
+   "no": "63/2026/TT-BKHCN",
+   "label": "Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Không nhập thiết bị điện tử đã qua sử dụng, tân trang thuộc danh mục mã HS."
   },
   {
    "date": "2027-01-05",
