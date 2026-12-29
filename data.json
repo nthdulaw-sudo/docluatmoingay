@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:34:14+07:00",
+ "updated": "2026-12-29T07:40:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,48 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-29",
+   "highlight": "Hôm nay có 2 văn bản hợp nhất mới về quy chuẩn kỹ thuật hàng tiêu dùng, đều do Bộ Khoa học và Công nghệ ban hành ngày 24/12/2026. Đáng chú ý nhất là Văn bản hợp nhất 39/2026/VBHN-TT-BKHCN: từ 01/4/2027, ổ cắm, phích cắm, bộ chuyển đổi ổ cắm và dây nối dài dùng trong gia đình (đến 32 A) phải đáp ứng QCVN 25:2025/BKHCN; doanh nghiệp bán lẻ cần tự rà các mã hàng có phích cắm, dây nguồn và yêu cầu nhà cung cấp chuẩn bị hồ sơ hợp quy. Văn bản hợp nhất 40/2026/VBHN-TT-BKHCN về QCVN 3:2019/BKHCN (an toàn đồ chơi) là căn cứ cập nhật để rà dấu CR, nhãn đồ chơi trẻ em trước khi truy xuất nguồn gốc hàng rủi ro cao có hiệu lực từ 01/01/2027. Lưu ý thêm: theo Quyết định 2562/QĐ-TTg, mô hình một đầu mối quản lý an toàn thực phẩm tại Bộ Y tế vận hành từ 01/4/2027 (không phải 01/01/2027); trước ngày đó vẫn nộp hồ sơ tại cơ quan hiện hành.",
+   "items": [
+    {
+     "id": "vbhn40-2026-bkhcn-do-choi",
+     "kind": "effective",
+     "no": "40/2026/VBHN-TT-BKHCN",
+     "title": "Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn đồ chơi trẻ em (QCVN 3:2019/BKHCN)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Khoa học và Công nghệ",
+     "issued": "2026-12-24",
+     "effective": "",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản hợp nhất Thông tư 09/2019/TT-BKHCN ban hành QCVN 3:2019/BKHCN với các sửa đổi tại Thông tư 07/2024/TT-BKHCN và Thông tư 04/2026/TT-BKHCN. Quy chuẩn áp dụng cho cả tổ chức phân phối, bán lẻ đồ chơi dành cho trẻ dưới 16 tuổi; đồ chơi nhập khẩu và sản xuất trong nước phải đáp ứng Mục 2 QCVN trước khi lưu thông. Văn bản hợp nhất không đặt thêm nghĩa vụ mới.",
+     "impact": "Doanh nghiệp bán lẻ có kinh doanh đồ chơi, đồ dùng cho trẻ em nên dùng bản hợp nhất này làm căn cứ để tự kiểm tra hồ sơ công bố hợp quy, dấu CR và nhãn hàng đang bán; đối chiếu thêm danh mục hàng rủi ro cao và lộ trình truy xuất nguồn gốc theo Nghị định 372/2026/NĐ-CP có hiệu lực từ 01/01/2027.",
+     "source": {
+      "name": "Lawgical (Văn bản hợp nhất 40/2026/VBHN-TT-BKHCN)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/van-ban-hop-nhat-40-2026-vbhn-tt-bkhcn"
+     }
+    },
+    {
+     "id": "vbhn39-2026-bkhcn-qcvn25-thiet-bi-dien",
+     "kind": "effective",
+     "no": "39/2026/VBHN-TT-BKHCN",
+     "title": "Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về thiết bị điện dùng cho lắp đặt điện trong gia đình và hệ thống lắp đặt tương tự (QCVN 25:2025/BKHCN)",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Bộ Khoa học và Công nghệ",
+     "issued": "2026-12-24",
+     "effective": "2027-04-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Văn bản hợp nhất Thông tư 01/2025/TT-BKHCN ban hành QCVN 25:2025/BKHCN, đã được bãi bỏ một phần bởi Thông tư 04/2026/TT-BKHCN. Từ 01/4/2027, ổ cắm, phích cắm, bộ chuyển đổi ổ cắm và bộ dây nguồn nối dài dùng trong gia đình có dòng điện danh định không quá 32 A phải đáp ứng QCVN 25:2025/BKHCN trước khi lưu thông trên thị trường.",
+     "impact": "Doanh nghiệp cần tự rà danh mục hàng đang bán và hàng đặt cho năm 2027 có phích cắm, ổ cắm, bộ chuyển đổi hoặc dây nối dài (kể cả phụ kiện đi kèm đồ điện gia dụng); yêu cầu nhà cung cấp chuẩn bị chứng nhận, công bố hợp quy theo QCVN 25:2025/BKHCN để hàng lưu thông từ 01/4/2027 không bị vướng.",
+     "source": {
+      "name": "Lawgical (Văn bản hợp nhất 39/2026/VBHN-TT-BKHCN)",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/van-ban-hop-nhat-39-2026-vbhn-tt-bkhcn"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "highlight": "Hôm nay chỉ có 1 văn bản thuộc phạm vi theo dõi: Thông tư 63/2026/TT-BKHCN về danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu, có hiệu lực từ 01/01/2027; tác động với doanh nghiệp bán lẻ nhập hàng mới là thấp, nhưng bộ phận nhập hàng cần tự kiểm tra để không nhập thiết bị điện tử cũ hoặc tân trang, kể cả thiết bị văn phòng, trưng bày chuyển từ công ty liên kết. Bộ Tài chính đã xác nhận (trả lời EuroCham, 25/12/2026) hàng hóa, dịch vụ đang giảm thuế GTGT sẽ áp dụng lại mức 10% từ 01/01/2027; doanh nghiệp hoàn tất cập nhật giá, POS và hóa đơn điện tử trước ngày 31/12. Cũng từ 01/01/2027, lương tối thiểu vùng mới (Nghị định 399/2026/NĐ-CP), truy xuất nguồn gốc hàng rủi ro cao (Nghị định 372/2026/NĐ-CP) và quy định xác định xuất xứ Việt Nam (Nghị định 384/2026/NĐ-CP) có hiệu lực; doanh nghiệp rà soát lần cuối các việc đã chuẩn bị.",
@@ -1650,7 +1692,7 @@
    "no": "248/2026/NĐ-CP, Điều 52.2",
    "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
    "field": "Thương mại điện tử",
-   "note": "Doanh nghiệp có gian hàng trên sàn chuẩn bị hồ sơ định danh."
+   "note": "Chuẩn bị hồ sơ định danh cho gian hàng của doanh nghiệp trên các sàn."
   },
   {
    "date": "2027-01-01",
@@ -1672,13 +1714,6 @@
    "label": "Định danh, xác thực, truy xuất nguồn gốc hàng hóa có hiệu lực",
    "field": "Hàng hóa & sản phẩm",
    "note": "Bắt buộc với hàng rủi ro cao, trong đó có đồ chơi và một số đồ điện gia dụng."
-  },
-  {
-   "date": "2027-01-01",
-   "no": "2386/QĐ-TTg",
-   "label": "Dự kiến chuyển đầu mối quản lý an toàn thực phẩm về Bộ Y tế, Sở Y tế",
-   "field": "Hàng hóa & sản phẩm",
-   "note": "Xác nhận nơi nộp hồ sơ trước khi nhập lô hàng mới."
   },
   {
    "date": "2027-01-01",
@@ -1840,6 +1875,20 @@
    "label": "Kê khai trách nhiệm tái chế cho sản phẩm, bao bì của năm 2026",
    "field": "Môi trường & ESG",
    "note": "Phải hoàn thành trước 01/4/2027; nếu đóng góp tài chính thì nộp trước 20/4/2027. Mức phạt theo Điều 33 Nghị định 412/2026/NĐ-CP."
+  },
+  {
+   "date": "2027-04-01",
+   "no": "2562/QĐ-TTg",
+   "label": "Bộ Y tế chính thức là đầu mối duy nhất quản lý an toàn thực phẩm",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Các bộ hoàn tất chuẩn bị trước 31/3/2027; trước 01/4/2027 tiếp tục nộp hồ sơ công bố, kiểm tra thực phẩm nhập khẩu tại cơ quan hiện hành."
+  },
+  {
+   "date": "2027-04-01",
+   "no": "39/2026/VBHN-TT-BKHCN (QCVN 25:2025/BKHCN)",
+   "label": "Bắt buộc áp dụng QCVN 25:2025/BKHCN với ổ cắm, phích cắm, bộ chuyển đổi, dây nối dài gia dụng",
+   "field": "Hàng hóa & sản phẩm",
+   "note": "Thiết bị đến 32 A phải đáp ứng quy chuẩn trước khi lưu thông; rà mã hàng có phích cắm, dây nguồn."
   },
   {
    "date": "2027-07-01",
