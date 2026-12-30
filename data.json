@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:40:00+07:00",
+ "updated": "2026-12-30T07:45:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,48 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-30",
+   "highlight": "Hôm nay có 2 văn bản mới thuộc phạm vi theo dõi. Quan trọng nhất là dự thảo lần 2 Nghị định quy định chi tiết Luật Bảo vệ môi trường (Bộ Nông nghiệp và Môi trường): lộ trình tỷ lệ tái chế bắt buộc tăng đến 2034, miễn trừ cho doanh thu dưới 30 tỷ đồng/năm, siêu thị và trung tâm thương mại không được phát miễn phí đồ nhựa dùng một lần, dừng sản xuất, nhập khẩu túi ni lông mỏng khó phân hủy. Việc cần làm: doanh nghiệp bán lẻ tự rà quy cách túi mua hàng, khối lượng bao bì nhập khẩu và gửi góp ý qua hiệp hội trước khi Bộ trình Chính phủ (dự kiến trước 15/02/2027). Về thuế, Công văn 21279/BTC-CST và Công điện 44/CĐ-CT xác nhận thuế GTGT trở lại 10% từ 01/01/2027; cần chốt cập nhật POS, website và hóa đơn điện tử trong ngày 31/12.",
+   "items": [
+    {
+     "id": "dt-nd-chi-tiet-luat-bvmt-lan2-epr-nhua",
+     "kind": "draft",
+     "no": "Dự thảo NĐ quy định chi tiết Luật Bảo vệ môi trường (lần 2)",
+     "title": "Dự thảo Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (lấy ý kiến lần 2): lộ trình tái chế bắt buộc, nhựa dùng một lần và túi ni lông khó phân hủy",
+     "field": "Môi trường & ESG",
+     "issuer": "Bộ Nông nghiệp và Môi trường",
+     "issued": "",
+     "effective": "",
+     "deadline": "Nguồn chưa nêu hạn góp ý; Bộ dự kiến trình Chính phủ trước 15/02/2027 để có hiệu lực cùng Luật 46/2026/QH16 từ 01/3/2027",
+     "relevance": "cao",
+     "summary_vi": "Dự thảo lần 2 kế thừa Nghị định 110/2026/NĐ-CP, đặt tỷ lệ tái chế bắt buộc tăng theo 3 chu kỳ (2026–2028, 2029–2031, 2032–2034), mỗi lần tăng không quá 10%, và mở rộng miễn trừ cho nhà sản xuất, nhập khẩu có tổng doanh thu từ sản phẩm, bao bì thuộc diện tái chế dưới 30 tỷ đồng/năm. Về nhựa, từ 31/12/2030 cơ sở ăn uống tại chỗ ngừng dùng ống hút, bát, đĩa, dao, thìa, dĩa nhựa một lần (trừ sản phẩm có Nhãn sinh thái Việt Nam); trung tâm thương mại, siêu thị không được phát miễn phí sản phẩm nhựa dùng một lần; dừng sản xuất, nhập khẩu túi ni lông khó phân hủy kích thước dưới 50x50 cm và độ dày dưới 30 µm. Nhà sản xuất, nhập khẩu hàng có vi nhựa (kem đánh răng, chất tẩy rửa, mỹ phẩm) phải kiểm soát việc sử dụng.",
+     "impact": "Doanh nghiệp bán lẻ cần tự rà quy cách túi mua hàng đang phát tại cửa hàng (kích thước, độ dày, vật liệu) và việc phát miễn phí đồ nhựa dùng một lần tại khu ẩm thực, cà phê (nếu có). Bộ phận nhập khẩu cần ước lại khối lượng bao bì theo lộ trình tỷ lệ mới và xác định doanh nghiệp có thuộc ngưỡng miễn trừ 30 tỷ đồng hay không. Kiểm tra thêm thành phần vi nhựa của mỹ phẩm, chất tẩy rửa đang bán; chương trình thu hồi, tái chế sản phẩm do doanh nghiệp tự tổ chức có thể là căn cứ chứng minh thực hiện trách nhiệm tái chế.",
+     "source": {
+      "name": "Tuổi Trẻ Online (26/12/2026 và 25/12/2026)",
+      "url": "https://tuoitre.vn/de-xuat-lo-trinh-tang-ti-le-tai-che-bat-buoc-doi-voi-nhieu-nhom-san-pham-bao-bi-100261226142036729.htm"
+     }
+    },
+    {
+     "id": "cv21279-btc-cst-2026-vat-10",
+     "kind": "effective",
+     "no": "21279/BTC-CST và 44/CĐ-CT",
+     "title": "Công văn 21279/BTC-CST của Bộ Tài chính và Công điện 44/CĐ-CT của Cục Thuế về triển khai thuế suất thuế GTGT từ 01/01/2027",
+     "field": "Thuế & tài chính",
+     "issuer": "Bộ Tài chính; Cục Thuế",
+     "issued": "2026-12-25",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Công văn 21279/BTC-CST (25/12/2026) xác nhận mức giảm 2% thuế GTGT theo Nghị quyết 204/2025/QH15 hết hiệu lực từ 01/01/2027 và yêu cầu cơ quan thuế, hải quan hỗ trợ người nộp thuế khai thuế, lập hóa đơn điện tử theo Luật Thuế GTGT từ ngày này. Công điện 44/CĐ-CT (26/12/2026) yêu cầu cơ quan thuế các cấp, kể cả Chi cục Thuế Thương mại điện tử, hỗ trợ trực tiếp người nộp thuế áp dụng thuế suất 10% và cập nhật phần mềm hóa đơn điện tử. Cả hai văn bản không nêu chi tiết cách xử lý hóa đơn chuyển tiếp.",
+     "impact": "Hoàn tất cập nhật thuế suất 10% trên POS, website bán hàng và phần mềm hóa đơn điện tử trước 00:00 ngày 01/01/2027; giá niêm yết đã gồm VAT cần được rà lại. Với đơn hàng online đặt cuối năm nhưng giao từ 01/01/2027, xuất hóa đơn theo thời điểm giao hàng (mức 10%) như hướng dẫn Bộ Tài chính đã nêu ngày 25/12; lưu ý chương trình khuyến mại Tết kéo dài qua năm mới.",
+     "source": {
+      "name": "LuatVietnam (Công văn 21279/BTC-CST)",
+      "url": "https://luatvietnam.vn/thue/cong-van-21279-btc-cst-2026-cua-bo-tai-chinh-ve-tuyen-truyen-chinh-sach-thue-gia-tri-gia-tang-462339-d6.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "highlight": "Hôm nay có 2 văn bản hợp nhất mới về quy chuẩn kỹ thuật hàng tiêu dùng, đều do Bộ Khoa học và Công nghệ ban hành ngày 24/12/2026. Đáng chú ý nhất là Văn bản hợp nhất 39/2026/VBHN-TT-BKHCN: từ 01/4/2027, ổ cắm, phích cắm, bộ chuyển đổi ổ cắm và dây nối dài dùng trong gia đình (đến 32 A) phải đáp ứng QCVN 25:2025/BKHCN; doanh nghiệp bán lẻ cần tự rà các mã hàng có phích cắm, dây nguồn và yêu cầu nhà cung cấp chuẩn bị hồ sơ hợp quy. Văn bản hợp nhất 40/2026/VBHN-TT-BKHCN về QCVN 3:2019/BKHCN (an toàn đồ chơi) là căn cứ cập nhật để rà dấu CR, nhãn đồ chơi trẻ em trước khi truy xuất nguồn gốc hàng rủi ro cao có hiệu lực từ 01/01/2027. Lưu ý thêm: theo Quyết định 2562/QĐ-TTg, mô hình một đầu mối quản lý an toàn thực phẩm tại Bộ Y tế vận hành từ 01/4/2027 (không phải 01/01/2027); trước ngày đó vẫn nộp hồ sơ tại cơ quan hiện hành.",
@@ -1653,13 +1695,6 @@
  ],
  "watch": [
   {
-   "date": "2026-12-22",
-   "no": "401/2026/NĐ-CP",
-   "label": "Xử phạt trong lĩnh vực công nghiệp công nghệ số",
-   "field": "Dữ liệu & an ninh mạng",
-   "note": "Ngày hiệu lực cần đối chiếu Công báo."
-  },
-  {
    "date": "2026-12-25",
    "no": "2386/QĐ-TTg",
    "label": "Hạn Bộ Y tế trình nghị quyết về an toàn thực phẩm",
@@ -1692,7 +1727,7 @@
    "no": "248/2026/NĐ-CP, Điều 52.2",
    "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
    "field": "Thương mại điện tử",
-   "note": "Chuẩn bị hồ sơ định danh cho gian hàng của doanh nghiệp trên các sàn."
+   "note": "Doanh nghiệp có gian hàng trên sàn cần chuẩn bị hồ sơ định danh."
   },
   {
    "date": "2027-01-01",
@@ -1779,6 +1814,13 @@
    "note": "So chỉ tiêu với kết quả kiểm nghiệm hiện có của sản phẩm."
   },
   {
+   "date": "2027-02-15",
+   "no": "Dự thảo NĐ quy định chi tiết Luật Bảo vệ môi trường (lần 2)",
+   "label": "Hạn Bộ Nông nghiệp và Môi trường trình Chính phủ nghị định hướng dẫn Luật Bảo vệ môi trường sửa đổi",
+   "field": "Môi trường & ESG",
+   "note": "Gồm EPR, nhựa dùng một lần, túi ni lông khó phân hủy; góp ý qua hiệp hội trước mốc này."
+  },
+  {
    "date": "2027-03-01",
    "no": "52/2026/QH16",
    "label": "Thêm ngày nghỉ lễ 27/7 và 24/11; cho thuê lại lao động chuyển sang ký quỹ",
@@ -1825,7 +1867,7 @@
    "no": "Dự thảo NĐ, TT hướng dẫn Luật Bảo vệ môi trường (sửa đổi)",
    "label": "Dự kiến hiệu lực cùng Luật Bảo vệ môi trường (sửa đổi)",
    "field": "Môi trường & ESG",
-   "note": "Hồ sơ gửi Bộ Tư pháp thẩm định trước 20/12/2026; theo dõi nội dung về EPR."
+   "note": "Dự thảo NĐ lần 2 (Tuổi Trẻ 25–26/12/2026): lộ trình tái chế đến 2034, miễn trừ dưới 30 tỷ đồng, hạn chế nhựa dùng một lần và túi ni lông mỏng; theo dõi bản trình Chính phủ."
   },
   {
    "date": "2027-03-01",
@@ -2018,6 +2060,20 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-du-thao-nd-bvmt-lan2-epr-nhua",
+   "title": "Dự thảo nghị định Luật Bảo vệ môi trường lần 2: túi mua hàng, đồ nhựa dùng một lần và lộ trình EPR đến 2034",
+   "no": "Dự thảo NĐ quy định chi tiết Luật Bảo vệ môi trường (lần 2)",
+   "field": "Môi trường & ESG",
+   "body_vi": "Bộ Nông nghiệp và Môi trường đang lấy ý kiến dự thảo lần 2 nghị định quy định chi tiết Luật Bảo vệ môi trường đã sửa đổi bởi Luật 46/2026/QH16, dự kiến trình Chính phủ trước 15/02/2027 để có hiệu lực cùng luật từ 01/3/2027. Với EPR, dự thảo kế thừa Nghị định 110/2026/NĐ-CP, chia tỷ lệ tái chế bắt buộc thành 3 chu kỳ đến 2034 (mỗi lần tăng không quá 10%), cho chuyển nghĩa vụ chưa hoàn thành sang năm sau trong thời hạn nhất định với một số bao bì giấy, kim loại, thủy tinh, nhựa mềm, và mở rộng miễn trừ cho tổng doanh thu từ sản phẩm, bao bì thuộc diện tái chế dưới 30 tỷ đồng/năm. Theo bài báo, dự thảo vẫn quy định quản lý nguồn đóng góp tài chính và chuyển tiếp với nguồn đóng góp cho nghĩa vụ năm 2026 trở về trước; điều này cần đối chiếu toàn văn, vì Điều 54 Luật sửa đổi không còn nêu đóng góp tài chính là lựa chọn thay cho tái chế. Phần nhựa tác động trực tiếp đến cửa hàng bán lẻ: siêu thị, trung tâm thương mại không được phát miễn phí sản phẩm nhựa dùng một lần; dừng sản xuất, nhập khẩu túi ni lông khó phân hủy dưới 50x50 cm và dưới 30 µm; từ 31/12/2030 cơ sở ăn uống tại chỗ ngừng dùng ống hút, bát, đĩa, dao, thìa, dĩa nhựa một lần, trừ sản phẩm có Nhãn sinh thái Việt Nam. Hàng có vi nhựa như kem đánh răng, chất tẩy rửa, mỹ phẩm cũng phải được kiểm soát.",
+   "actions": [
+    "Lấy toàn văn dự thảo trên Cổng thông tin Bộ Nông nghiệp và Môi trường hoặc Cổng pháp luật quốc gia; xác định hạn góp ý chính thức.",
+    "Rà quy cách túi mua hàng đang dùng (kích thước, độ dày, vật liệu, có thu phí hay không) và đồ dùng một lần tại khu ẩm thực, cà phê trong cửa hàng.",
+    "Tính khối lượng bao bì nhập khẩu theo nhóm vật liệu, đối chiếu với lộ trình tỷ lệ mới và ngưỡng miễn trừ 30 tỷ đồng.",
+    "Kiểm tra thành phần vi nhựa trong mỹ phẩm, chất tẩy rửa đang bán; yêu cầu nhà cung cấp xác nhận.",
+    "Tổng hợp góp ý gửi qua hiệp hội bán lẻ hoặc EuroCham/JCCI trước khi dự thảo được trình Chính phủ."
+   ]
+  },
   {
    "id": "pt-nd444-xu-phat-thuong-mai",
    "title": "Nghị định 444/2026/NĐ-CP: khung xử phạt mới cho khuyến mại, bán hàng trực tuyến và bảo vệ người tiêu dùng",
