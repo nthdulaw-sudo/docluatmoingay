@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:45:00+07:00",
+ "updated": "2026-12-31T07:50:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,30 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2026-12-31",
+   "highlight": "Hôm nay có 1 văn bản mới thuộc phạm vi theo dõi: Thông tư 37/2026/TT-BNV (Bộ Nội vụ ký ngày 29/12/2026, hiệu lực 01/3/2027) sửa Thông tư 10/2020/TT-BLĐTBXH về nội dung bắt buộc của hợp đồng lao động. Điểm chính là dùng số định danh cá nhân thay số CCCD, xác định tên, địa chỉ người sử dụng lao động theo giấy chứng nhận đăng ký, và với lao động nước ngoài chỉ ghi số giấy phép lao động. Hợp đồng cũ vẫn tiếp tục thực hiện, nhưng mỗi lần ký phụ lục sửa đổi phải cập nhật thông tin theo quy định mới. Việc cần làm: bộ phận nhân sự cập nhật mẫu hợp đồng, phụ lục và hệ thống quản lý nhân sự trước 01/3/2027, làm rõ cách ghi cho nhân sự nước ngoài thuộc diện miễn giấy phép lao động, và bỏ các trường dữ liệu cá nhân không còn bắt buộc. Lưu ý: từ 01/01/2027 thuế GTGT trở lại 10% và lương tối thiểu vùng mới có hiệu lực.",
+   "items": [
+    {
+     "id": "tt37-2026-bnv-noi-dung-hdld",
+     "kind": "effective",
+     "no": "37/2026/TT-BNV",
+     "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư 10/2020/TT-BLĐTBXH về nội dung của hợp đồng lao động",
+     "field": "Lao động & nhân sự",
+     "issuer": "Bộ Nội vụ",
+     "issued": "2026-12-29",
+     "effective": "2027-03-01",
+     "deadline": "",
+     "relevance": "cao",
+     "summary_vi": "Thông tư sửa các nội dung bắt buộc về thông tin các bên trong hợp đồng lao động: tên, địa chỉ người sử dụng lao động xác định theo giấy chứng nhận đăng ký doanh nghiệp, đăng ký đầu tư hoặc văn bản chấp thuận chủ trương đầu tư; không còn liệt kê số điện thoại, email. Với người lao động, dùng số định danh cá nhân hoặc số hộ chiếu thay cho số CCCD/CMND; với lao động nước ngoài chỉ ghi số giấy phép lao động, bỏ dẫn chiếu văn bản xác nhận miễn giấy phép lao động. Hợp đồng giao kết trước 01/3/2027 còn hiệu lực được tiếp tục thực hiện, nhưng khi các bên sửa đổi, bổ sung hợp đồng thì phải rà soát, cập nhật thông tin theo Thông tư.",
+     "impact": "Doanh nghiệp cần cập nhật mẫu hợp đồng lao động, phụ lục và hệ thống quản lý nhân sự cho hợp đồng ký từ 01/3/2027: thay trường CCCD bằng số định danh cá nhân, ghi tên, địa chỉ doanh nghiệp đúng theo giấy chứng nhận đăng ký doanh nghiệp/đăng ký đầu tư. Doanh nghiệp có nhân sự nước ngoài thuộc diện miễn giấy phép lao động cần tự kiểm tra cách ghi thông tin khi Thông tư chỉ yêu cầu số giấy phép lao động (cần đối chiếu toàn văn). Có thể bỏ số điện thoại, email khỏi nội dung bắt buộc của hợp đồng để giảm thiểu dữ liệu theo Luật Bảo vệ dữ liệu cá nhân; mỗi lần ký phụ lục sửa đổi (ví dụ điều chỉnh lương theo lương tối thiểu vùng mới) phải rà soát lại thông tin các bên.",
+     "source": {
+      "name": "LuatVietnam (30/12/2026)",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/tu-01-3-2027-thay-doi-cac-noi-dung-phai-co-trong-hop-dong-lao-dong-186-118064-article.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "highlight": "Hôm nay có 2 văn bản mới thuộc phạm vi theo dõi. Quan trọng nhất là dự thảo lần 2 Nghị định quy định chi tiết Luật Bảo vệ môi trường (Bộ Nông nghiệp và Môi trường): lộ trình tỷ lệ tái chế bắt buộc tăng đến 2034, miễn trừ cho doanh thu dưới 30 tỷ đồng/năm, siêu thị và trung tâm thương mại không được phát miễn phí đồ nhựa dùng một lần, dừng sản xuất, nhập khẩu túi ni lông mỏng khó phân hủy. Việc cần làm: doanh nghiệp bán lẻ tự rà quy cách túi mua hàng, khối lượng bao bì nhập khẩu và gửi góp ý qua hiệp hội trước khi Bộ trình Chính phủ (dự kiến trước 15/02/2027). Về thuế, Công văn 21279/BTC-CST và Công điện 44/CĐ-CT xác nhận thuế GTGT trở lại 10% từ 01/01/2027; cần chốt cập nhật POS, website và hóa đơn điện tử trong ngày 31/12.",
@@ -1716,18 +1740,11 @@
    "note": "Bộ Tài chính xác nhận (trả lời EuroCham, 25/12/2026) từ 01/01/2027 áp dụng lại thuế suất 10%; hàng giao đến 31/12/2026 lập hóa đơn 8%, hàng giao từ 01/01/2027 lập hóa đơn 10%; cập nhật giá, POS, hóa đơn điện tử."
   },
   {
-   "date": "2026-12-31",
-   "no": "2559/QĐ-TTg",
-   "label": "Hạn ban hành thông tư sửa Thông tư 10/2020/TT-BLĐTBXH về nội dung hợp đồng lao động",
-   "field": "Lao động & nhân sự",
-   "note": "Cập nhật mẫu hợp đồng lao động khi thông tư được ban hành."
-  },
-  {
    "date": "2027-01-01",
    "no": "248/2026/NĐ-CP, Điều 52.2",
    "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
    "field": "Thương mại điện tử",
-   "note": "Doanh nghiệp có gian hàng trên sàn cần chuẩn bị hồ sơ định danh."
+   "note": "Doanh nghiệp có gian hàng trên sàn chuẩn bị hồ sơ định danh cho gian hàng."
   },
   {
    "date": "2027-01-01",
@@ -1912,6 +1929,13 @@
    "note": "Cập nhật quy trình khai báo tai nạn và huấn luyện trước khi bố trí công việc."
   },
   {
+   "date": "2027-03-01",
+   "no": "37/2026/TT-BNV",
+   "label": "Nội dung mới bắt buộc trong hợp đồng lao động có hiệu lực",
+   "field": "Lao động & nhân sự",
+   "note": "Áp dụng số định danh cá nhân, thông tin người sử dụng lao động theo giấy chứng nhận đăng ký; cập nhật mẫu hợp đồng, phụ lục và hệ thống HRM; hợp đồng cũ chỉ phải cập nhật khi sửa đổi, bổ sung."
+  },
+  {
    "date": "2027-04-01",
    "no": "110/2026/NĐ-CP",
    "label": "Kê khai trách nhiệm tái chế cho sản phẩm, bao bì của năm 2026",
@@ -2060,6 +2084,19 @@
   }
  ],
  "analysis": [
+  {
+   "id": "pt-tt37-2026-bnv-noi-dung-hdld",
+   "title": "Thông tư 37/2026/TT-BNV: cập nhật mẫu hợp đồng lao động trước 01/3/2027",
+   "no": "37/2026/TT-BNV",
+   "field": "Lao động & nhân sự",
+   "body_vi": "Thông tư 37/2026/TT-BNV do Bộ Nội vụ ban hành ngày 29/12/2026, có hiệu lực từ 01/3/2027, sửa các điểm a, b khoản 1 và khoản 2 Điều 3 Thông tư 10/2020/TT-BLĐTBXH về thông tin các bên trong hợp đồng lao động. Tên, địa chỉ người sử dụng lao động là doanh nghiệp được xác định theo giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký đầu tư hoặc văn bản chấp thuận chủ trương đầu tư; số điện thoại, email không còn được liệt kê. Thông tin người lao động gồm họ tên, ngày sinh, giới tính, nơi cư trú và số định danh cá nhân hoặc số hộ chiếu, thay cho số CCCD/CMND; với lao động nước ngoài chỉ yêu cầu số giấy phép lao động, Thông tư bỏ dẫn chiếu văn bản xác nhận không thuộc diện cấp giấy phép lao động. Về chuyển tiếp, hợp đồng giao kết trước 01/3/2027 còn hiệu lực được tiếp tục thực hiện đến hết thời hạn; doanh nghiệp không bắt buộc ký lại, nhưng khi các bên thỏa thuận sửa đổi, bổ sung hợp đồng thì phải rà soát, cập nhật thông tin theo Thông tư. Với doanh nghiệp bán lẻ, thay đổi chạm vào mẫu hợp đồng của nhân viên cửa hàng và văn phòng; doanh nghiệp có nhân sự nước ngoài thuộc diện miễn giấy phép lao động cần tự kiểm tra cách ghi thông tin và đối chiếu toàn văn trước khi chốt mẫu.",
+   "actions": [
+    "Cập nhật mẫu hợp đồng lao động, mẫu phụ lục và trường dữ liệu trên hệ thống quản lý nhân sự trước 01/3/2027",
+    "Thống nhất cách ghi thông tin cho nhân sự nước ngoài thuộc diện miễn giấy phép lao động sau khi đối chiếu toàn văn Thông tư",
+    "Rà soát thông tin các bên mỗi khi ký phụ lục sửa đổi từ 01/3/2027 (điều chỉnh lương, chức danh, thời hạn)",
+    "Cập nhật thông báo xử lý dữ liệu cá nhân người lao động và bỏ các trường không còn bắt buộc (số điện thoại, email) khỏi hợp đồng nếu không cần"
+   ]
+  },
   {
    "id": "pt-du-thao-nd-bvmt-lan2-epr-nhua",
    "title": "Dự thảo nghị định Luật Bảo vệ môi trường lần 2: túi mua hàng, đồ nhựa dùng một lần và lộ trình EPR đến 2034",
