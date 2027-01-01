@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:50:00+07:00",
+ "updated": "2027-01-01T07:34:56+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,66 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2027-01-01",
+   "highlight": "Hôm nay có 3 văn bản thuộc phạm vi theo dõi. Đáng chú ý nhất là Chỉ thị 44/CT-TTg (30/12/2026) về các giải pháp cấp bách bảo đảm an toàn thực phẩm: hoàn tất chuyển đầu mối về Bộ Y tế trước 01/4/2027, yêu cầu doanh nghiệp nhập khẩu, phân phối thực phẩm xác minh nguồn cung, truy xuất nguồn gốc và chủ động dừng bán, thu hồi khi phát hiện rủi ro; người đứng đầu chịu trách nhiệm cá nhân. Việc cần làm: doanh nghiệp bán lẻ có kinh doanh thực phẩm nên rà phiếu kiểm nghiệm, hồ sơ công bố và kịch bản thu hồi trước mùa cao điểm Tết. Ngoài ra, Thông tư 192/2026/TT-BTC về thủ tục nộp thuế, bảo lãnh hàng xuất nhập khẩu có hiệu lực từ 07/02/2027, và Nghị định 418/2026/NĐ-CP về bảo hiểm tai nạn lao động tự nguyện có hiệu lực từ 05/01/2027 (tác động thấp).",
+   "items": [
+    {
+     "id": "ct44-2026-ttg-attp-chat-doc-hai",
+     "kind": "effective",
+     "no": "44/CT-TTg",
+     "title": "Chỉ thị về các nhiệm vụ, giải pháp trọng tâm, cấp bách trong công tác bảo đảm an toàn thực phẩm và quản lý các chất độc hại",
+     "field": "Hàng hóa & sản phẩm",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-30",
+     "effective": "",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Chỉ thị yêu cầu hoàn tất chuyển đầu mối quản lý an toàn thực phẩm về Bộ Y tế trước 01/4/2027, hoàn thành cơ sở dữ liệu an toàn thực phẩm và dữ liệu hóa chất nguy cơ cao trước 31/3/2027, xây dựng cơ chế phối hợp xử lý sự cố an toàn thực phẩm trong quý I/2027. Doanh nghiệp nhập khẩu, phân phối thực phẩm phải xác minh nguồn cung, thực hiện truy xuất nguồn gốc và chủ động báo cáo, dừng cung ứng, thu hồi khi phát hiện sản phẩm có nguy cơ gây hại; người đứng đầu chịu trách nhiệm cá nhân với vi phạm nghiêm trọng, lặp lại. Chỉ thị cũng yêu cầu xử lý phiếu kiểm nghiệm giả và giao Bộ Công Thương yêu cầu sàn thương mại điện tử gỡ sản phẩm vi phạm, cảnh báo người mua về sản phẩm bị thu hồi.",
+     "impact": "Không tạo nghĩa vụ mới bằng quy phạm nhưng báo hiệu đợt thanh tra, hậu kiểm thực phẩm dịp Tết. Doanh nghiệp bán lẻ có kinh doanh thực phẩm nên tự kiểm tra hồ sơ công bố, phiếu kiểm nghiệm của thực phẩm nhập khẩu (tính xác thực của phòng thử nghiệm), hồ sơ truy xuất theo lô, và kịch bản dừng bán, thu hồi trên cửa hàng và kênh online. Tiếp tục nộp hồ sơ tại cơ quan hiện hành đến hết 31/3/2027, theo dõi hướng dẫn chuyển tiếp của Bộ Y tế.",
+     "source": {
+      "name": "Báo Chính phủ (31/12/2026)",
+      "url": "https://baochinhphu.vn/trien-khai-cac-giai-phap-trong-tam-cap-bach-bao-dam-an-toan-thuc-pham-va-quan-ly-cac-chat-doc-hai-102261231105025728.htm"
+     }
+    },
+    {
+     "id": "tt192-2026-btc-nop-thue-xnk",
+     "kind": "effective",
+     "no": "192/2026/TT-BTC",
+     "title": "Thông tư quy định thủ tục nộp thuế, bảo lãnh đối với hàng hóa xuất khẩu, nhập khẩu, thay thế Thông tư 184/2015/TT-BTC và Thông tư 51/2025/TT-BTC",
+     "field": "SHTT & nhãn hàng hóa",
+     "issuer": "Bộ Tài chính",
+     "issued": "2026-12-25",
+     "effective": "2027-02-07",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Thông tư quy định thủ tục nộp tiền thuế và bảo lãnh số tiền thuế đối với hàng hóa xuất khẩu, nhập khẩu, thay thế Thông tư 184/2015/TT-BTC và Thông tư 51/2025/TT-BTC về giao dịch điện tử trong lĩnh vực thuế xuất nhập khẩu. Thông tư có hiệu lực từ 07/02/2027 (cần đối chiếu Công báo về nội dung chi tiết).",
+     "impact": "Doanh nghiệp có hàng nhập khẩu và đại lý hải quan cần kiểm tra lại quy trình nộp thuế, bảo lãnh điện tử (thư bảo lãnh ngân hàng) cho các lô hàng thông quan từ 07/02/2027, nhất là lô hàng nhập trước Tết cần giải phóng hàng nhanh.",
+     "source": {
+      "name": "LuatVietnam – Điểm tin VBPL tuần 25/12–31/12/2026",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/diem-tin-vbpl-tuan-tu-25-12-31-12-2026-186-118149-article.html"
+     }
+    },
+    {
+     "id": "nd418-2026-bh-tnld-tu-nguyen",
+     "kind": "effective",
+     "no": "418/2026/NĐ-CP",
+     "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định 143/2024/NĐ-CP về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
+     "field": "Lao động & nhân sự",
+     "issuer": "Chính phủ",
+     "issued": "2026-11-20",
+     "effective": "2027-01-05",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Nghị định đơn giản hóa thủ tục tham gia và hưởng chế độ bảo hiểm tai nạn lao động tự nguyện, bỏ sổ bảo hiểm xã hội khỏi hồ sơ hưởng chế độ khi dữ liệu thay thế khai thác được từ cơ sở dữ liệu, và làm rõ trách nhiệm khai báo, điều tra tai nạn của UBND cấp xã. Nghị định có hiệu lực từ 05/01/2027; vụ tai nạn xảy ra trước đó nhưng chưa khai báo hoặc chưa điều tra được xử lý theo quy định mới.",
+     "impact": "Ít tác động trực tiếp vì chỉ áp dụng cho người lao động không có hợp đồng lao động. Doanh nghiệp chỉ cần lưu ý khi làm việc với cộng tác viên, người làm dịch vụ tự do tại sự kiện, cửa hàng: hướng dẫn họ tự tham gia bảo hiểm tự nguyện thay vì áp dụng quy trình khai báo tai nạn của nhân viên.",
+     "source": {
+      "name": "Bộ Tư pháp",
+      "url": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/sua-oi-bo-sung-mot-so-ieu-cua-nghi-inh-so-1432024n-cp-ve-bao-hiem-tai-nan-lao-ong-theo-hinh-thuc-tu-nguyen-oi-voi-nguoi-lao-ong-lam-viec-khong-theo-hop-ong-lao-ong-tpmm24883c.html"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "highlight": "Hôm nay có 1 văn bản mới thuộc phạm vi theo dõi: Thông tư 37/2026/TT-BNV (Bộ Nội vụ ký ngày 29/12/2026, hiệu lực 01/3/2027) sửa Thông tư 10/2020/TT-BLĐTBXH về nội dung bắt buộc của hợp đồng lao động. Điểm chính là dùng số định danh cá nhân thay số CCCD, xác định tên, địa chỉ người sử dụng lao động theo giấy chứng nhận đăng ký, và với lao động nước ngoài chỉ ghi số giấy phép lao động. Hợp đồng cũ vẫn tiếp tục thực hiện, nhưng mỗi lần ký phụ lục sửa đổi phải cập nhật thông tin theo quy định mới. Việc cần làm: bộ phận nhân sự cập nhật mẫu hợp đồng, phụ lục và hệ thống quản lý nhân sự trước 01/3/2027, làm rõ cách ghi cho nhân sự nước ngoài thuộc diện miễn giấy phép lao động, và bỏ các trường dữ liệu cá nhân không còn bắt buộc. Lưu ý: từ 01/01/2027 thuế GTGT trở lại 10% và lương tối thiểu vùng mới có hiệu lực.",
@@ -1730,7 +1790,7 @@
    "no": "Dự thảo NĐ thay thế 91/2020",
    "label": "Chờ ban hành nghị định chống tin nhắn, cuộc gọi rác",
    "field": "Quảng cáo & marketing",
-   "note": "Dự thảo ghi tháng 12/2026; theo dõi ngày ký."
+   "note": "Dự thảo ghi tháng 12/2026; đến 01/01/2027 chưa thấy văn bản ban hành, tiếp tục theo dõi."
   },
   {
    "date": "2026-12-31",
@@ -1796,6 +1856,13 @@
    "note": "Sau ngày này, mức giảm giá quay về trần 50%; rà lại thể lệ các chương trình Tết kéo dài qua 05/01."
   },
   {
+   "date": "2027-01-05",
+   "no": "418/2026/NĐ-CP",
+   "label": "Quy định mới về bảo hiểm tai nạn lao động tự nguyện có hiệu lực",
+   "field": "Lao động & nhân sự",
+   "note": "Chỉ áp dụng cho người lao động không có hợp đồng lao động; bỏ sổ BHXH khỏi hồ sơ hưởng chế độ."
+  },
+  {
    "date": "2027-01-15",
    "no": "342/2026/NĐ-CP, Điều 38",
    "label": "Hạn nộp báo cáo năm 2026 về hoạt động mua bán hàng hóa của doanh nghiệp có vốn đầu tư nước ngoài",
@@ -1822,6 +1889,13 @@
    "label": "Nghị định xử phạt mới về thương mại, hàng giả và bảo vệ người tiêu dùng có hiệu lực",
    "field": "Thương mại & khuyến mại",
    "note": "Thay Nghị định 98/2020/NĐ-CP và 24/2025/NĐ-CP; cập nhật bảng mức phạt khuyến mại, TMĐT, affiliate trong tài liệu nội bộ."
+  },
+  {
+   "date": "2027-02-07",
+   "no": "192/2026/TT-BTC",
+   "label": "Thủ tục mới về nộp thuế, bảo lãnh hàng xuất nhập khẩu có hiệu lực",
+   "field": "SHTT & nhãn hàng hóa",
+   "note": "Thay Thông tư 184/2015/TT-BTC và 51/2025/TT-BTC; xác nhận với đại lý hải quan về quy trình bảo lãnh điện tử."
   },
   {
    "date": "2027-02-10",
@@ -1947,7 +2021,7 @@
    "no": "2562/QĐ-TTg",
    "label": "Bộ Y tế chính thức là đầu mối duy nhất quản lý an toàn thực phẩm",
    "field": "Hàng hóa & sản phẩm",
-   "note": "Các bộ hoàn tất chuẩn bị trước 31/3/2027; trước 01/4/2027 tiếp tục nộp hồ sơ công bố, kiểm tra thực phẩm nhập khẩu tại cơ quan hiện hành."
+   "note": "Các bộ hoàn tất chuẩn bị trước 31/3/2027; trước 01/4/2027 tiếp tục nộp hồ sơ công bố, kiểm tra thực phẩm nhập khẩu tại cơ quan hiện hành. Chỉ thị 44/CT-TTg (30/12/2026) nhắc lại mốc này và yêu cầu hoàn thành cơ sở dữ liệu an toàn thực phẩm trước 31/3/2027."
   },
   {
    "date": "2027-04-01",
