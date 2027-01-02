@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:34:56+07:00",
+ "updated": "2027-01-02T07:55:00+07:00",
  "fields": [
   "Thương mại & khuyến mại",
   "Thương mại điện tử",
@@ -14,6 +14,48 @@
   "Hợp đồng & bất động sản"
  ],
  "bulletins": [
+  {
+   "date": "2027-01-02",
+   "highlight": "Hôm nay có 2 văn bản thuộc phạm vi theo dõi, không có văn bản mức cao. Đáng chú ý nhất là mốc thu thuế tiêu thụ đặc biệt 8% với nước giải khát có hàm lượng đường trên 5g/100ml theo Luật 66/2025/QH15, áp dụng từ 01/01/2027 và tăng lên 10% từ 01/01/2028. Doanh nghiệp bán lẻ có kinh doanh đồ uống nên rà hàm lượng đường của từng mặt hàng, xác định mặt hàng chịu thuế (với hàng nhập khẩu, thuế thu ở khâu nhập khẩu) và cập nhật giá bán, mã thuế trên POS. Ngoài ra, Quyết định 2665/QĐ-TTg (31/12/2026) giao Bộ Nội vụ soạn hai nghị định thay Nghị định 39/2016 và 44/2016 về an toàn, vệ sinh lao động; bộ phận nhân sự nên theo dõi dự thảo để cập nhật quy trình huấn luyện và khai báo tai nạn trước 01/3/2027.",
+   "items": [
+    {
+     "id": "luat66-2025-ttdb-nuoc-giai-khat-2027",
+     "kind": "effective",
+     "no": "66/2025/QH15",
+     "title": "Luật Thuế tiêu thụ đặc biệt: bắt đầu thu thuế tiêu thụ đặc biệt 8% với nước giải khát có hàm lượng đường trên 5g/100ml từ 01/01/2027",
+     "field": "Thuế & tài chính",
+     "issuer": "Quốc hội",
+     "issued": "2025-06-14",
+     "effective": "2027-01-01",
+     "deadline": "",
+     "relevance": "trung bình",
+     "summary_vi": "Theo lộ trình của Luật Thuế tiêu thụ đặc biệt số 66/2025/QH15, nước giải khát theo TCVN có hàm lượng đường trên 5g/100ml chịu thuế tiêu thụ đặc biệt 8% từ 01/01/2027 và 10% từ 01/01/2028. Cùng mốc này, thuế suất với bia, rượu từ 20 độ trở lên tăng từ 65% lên 70%, rượu dưới 20 độ tăng từ 35% lên 40%. Nhóm nước giải khát này vẫn chịu thuế GTGT 10%.",
+     "impact": "Với đồ uống đóng chai nhập khẩu, thuế tiêu thụ đặc biệt thu ở khâu nhập khẩu, nên lô hàng mở tờ khai từ 01/01/2027 sẽ tăng giá vốn. Doanh nghiệp có kinh doanh đồ uống nên tự rà danh mục (trà, nước trái cây, nước có ga) theo hàm lượng đường trên nhãn và phiếu phân tích, xác định mặt hàng vượt 5g/100ml, cập nhật giá bán, mã thuế trên POS và kế hoạch giá cho lộ trình 10% năm 2028.",
+     "source": {
+      "name": "Báo Lào Cai (tổng hợp lộ trình Luật Thuế TTĐB)",
+      "url": "https://baolaocai.vn/tu-112027-nuoc-ngot-co-tang-gia-vi-chiu-thue-8-post918946.html"
+     }
+    },
+    {
+     "id": "qd2665-2026-ttg-kh-luat-atvsld",
+     "kind": "effective",
+     "no": "2665/QĐ-TTg",
+     "title": "Quyết định ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động (Luật 57/2026/QH16)",
+     "field": "Lao động & nhân sự",
+     "issuer": "Thủ tướng Chính phủ",
+     "issued": "2026-12-31",
+     "effective": "",
+     "deadline": "",
+     "relevance": "thấp",
+     "summary_vi": "Kế hoạch triển khai Luật 57/2026/QH16 sửa đổi Luật An toàn, vệ sinh lao động, có hiệu lực từ 01/3/2027. Bộ Nội vụ được giao soạn thảo hai nghị định thay thế Nghị định 39/2016/NĐ-CP (quy định chi tiết Luật An toàn, vệ sinh lao động) và Nghị định 44/2016/NĐ-CP (kiểm định kỹ thuật an toàn, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động), đồng thời rà soát văn bản liên quan.",
+     "impact": "Chưa phát sinh nghĩa vụ mới. Doanh nghiệp tiếp tục áp dụng Nghị định 39/2016 và 44/2016 về huấn luyện an toàn, khai báo tai nạn lao động cho nhân viên cửa hàng, kho; theo dõi dự thảo hai nghị định thay thế để cập nhật chương trình huấn luyện nhân viên mới và quy trình khai báo tai nạn trước 01/3/2027.",
+     "source": {
+      "name": "Báo Chính phủ (31/12/2026)",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-31-12-2026-1-102261231185453753.htm"
+     }
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "highlight": "Hôm nay có 3 văn bản thuộc phạm vi theo dõi. Đáng chú ý nhất là Chỉ thị 44/CT-TTg (30/12/2026) về các giải pháp cấp bách bảo đảm an toàn thực phẩm: hoàn tất chuyển đầu mối về Bộ Y tế trước 01/4/2027, yêu cầu doanh nghiệp nhập khẩu, phân phối thực phẩm xác minh nguồn cung, truy xuất nguồn gốc và chủ động dừng bán, thu hồi khi phát hiện rủi ro; người đứng đầu chịu trách nhiệm cá nhân. Việc cần làm: doanh nghiệp bán lẻ có kinh doanh thực phẩm nên rà phiếu kiểm nghiệm, hồ sơ công bố và kịch bản thu hồi trước mùa cao điểm Tết. Ngoài ra, Thông tư 192/2026/TT-BTC về thủ tục nộp thuế, bảo lãnh hàng xuất nhập khẩu có hiệu lực từ 07/02/2027, và Nghị định 418/2026/NĐ-CP về bảo hiểm tai nạn lao động tự nguyện có hiệu lực từ 05/01/2027 (tác động thấp).",
@@ -1779,18 +1821,11 @@
  ],
  "watch": [
   {
-   "date": "2026-12-25",
-   "no": "2386/QĐ-TTg",
-   "label": "Hạn Bộ Y tế trình nghị quyết về an toàn thực phẩm",
-   "field": "Hàng hóa & sản phẩm",
-   "note": "Quyết định 2562/QĐ-TTg (22/12/2026) đã ban hành kế hoạch chuyển đầu mối về Bộ Y tế; theo dõi quy định chuyển tiếp với hồ sơ công bố, kiểm tra thực phẩm nhập khẩu."
-  },
-  {
    "date": "2026-12-31",
    "no": "Dự thảo NĐ thay thế 91/2020",
    "label": "Chờ ban hành nghị định chống tin nhắn, cuộc gọi rác",
    "field": "Quảng cáo & marketing",
-   "note": "Dự thảo ghi tháng 12/2026; đến 01/01/2027 chưa thấy văn bản ban hành, tiếp tục theo dõi."
+   "note": "Dự thảo ghi tháng 12/2026; đến 02/01/2027 chưa thấy văn bản ban hành, tiếp tục theo dõi."
   },
   {
    "date": "2026-12-31",
@@ -1804,7 +1839,7 @@
    "no": "248/2026/NĐ-CP, Điều 52.2",
    "label": "Sàn TMĐT bắt buộc xác thực điện tử danh tính người bán, người livestream",
    "field": "Thương mại điện tử",
-   "note": "Doanh nghiệp có gian hàng trên sàn chuẩn bị hồ sơ định danh cho gian hàng."
+   "note": "Chuẩn bị hồ sơ định danh cho gian hàng của doanh nghiệp trên các sàn."
   },
   {
    "date": "2027-01-01",
@@ -2000,7 +2035,7 @@
    "no": "Luật 57/2026/QH16",
    "label": "Luật An toàn, vệ sinh lao động sửa đổi có hiệu lực",
    "field": "Lao động & nhân sự",
-   "note": "Cập nhật quy trình khai báo tai nạn và huấn luyện trước khi bố trí công việc."
+   "note": "Cập nhật quy trình khai báo tai nạn và huấn luyện trước khi bố trí công việc. Quyết định 2665/QĐ-TTg (31/12/2026) giao Bộ Nội vụ soạn hai nghị định thay Nghị định 39/2016 và 44/2016."
   },
   {
    "date": "2027-03-01",
@@ -2092,6 +2127,13 @@
    "label": "Luật Xử lý vi phạm hành chính 2026 có hiệu lực",
    "field": "Hàng hóa & sản phẩm",
    "note": "Mức phạt tối đa với tổ chức lên 3 tỷ đồng trong 6 lĩnh vực, trong đó có chất lượng hàng hóa, an toàn thực phẩm; chờ nghị định xử phạt từng lĩnh vực."
+  },
+  {
+   "date": "2028-01-01",
+   "no": "66/2025/QH15",
+   "label": "Thuế tiêu thụ đặc biệt với nước giải khát có đường tăng từ 8% lên 10%",
+   "field": "Thuế & tài chính",
+   "note": "Áp dụng với nước giải khát theo TCVN có hàm lượng đường trên 5g/100ml; mức 8% áp dụng từ 01/01/2027."
   },
   {
    "date": "2028-01-23",
